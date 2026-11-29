@@ -31,7 +31,7 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 26 Emergency fund before investing
 - [x] 27 Dividends explained
 - [x] 28 Bonus shares and stock splits
-- [ ] 29 Large cap, mid cap, small cap
+- [x] 29 Large cap, mid cap, small cap
 - [ ] 30 Market capitalisation
 - [ ] 31 What is EPS?
 - [ ] 32 What is P/E ratio? (and why low P/E isn't automatically "cheap")
