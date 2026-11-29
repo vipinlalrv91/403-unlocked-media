@@ -1,0 +1,18 @@
+{
+ "title": "Private Space",
+ "language": "ml",
+ "label": "APPS ഒളിപ്പിക്കണോ? 🔐",
+ "style": {"accent": "#B57CFF"},
+ "beats": [
+  {"id": "b1", "say": "ചില apps ആരും *കാണരുത്*?", "scene": "A phone slams in with app icons; some icons glow purple."},
+  {"id": "b2", "say": "Android-ൽ ഒരു *രഹസ്യ* അറയുണ്ട്. Private space.", "scene": "A glowing vault door appears inside the phone."},
+  {"id": "b3", "say": "Settings-ൽ Security and privacy, അതിൽ *Private* space.", "scene": "Three menu bars slide in one after another, the last lights up."},
+  {"id": "b4", "say": "Apps അതിലേക്ക് മാറ്റി *lock* ചെയ്താൽ, list-ൽ നിന്നുതന്നെ മറയും.", "scene": "App icons fly into the vault; the vault locks; the icons vanish from the grid."},
+  {"id": "b5", "say": "Android *15* മുതലാണ് ഇത്. പേര് phone അനുസരിച്ച് മാറാം.", "scene": "A big 15 badge pops, a small 'path may vary' tag."},
+  {"id": "b6", "say": "ആവശ്യമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Locked phone with a glowing purple shield and a check."}
+ ],
+ "sources": [
+  {"claim": "Private space (Android 15+): Settings > Security & privacy > Private space; apps in a locked private space are hidden from All Apps; menu names vary by manufacturer.", "url": "https://support.google.com/android/answer/15341885"}
+ ],
+ "sfx": [{"beat": "b1", "word": "കാണരുത്", "kind": "thump", "db": -12}, {"beat": "b4", "word": "lock", "kind": "click", "db": -12}, {"beat": "b5", "word": "15", "kind": "pop", "db": -14}]
+}

@@ -44,3 +44,4 @@
 - [x] gemini-app-malayalam | AI: Gemini app on Android: ask in Malayalam (text/voice), image questions | verify Gemini help + Malayalam support + free tier
 - [ ] android-app-pinning-guest | Hidden: Guest mode / multiple users when lending your phone | verify Android help + which brands
 - [x] whatsapp-view-once-voice | Hidden: WhatsApp view-once voice messages / photos | verify WhatsApp FAQ
+- [x] android-private-space | Hidden: Android 15 Private space | done 29 Nov (3D, owner post-now)
