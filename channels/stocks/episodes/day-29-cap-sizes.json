@@ -1,0 +1,120 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-29",
+ "series": {
+  "day": 29,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: 101 മുതൽ 250 വരെ",
+ "thumb_text": [
+  "LARGE · MID · SMALL",
+  "Cap എന്താണ്?"
+ ],
+ "title": "Large Cap, Mid Cap, Small Cap 🏢 എന്താണ് വ്യത്യാസം? | Day 29 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 29! Market capitalisation അനുസരിച്ച് കമ്പനികളെ SEBI മൂന്നായി തിരിക്കുന്നു: Large cap = ഏറ്റവും വലിയ 1 മുതൽ 100 വരെ കമ്പനികൾ; Mid cap = 101 മുതൽ 250 വരെ; Small cap = 251 മുതൽ. AMFI ഈ ലിസ്റ്റ് ആറ് മാസം കൂടുമ്പോൾ പുതുക്കും. സാധാരണ large cap-ൽ ചാഞ്ചാട്ടം കുറവ്, small cap-ൽ കൂടുതൽ risk-ഉം ചാഞ്ചാട്ടവും. ഇത് ഒരു recommendation അല്ല.\n\nLarge, mid and small cap (SEBI categorisation): 1st-100th, 101st-250th and 251st onwards by full market capitalisation; AMFI updates the list every six months. Smaller companies usually mean higher volatility and risk.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #largecap #midcap #smallcap #stockmarket #malayalam #thestoicbull",
+ "tags": [
+  "large cap mid cap small cap malayalam",
+  "market cap malayalam",
+  "stock market for beginners malayalam",
+  "sebi categorisation",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+  "https://www.amfiindia.com/research-information/other-data/categorization-of-stocks"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "ഓരോ കമ്പനിക്കും ഒരു *size* ഉണ്ട്...",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബോണസ്! ഡേ ഇരുപത്തിയൊമ്പത്. ലാർജ് ക്യാപ്, മിഡ് ക്യാപ്, സ്മോൾ ക്യാപ്. എന്താണ് ഇത്?",
+   "card": {
+    "type": "title",
+    "text": "LARGE · MID · SMALL",
+    "sub": "CAP"
+   }
+  },
+  {
+   "tag": "the size",
+   "text": "Size അളക്കുന്നത് *market cap* കൊണ്ട്.",
+   "say": "ഒരു കമ്പനിയുടെ വലിപ്പം അളക്കുന്നത് മാർക്കറ്റ് ക്യാപ് കൊണ്ടാണ്. ആകെ ഷെയറുകളുടെ എണ്ണം ഗുണം ഷെയറിന്റെ വില.",
+   "card": {
+    "type": "big",
+    "value": "Shares × Price",
+    "label": "= Market Cap"
+   }
+  },
+  {
+   "tag": "sebi rule",
+   "text": "SEBI ഇവയെ *മൂന്നായി* തിരിക്കുന്നു.",
+   "say": "സെബിയുടെ നിയമം അനുസരിച്ച്, ഏറ്റവും വലിയ ഒന്ന് മുതൽ നൂറ് വരെ ലാർജ് ക്യാപ്. നൂറ്റിയൊന്ന് മുതൽ ഇരുന്നൂറ്റിയമ്പത് വരെ മിഡ് ക്യാപ്. ബാക്കി സ്മോൾ ക്യാപ്.",
+   "card": {
+    "type": "bars",
+    "text": "RANK BY MARKET CAP",
+    "labels": [
+     "1-100",
+     "101-250",
+     "251+"
+    ],
+    "values": [
+     3,
+     2,
+     1
+    ],
+    "hi": 0
+   }
+  },
+  {
+   "tag": "risk",
+   "text": "ചെറുതാകും തോറും *ചാഞ്ചാട്ടം* കൂടും.",
+   "say": "സാധാരണ ലാർജ് ക്യാപിൽ ചാഞ്ചാട്ടം കുറവായിരിക്കും. സ്മോൾ ക്യാപിൽ വില വേഗം കൂടാം, വേഗം കുറയാം. റിസ്ക് കൂടുതലാണ്.",
+   "card": {
+    "type": "compare",
+    "text": "USUALLY",
+    "lt": "LARGE",
+    "left": [
+     "കുറവ് ചാഞ്ചാട്ടം"
+    ],
+    "rt": "SMALL",
+    "right": [
+     "കൂടുതൽ risk"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "വലിപ്പം മാത്രം നോക്കി *വാങ്ങരുത്*.",
+   "say": "ലിസ്റ്റ് എ എം എഫ് ഐ ആറ് മാസം കൂടുമ്പോൾ പുതുക്കും. വലിപ്പം മാത്രം നോക്കി ഒരു ഷെയറും വാങ്ങരുത്. ഇത് റെക്കമെൻഡേഷൻ അല്ല.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "AMFI list: 6 മാസം",
+     "Size മാത്രം പോരാ",
+     "Risk മനസ്സിലാക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! മിഡ് ക്യാപ് എന്നാൽ ഏത് റാങ്ക്? എ, ഒന്ന് മുതൽ നൂറ് വരെ. ബി, നൂറ്റിയൊന്ന് മുതൽ ഇരുന്നൂറ്റിയമ്പത് വരെ. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Mid cap ഏത് rank?",
+    "options": [
+     "1 മുതൽ 100 വരെ",
+     "101 മുതൽ 250 വരെ"
+    ]
+   }
+  }
+ ]
+}

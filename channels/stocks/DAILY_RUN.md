@@ -43,3 +43,13 @@ Add "thumb_text": ["BIG LINE (≤18 chars)", "small line"] to every episode JSON
 
 
 > Voice fallback (owner, 25 Nov 2026): never skip for low ElevenLabs credits; make_short.py switches to Google Chirp3-HD, then the free Edge voice, automatically. See pipeline/DAILY_RUN.md "Voice fallback".
+
+
+## NEW STYLE (owner, 29 Nov 2026): every Stoic Bull video in the "explainer" style (pipeline/explainer2d.py)
+Pastel gradient, "// tag" + big Malayalam headline revealed word by word (*orange* highlight words), a white card with a simple
+animated infographic, and a flat presenter pointing at the card who talks with the voice. Template: channels/stocks/episodes/day-29-cap-sizes.json.
+Episode JSON: "style": "explainer", "handle": "@THESTOICBULL", plus the usual title/caption/tags/sources/quiz_answer/thumb_text, and
+"scenes": 5-6 items {"tag", "text" (short on-screen line, 1-2 *highlights*), "say" (narration, English terms in Malayalam script), "card": {...}}.
+Scene 1 tag "hook" (say starts with yesterday's quiz answer + "ഡേ NN"), then 3-4 teaching scenes, last scene "quiz" card (2 options) and the
+narration ends with a follow line. Card types: title | big | bars | compare | list | steps | candles | chart_up | question | buysell | quiz | pie.
+Keep total narration 600-750 chars (~50-60 s). export.py picks the renderer automatically from "style". Compliance rules above unchanged.

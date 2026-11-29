@@ -4,7 +4,8 @@ Usage: python3 channels/stocks/export.py channels/stocks/episodes/day-NN-<slug>.
 import json, os, shutil, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ep_path = sys.argv[1]; ep = json.load(open(ep_path, encoding="utf-8"))
-out = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "make_short.py"), ep_path], check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
+renderer = "explainer2d.py" if ep.get("style") == "explainer" else "make_short.py"
+out = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", renderer), ep_path], check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
 info = json.loads(out)
 name = os.path.splitext(os.path.basename(ep_path))[0]          # day-02-nse-vs-bse
 vdir = os.path.join(ROOT, "channels", "stocks", "videos"); os.makedirs(vdir, exist_ok=True)
