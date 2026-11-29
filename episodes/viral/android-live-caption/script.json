@@ -1,0 +1,18 @@
+{
+ "title": "Live Caption",
+ "language": "ml",
+ "label": "SOUND ഇല്ലാതെ VIDEO? 🔇",
+ "style": {"accent": "#38D6FF"},
+ "beats": [
+  {"id": "b1", "say": "Sound ഇല്ലാതെ video *കാണാം*!", "scene": "A phone in a dark room; a speaker icon crossed out; a video plays silently."},
+  {"id": "b2", "say": "ബസ്സിലോ ക്ലാസ്സിലോ ഇരിക്കുമ്പോൾ, ഓരോ വാക്കും screen-ൽ *subtitle* ആയി വരും.", "scene": "Glowing caption bars type themselves under the video on the phone."},
+  {"id": "b3", "say": "ഇതാണ് Android-ലെ *Live* Caption. ഏത് app-ലെ video-യിലും, call-ലും പോലും.", "scene": "Several app tiles light up, each gets a caption strip; a phone call icon too."},
+  {"id": "b4", "say": "Volume button അമർത്തി, താഴെ വരുന്ന *caption* icon tap ചെയ്യൂ.", "scene": "A volume rocker presses, a small panel slides out with a caption icon that lights up."},
+  {"id": "b5", "say": "Internet പോലും വേണ്ട. പക്ഷേ ഭാഷ phone അനുസരിച്ച് *മാറും*, മലയാളം ഇപ്പോൾ ഇല്ല.", "scene": "A wifi symbol fades out while captions keep running; a small language badge."},
+  {"id": "b6", "say": "ആവശ്യമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "The phone with steady captions and a glowing check."}
+ ],
+ "sources": [
+  {"claim": "Live Caption: Settings > Accessibility > Live Caption, or volume button then the Live Caption icon; captions media and calls on device; supported languages depend on the device (English, French, German, Italian, Japanese, Hindi, Spanish on supported phones).", "url": "https://support.google.com/accessibility/android/answer/9350862"}
+ ],
+ "sfx": [{"beat": "b2", "word": "subtitle", "kind": "tick", "db": -14}, {"beat": "b4", "word": "caption", "kind": "click", "db": -12}]
+}
