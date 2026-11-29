@@ -77,3 +77,22 @@ make_short.py picks the voice engine automatically. Do NOT skip a video for low 
    403 = Puck, Stoic = Charon, Kadha narrator = Kore, Kadha characters mapped in GOOGLE_FOR (make_short.py).
 3. If Google fails, the free Edge voice (Midhun / Sobhana).
 The output JSON says "voice_engine"; mention it in the run report. Still push-notify the owner when ElevenLabs is below 12,000.
+
+
+## NEW STYLE (owner, 29 Nov 2026): every 403 video in the 3D "bike mount" design (viral-animate)
+Replaces the photo-card style above for BOTH daily 403 slots. Facts, sources, topic rules, outbox/queue steps stay the same.
+Reference project: episodes/viral/bike-phone-mount/ (script.json + scenes.js) - copy its look: dusk/night 3D room, glowing accent
+colour, real objects that act out each sentence (phones, gauges, chips, padlocks, routers, cards ...), word-timed Malayalam captions, sfx.
+Per video:
+1. Make a project dir in the scratchpad: script.json with "label" (hook text ≤ 26 chars), "style": {"accent": "#FF8A3D" (or a topic colour)},
+   5-7 beats ("say": Kerala Malayalam with English tech words in English, one *starred* key word per beat for kit.at), "sources", "sfx" on key words.
+   First sentence ≤ 6 words, total 20-35 s. Last beat = share/follow line, e.g. "ഇത് ആവശ്യമുള്ള കൂട്ടുകാരന് share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!".
+2. python3 ~/.claude/skills/viral-animate/timing.py <dir>; write scenes.js (one scene per beat; motion in the first 0.5 s; tie actions to kit.at(word);
+   keep objects between y 250-1200 px; NO people/animals/brand logos); render --stills beats, LOOK at stills/beats.jpg, fix framing until clean.
+3. Voice: python3 pipeline/beat_voice.py <dir> TX3LPaxmHKxFdv7VOQHJ  (ElevenLabs -> Google -> Edge automatically), then
+   python3 ~/.claude/skills/viral-voice/voice.py <dir> --engine file --audio <dir>/voice/ ; trim dead air > 1.2 s if any.
+4. python3 ~/.claude/skills/viral-voice/finish.py <dir>  (~20-25 min); python3 ~/.claude/skills/viral-check/check.py <dir>/final.mp4 must pass
+   (fix "movement in first 3 s" warnings with a faster opening push-in/shake).
+5. Copy final.mp4 -> videos/approved/<date>_<slug>.mp4, a frame (~1.5-4 s) -> <date>_<slug>_thumb.jpg, script.json+scenes.js -> episodes/viral/<slug>/,
+   caption/title/tags in the outbox JSON exactly as before (with sources in the caption where useful). Start both 403 videos FIRST in the run
+   (render in background) so they finish before 10:00.
