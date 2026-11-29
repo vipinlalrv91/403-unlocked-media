@@ -1,0 +1,88 @@
+{
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "tagline": "ZERO TO HERO · STOCK MARKET MALAYALAM",
+ "disclaimer": "Educational only · Not investment advice",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "slug": "stocks-day-28",
+ "series": {
+  "day": 28,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Bonus",
+ "thumb_text": [
+  "BONUS vs SPLIT",
+  "Shares ഇരട്ടിയായോ?"
+ ],
+ "title": "Bonus Shares vs Stock Split 🍕 Shares ഇരട്ടിയായാൽ പണം കൂടുമോ? | Day 28 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 28! Bonus issue: കമ്പനി തന്റെ reserves-ൽ നിന്ന് free ആയി അധിക shares തരുന്നു; face value മാറില്ല. Stock split: ഒരു share-നെ ചെറിയ കഷ്ണങ്ങളാക്കുന്നു; face value കുറയും (ഉദാ: ₹10 → 1:2 split → ₹5). രണ്ടിലും shares-ന്റെ എണ്ണം കൂടും, പക്ഷേ ഓരോ share-ന്റെ വില അതനുസരിച്ച് കുറയും, നിങ്ങളുടെ മൊത്തം മൂല്യം ഉടനെ മാറില്ല. ഒരു pizza 4 കഷ്ണമാക്കിയാലും 8 കഷ്ണമാക്കിയാലും pizza അത്രയേ ഉള്ളൂ!\n\nBonus vs split: bonus shares come free from reserves with the same face value; a split divides each share and lowers face value. In both, share count rises and price adjusts, so your total value doesn't change immediately.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #bonusshares #stocksplit #stockmarket #malayalam #investing #thestoicbull",
+ "tags": [
+  "bonus shares malayalam",
+  "stock split malayalam",
+  "face value malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-5%20Corporate%20Actions%20-%20Dividends,%20Bonus,%20Splits,%20etc_.pdf",
+  "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Corporate_Action_Dividends_Bonus_splits_etc.pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "BONUS vs SPLIT",
+   "sub": "Yesterday: B · Ex-date-ന് മുൻപ്",
+   "icon": "🍕",
+   "narration": "ഇന്നലത്തെ ഉത്തരം, എക്സ് ഡേറ്റിന് മുൻപ്! ഡേ ഇരുപത്തിയെട്ട്. ഷെയറുകൾ ഇരട്ടിയായാൽ പണവും ഇരട്ടിയാകുമോ?"
+  },
+  {
+   "type": "bullets",
+   "title": "BONUS SHARES",
+   "icon": "🎁",
+   "items": [
+    "Free ആയി അധിക shares",
+    "Reserves-ൽ നിന്ന്",
+    "Face value മാറില്ല"
+   ],
+   "narration": "ബോണസ് ഇഷ്യൂവിൽ കമ്പനി തന്റെ റിസർവിൽ നിന്ന് ഫ്രീ ആയി അധിക ഷെയറുകൾ തരുന്നു. ഫേസ് വാല്യൂ മാറില്ല."
+  },
+  {
+   "type": "bullets",
+   "title": "STOCK SPLIT",
+   "icon": "✂️",
+   "items": [
+    "ഒരു share → കഷ്ണങ്ങൾ",
+    "Face value കുറയും",
+    "ഉദാ: ₹10 → ₹5"
+   ],
+   "narration": "സ്റ്റോക്ക് സ്പ്ലിറ്റിൽ ഒരു ഷെയറിനെ ചെറിയ കഷ്ണങ്ങളാക്കുന്നു. ഉദാഹരണത്തിന്, പത്ത് രൂപ ഫേസ് വാല്യൂ ഉള്ളത് അഞ്ച് രൂപയുടെ രണ്ട് ഷെയറാകും."
+  },
+  {
+   "type": "bullets",
+   "title": "STOIC TIP",
+   "icon": "🧘",
+   "items": [
+    "Shares എണ്ണം കൂടും",
+    "ഓരോന്നിന്റെ വില കുറയും",
+    "മൊത്തം മൂല്യം അതേ"
+   ],
+   "narration": "രണ്ടിലും ഷെയറുകളുടെ എണ്ണം കൂടും, പക്ഷേ വില അതനുസരിച്ച് കുറയും. പിസ്സ നാല് കഷ്ണമാക്കിയാലും എട്ട് കഷ്ണമാക്കിയാലും പിസ്സ അത്രയേ ഉള്ളൂ!"
+  },
+  {
+   "type": "quiz",
+   "question": "Face value മാറാത്തത് ഏതിൽ?",
+   "options": [
+    "Bonus",
+    "Stock split"
+   ],
+   "narration": "ക്വിസ്! ഫേസ് വാല്യൂ മാറാത്തത് ഏതിൽ? എ, ബോണസ്. ബി, സ്റ്റോക്ക് സ്പ്ലിറ്റ്. കമന്റ് ചെയ്യൂ!"
+  },
+  {
+   "type": "cta",
+   "narration": "സീറോ ടു ഹീറോ സീരീസ് മിസ്സ് ചെയ്യാതിരിക്കാൻ ചാനൽ ഇപ്പോൾ തന്നെ സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

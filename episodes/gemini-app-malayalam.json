@@ -1,0 +1,29 @@
+{
+ "slug": "gemini-app-malayalam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "thumb_text": ["AI-യോട് മലയാളത്തിൽ", "Gemini Free ✨"],
+ "title": "AI-യോട് മലയാളത്തിൽ സംസാരിക്കാം! 🗣️ Google Gemini App #shorts",
+ "caption": "ChatGPT-ക്ക് English വേണോ എന്ന് പേടിക്കേണ്ട. Google-ന്റെ free AI app Gemini-യോട് മലയാളത്തിൽ type ചെയ്തോ സംസാരിച്ചോ ചോദിക്കാം. Malayalam ഉൾപ്പെടെ 9 Indian ഭാഷകൾ 2024 മുതൽ support ചെയ്യുന്നു. Photo എടുത്ത് 'ഇത് എന്താണ്?' എന്ന് ചോദിക്കാം. Gemini Live-ൽ voice-ൽ conversation നടത്താം. ⚠️ AI തെറ്റ് പറയാം; ആരോഗ്യം, പണം, നിയമം പോലുള്ള കാര്യങ്ങൾ വിദഗ്ധരോട് ചോദിച്ച് ഉറപ്പാക്കൂ.\n\nGoogle's free Gemini app supports Malayalam (one of 9 Indian languages since 2024): type or speak your question, or ask about a photo. AI can make mistakes; verify important facts.",
+ "hashtags": "#shorts #gemini #googleai #aitools #malayalam #techmalayalam #403unlocked",
+ "tags": ["gemini malayalam", "google gemini app malayalam", "ai in malayalam", "ai tools malayalam", "gemini live malayalam", "403 unlocked"],
+ "sources": ["https://blog.google/intl/en-in/company-news/technology/gemini-in-india-now-on-mobile-multilingual-and-more-powerful-for-your-everyday-tasks/", "https://blog.google/products/gemini/gemini-live-extensions-language-expansion/"],
+ "scenes": [
+  {"type": "hook", "title": "AI-യോട് മലയാളത്തിൽ", "sub": "Free ആണ്!", "icon": "🗣️",
+   "photo": "a smartphone on a wooden table next to a traditional Kerala brass lamp and a cup of tea, soft glowing light, screen dark",
+   "narration": "എ ഐയോട് ഇംഗ്ലീഷിൽ മാത്രമേ ചോദിക്കാൻ പറ്റൂ എന്ന് കരുതിയോ? മലയാളത്തിൽ തന്നെ ചോദിക്കാം!"},
+  {"type": "bullets", "title": "GEMINI APP", "icon": "✨", "items": ["Google-ന്റെ free AI", "മലയാളം support", "9 Indian ഭാഷകൾ"],
+   "photo": "a smartphone held in a wooden stand on a study desk beside notebooks and a pen, warm evening light, screen dark",
+   "narration": "ഗൂഗിളിന്റെ ഫ്രീ എ ഐ ആപ്പ് ജെമിനി, മലയാളം ഉൾപ്പെടെ ഒൻപത് ഇന്ത്യൻ ഭാഷകൾ മനസ്സിലാക്കും."},
+  {"type": "steps", "title": "എങ്ങനെ?", "items": ["Gemini app തുറക്കൂ", "മലയാളത്തിൽ type / mic", "Photo-യും ചോദിക്കാം"],
+   "photo": "a smartphone lying next to a potted curry leaf plant and a small notebook on a kitchen windowsill, morning light, screen dark",
+   "narration": "ആപ്പ് തുറന്ന് മലയാളത്തിൽ ടൈപ്പ് ചെയ്യൂ, അല്ലെങ്കിൽ മൈക്ക് അമർത്തി സംസാരിക്കൂ. ഒരു ചെടിയുടെ ഫോട്ടോ എടുത്ത് ഇത് എന്താണ് എന്നും ചോദിക്കാം."},
+  {"type": "bullets", "title": "GEMINI LIVE", "icon": "🎙️", "items": ["Voice conversation", "ഇടയ്ക്ക് നിർത്തി ചോദിക്കാം"],
+   "photo": "wireless earbuds and a smartphone on a sofa cushion next to a steaming cup of coffee, cosy light, screen dark",
+   "narration": "ജെമിനി ലൈവിൽ ഒരു കൂട്ടുകാരനോട് എന്ന പോലെ വോയ്സിൽ സംസാരിക്കാം. ഇടയ്ക്ക് നിർത്തി വേറെ ചോദിക്കാനും പറ്റും."},
+  {"type": "bullets", "title": "ശ്രദ്ധിക്കുക", "icon": "⚠️", "items": ["AI തെറ്റ് പറയാം", "ആരോഗ്യം, പണം: ഉറപ്പാക്കൂ"],
+   "photo": "a magnifying glass resting on an open notebook beside a smartphone on a desk, natural light, screen dark",
+   "narration": "എ ഐ ചിലപ്പോൾ തെറ്റ് പറയാം. ആരോഗ്യം, പണം, നിയമം പോലുള്ള കാര്യങ്ങൾ വിദഗ്ധരോട് ചോദിച്ച് ഉറപ്പാക്കണം."},
+  {"type": "cta", "photo": "a smartphone resting on a clean white desk next to wireless earbuds and a small succulent plant, bright minimal photo",
+   "narration": "ഇത്തരം കിടിലൻ ടെക് ടിപ്സുകൾക്കായി ചാനൽ ഇപ്പോൾ തന്നെ സബ്സ്ക്രൈബ് ചെയ്യൂ!"}
+ ]
+}

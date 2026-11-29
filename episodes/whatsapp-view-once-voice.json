@@ -1,0 +1,26 @@
+{
+ "slug": "whatsapp-view-once-voice",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "thumb_text": ["ഒറ്റ തവണ കേൾക്കാം!", "WhatsApp Voice 🔊1"],
+ "title": "ഒരു തവണ മാത്രം കേൾക്കാവുന്ന WhatsApp Voice Message! 1️⃣ #shorts",
+ "caption": "Personal കാര്യം voice message-ൽ പറയണം, പക്ഷേ അത് forward ചെയ്യപ്പെടരുത്? WhatsApp-ൽ View Once voice message: mic long press → മുകളിലേക്ക് slide ചെയ്ത് lock → റെക്കോർഡ് ചെയ്യൂ → '1' ഐക്കൺ tap (പച്ച ആകും) → send. കിട്ടുന്നയാൾക്ക് ഒരു തവണ മാത്രം കേൾക്കാം; forward, save, share ചെയ്യാൻ പറ്റില്ല. 14 ദിവസത്തിനുള്ളിൽ തുറന്നില്ലെങ്കിൽ expire ആകും. അയച്ച ആൾക്കും പിന്നെ കേൾക്കാൻ പറ്റില്ല. ⚠️ മറ്റൊരു ഫോൺ കൊണ്ടോ screen recorder കൊണ്ടോ record ചെയ്യപ്പെടാം; വളരെ രഹസ്യമായത് അയക്കരുത്.\n\nWhatsApp view-once voice messages: lock the recording, tap the '1' icon, send. The receiver can play it once; it can't be forwarded or saved and expires after 14 days unopened. It can still be recorded by other means.",
+ "hashtags": "#shorts #whatsapp #whatsapptricks #viewonce #privacy #techmalayalam #403unlocked",
+ "tags": ["whatsapp view once voice message malayalam", "whatsapp hidden features malayalam", "whatsapp privacy tips", "whatsapp tricks malayalam", "android tips malayalam", "403 unlocked"],
+ "sources": ["https://about.fb.com/news/2023/12/whatsapp-view-once-voice-messages/", "https://www.androidauthority.com/whatsapp-voice-messages-3392406/"],
+ "scenes": [
+  {"type": "hook", "title": "ഒറ്റ തവണ കേൾക്കാം!", "sub": "ഈ trick അറിയാമോ?", "icon": "🔊",
+   "photo": "a smartphone lying on a dark desk next to a small vintage microphone and a padlock, moody light, screen dark",
+   "narration": "നിങ്ങൾ അയക്കുന്ന വോയ്സ് മെസ്സേജ് ഒരു തവണ മാത്രം കേട്ട് മാഞ്ഞുപോകണോ? വാട്സ്ആപ്പിൽ ഇതുണ്ട്!"},
+  {"type": "steps", "title": "അയക്കാൻ", "items": ["Mic long press", "മുകളിലേക്ക് slide = lock", "'1' icon tap → send"],
+   "photo": "close-up of a smartphone resting on a wooden table beside wireless earbuds, warm light, screen dark",
+   "narration": "മൈക്ക് അമർത്തിപ്പിടിച്ച് മുകളിലേക്ക് സ്ലൈഡ് ചെയ്ത് ലോക്ക് ചെയ്യൂ. റെക്കോർഡ് ചെയ്ത ശേഷം, ഒന്ന് എന്ന ഐക്കൺ ടാപ്പ് ചെയ്യൂ. അത് പച്ചയാകും. പിന്നെ സെൻഡ്."},
+  {"type": "bullets", "title": "എന്ത് സംഭവിക്കും?", "icon": "1️⃣", "items": ["ഒരു തവണ മാത്രം play", "Forward / save ഇല്ല", "14 ദിവസം കഴിഞ്ഞാൽ expire"],
+   "photo": "a smartphone on a bedside table next to a small hourglass, soft lamp light, screen dark",
+   "narration": "കിട്ടുന്നയാൾക്ക് ഒരു തവണ മാത്രം കേൾക്കാം. ഫോർവേഡ് ചെയ്യാനോ സേവ് ചെയ്യാനോ പറ്റില്ല. പതിനാല് ദിവസത്തിനുള്ളിൽ തുറന്നില്ലെങ്കിൽ അത് പോകും."},
+  {"type": "bullets", "title": "ശ്രദ്ധിക്കുക", "icon": "⚠️", "items": ["നിങ്ങൾക്കും പിന്നെ കേൾക്കാൻ പറ്റില്ല", "വേറെ ഫോണിൽ record ചെയ്യാം"],
+   "photo": "two smartphones side by side on a cafe table with a cup of chai, natural daylight, screens dark",
+   "narration": "അയച്ച നിങ്ങൾക്കും പിന്നെ അത് കേൾക്കാൻ പറ്റില്ല. പക്ഷേ വേറൊരു ഫോൺ കൊണ്ട് റെക്കോർഡ് ചെയ്യാൻ പറ്റും. അതുകൊണ്ട് വലിയ രഹസ്യങ്ങൾ അയക്കരുത്."},
+  {"type": "cta", "photo": "a smartphone resting on a clean white desk next to wireless earbuds and a small succulent plant, bright minimal photo",
+   "narration": "ഇത്തരം കിടിലൻ ടെക് ടിപ്സുകൾക്കായി ചാനൽ ഇപ്പോൾ തന്നെ സബ്സ്ക്രൈബ് ചെയ്യൂ!"}
+ ]
+}

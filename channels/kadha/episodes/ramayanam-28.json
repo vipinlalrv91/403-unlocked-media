@@ -1,0 +1,203 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "source_note": "Retold from Valmiki Ramayana, Aranya Kanda (public domain)",
+ "slug": "ramayanam-28",
+ "thumb_text": [
+  "രാമായണം",
+  "സീതാപഹരണം"
+ ],
+ "title": "രാമായണം 28 🙏 സന്യാസി വേഷത്തിൽ രാവണൻ: സീതാപഹരണം | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 28: ഒരു വൃദ്ധ സന്യാസിയുടെ വേഷത്തിൽ രാവണൻ പഞ്ചവടിയിൽ എത്തുന്നു. അതിഥിക്ക് ഭിക്ഷ കൊടുക്കാൻ സീത രേഖ കടക്കുന്നു. രാവണൻ സ്വന്തം രൂപത്തിൽ വന്ന് സീതയെ പുഷ്പക വിമാനത്തിൽ ലങ്കയിലേക്ക് കൊണ്ടുപോകുന്നു. ജടായു സീതയെ രക്ഷിക്കാൻ പറന്നെത്തുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 28: Ravana comes disguised as an old sanyasi. Sita steps out to give him alms, and Ravana takes her away in the Pushpaka chariot toward Lanka. Brave Jatayu flies to stop him.",
+ "tags": [
+  "ramayanam malayalam",
+  "sita apaharanam",
+  "ravana sanyasi story",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സന്യാസി വേഷത്തിൽ",
+   "icon": "🙏",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഒരു സന്യാസിയുടെ വേഷത്തിൽ വന്ന ഒരു ചതിയുടെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "ഒരു സന്യാസി",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "ravana_sanyasi",
+     "x": 0.28,
+     "y": 0.8,
+     "h": 720,
+     "label": "സന്യാസി",
+     "who": "ravana_sanyasi",
+     "enter": "left",
+     "t0": 0.3
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.75,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ലക്ഷ്മണൻ പോയ ഉടനെ, ഒരു വൃദ്ധ സന്യാസി വടിയും ഭിക്ഷാപാത്രവുമായി ആശ്രമത്തിന് മുന്നിൽ വന്നു."
+    },
+    {
+     "who": "ravana_sanyasi",
+     "text": "ഭവതീ ഭിക്ഷാം ദേഹി! ഞാൻ വിശന്നിരിക്കുന്ന ഒരു സന്യാസിയാണ്. കുറച്ച് ഭക്ഷണം തരാമോ?"
+    },
+    {
+     "who": "sita",
+     "text": "വരൂ സ്വാമീ, ഇതാ പഴങ്ങൾ. ഇവിടെ നിന്ന് വാങ്ങിക്കോളൂ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "രേഖ കടന്നു",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "ravana_sanyasi",
+     "x": 0.28,
+     "y": 0.8,
+     "h": 720,
+     "label": "സന്യാസി",
+     "who": "ravana_sanyasi"
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.75,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "moves": [
+      {
+       "at": "L1+0.3",
+       "x": 0.52,
+       "dur": 1.2
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "ravana_sanyasi",
+     "text": "രേഖയ്ക്ക് അകത്ത് നിന്ന് തരുന്നത് ഞാൻ സ്വീകരിക്കില്ല. പുറത്ത് വന്ന് തരൂ."
+    },
+    {
+     "who": "narrator",
+     "text": "അതിഥിയെ വിഷമിപ്പിക്കരുത് എന്ന് കരുതി, സീത ഒരു ചുവട് ലക്ഷ്മണരേഖ കടന്നു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "രാവണന്റെ യഥാർത്ഥ രൂപം",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "ravana",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 700,
+     "label": "രാവണൻ",
+     "who": "ravana"
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.7,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഉടനെ സന്യാസി തന്റെ യഥാർത്ഥ രൂപത്തിലേക്ക് മാറി. പത്ത് തലയുള്ള രാവണൻ! അവൻ സീതയെ തന്റെ പുഷ്പക വിമാനത്തിൽ കയറ്റി ആകാശത്തേക്ക് പറന്നു."
+    },
+    {
+     "who": "sita",
+     "text": "രാമാ! ലക്ഷ്മണാ! എന്നെ രക്ഷിക്കണേ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "ജടായു പറന്നെത്തി",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "jatayu",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 680,
+     "label": "ജടായു",
+     "who": "jatayu"
+    },
+    {
+     "img": "ravana",
+     "x": 0.72,
+     "y": 0.8,
+     "h": 700,
+     "label": "രാവണൻ",
+     "who": "ravana"
+    }
+   ],
+   "lines": [
+    {
+     "who": "jatayu",
+     "text": "നിൽക്ക്, രാവണാ! എന്റെ സുഹൃത്തിന്റെ മരുമകളെ ഞാൻ കൊണ്ടുപോകാൻ വിടില്ല!"
+    },
+    {
+     "who": "narrator",
+     "text": "വൃദ്ധനായ ജടായു തന്റെ വലിയ ചിറകുകൾ വിരിച്ച് സീതയെ രക്ഷിക്കാൻ ധൈര്യത്തോടെ പറന്നെത്തി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "അപരിചിതരോട്",
+    "എപ്പോഴും",
+    "ശ്രദ്ധ വേണം"
+   ],
+   "icon": "⚠️",
+   "mood": "calm",
+   "narration": "മക്കളേ, നല്ല വേഷം കണ്ട് എല്ലാവരെയും വിശ്വസിക്കരുത്. അപരിചിതരോട് എപ്പോഴും ശ്രദ്ധ വേണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ധീരനായ ജടായു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "source_note": "Retold from Valmiki Ramayana, Aranya Kanda (public domain)",
+ "slug": "ramayanam-27",
+ "thumb_text": [
+  "രാമായണം",
+  "ലക്ഷ്മണരേഖ"
+ ],
+ "title": "രാമായണം 27 ✨ ലക്ഷ്മണരേഖ: സീതയുടെ സുരക്ഷയ്ക്കായി | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 27: 'ഹാ സീതേ, ഹാ ലക്ഷ്മണാ' എന്ന കള്ളവിളി കേട്ട് സീത പേടിക്കുന്നു. രാമന്റെ അടുത്തേക്ക് പോകാൻ ലക്ഷ്മണനോട് നിർബന്ധിക്കുന്നു. പോകുന്നതിന് മുൻപ് സീതയുടെ സുരക്ഷയ്ക്കായി ലക്ഷ്മണൻ ആശ്രമത്തിന് ചുറ്റും ഒരു രേഖ വരയ്ക്കുന്നു ✨ (ലക്ഷ്മണരേഖ പിൽക്കാല കഥകളിലും നാടോടി പാരമ്പര്യത്തിലും പ്രചാരത്തിലുള്ളതാണ്.)\n\nRamayanam for kids in Malayalam, part 27: Hearing the false cry, Sita begs Lakshmana to go and help Rama. Before leaving, Lakshmana draws a protective line around the hut (the Lakshmana Rekha of popular retellings).",
+ "tags": [
+  "ramayanam malayalam",
+  "lakshmana rekha story",
+  "sita lakshmana rekha",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ലക്ഷ്മണരേഖ",
+   "icon": "✨",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് സീതയെ സംരക്ഷിക്കാൻ ലക്ഷ്മണൻ വരച്ച ഒരു മാന്ത്രിക രേഖയുടെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "ആ വിളി",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "x": 0.25,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana"
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.75,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹാ സീതേ, ഹാ ലക്ഷ്മണാ എന്ന ആ വിളി കാട്ടിൽ നിന്ന് പഞ്ചവടി വരെ കേട്ടു. സീത പേടിച്ചുപോയി."
+    },
+    {
+     "who": "sita",
+     "text": "ലക്ഷ്മണാ, അത് നിന്റെ ചേട്ടന്റെ ശബ്ദമല്ലേ? അദ്ദേഹം ആപത്തിലാണ്! വേഗം പോകൂ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "ലക്ഷ്മണന്റെ മറുപടി",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "x": 0.25,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana"
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.75,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "lakshmana",
+     "text": "സീതാദേവി, ചേട്ടനെ തോൽപ്പിക്കാൻ ആർക്കും കഴിയില്ല. ഇത് രാക്ഷസന്മാരുടെ മായയാണ്. അങ്ങയെ തനിച്ചാക്കി ഞാൻ പോകില്ല."
+    },
+    {
+     "who": "narrator",
+     "text": "പക്ഷേ സീത കരഞ്ഞുകൊണ്ട് വീണ്ടും വീണ്ടും നിർബന്ധിച്ചു. ഒടുവിൽ ലക്ഷ്മണന് പോകേണ്ടി വന്നു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "ലക്ഷ്മണരേഖ",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana"
+    },
+    {
+     "img": "sita_forest",
+     "x": 0.75,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "പോകുന്നതിന് മുൻപ് ലക്ഷ്മണൻ തന്റെ അമ്പിന്റെ തുമ്പ് കൊണ്ട് ആശ്രമത്തിന് ചുറ്റും ഒരു തിളങ്ങുന്ന രേഖ വരച്ചു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ദേവീ, ഈ രേഖ കടക്കരുത്. ഇതിനുള്ളിൽ അങ്ങ് സുരക്ഷിതയായിരിക്കും. ഞാൻ വേഗം ചേട്ടനെയും കൂട്ടി വരാം."
+    },
+    {
+     "who": "sita",
+     "text": "ശരി ലക്ഷ്മണാ. വേഗം പോകൂ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "ലക്ഷ്മണൻ കാട്ടിലേക്ക്",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "moves": [
+      {
+       "at": "L0+1.0",
+       "x": 1.2,
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "മനസ്സില്ലാമനസ്സോടെ ലക്ഷ്മണൻ രാമനെ തേടി കാട്ടിലേക്ക് ഓടി. ദൂരെ മരങ്ങൾക്കിടയിൽ, ആരോ പഞ്ചവടിയെ നോക്കി കാത്തുനിൽക്കുന്നുണ്ടായിരുന്നു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "മുതിർന്നവരുടെ",
+    "സുരക്ഷാ നിർദ്ദേശങ്ങൾ",
+    "അനുസരിക്കണം"
+   ],
+   "icon": "🛡️",
+   "mood": "calm",
+   "narration": "മക്കളേ, നമ്മുടെ സുരക്ഷയ്ക്കായി മുതിർന്നവർ പറയുന്ന നിർദ്ദേശങ്ങൾ എപ്പോഴും അനുസരിക്കണം. അപരിചിതരെ വിശ്വസിക്കരുത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഒരു സന്യാസി വരുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

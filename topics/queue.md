@@ -41,6 +41,6 @@
 - [ ] gemini-gmail-summary | AI: Gemini summarises long Gmail threads | verify Google help + India + free vs paid
 - [x] google-photos-magic-editor | AI: Google Photos AI editing (Magic Editor / Magic Eraser) on Android | verify Google Photos help + India + free vs paid
 - [x] android-theft-protection | Hidden: Android Theft Protection (Theft Detection Lock, Offline Device Lock) | verify Android help + supported versions
-- [ ] gemini-app-malayalam | AI: Gemini app on Android: ask in Malayalam (text/voice), image questions | verify Gemini help + Malayalam support + free tier
+- [x] gemini-app-malayalam | AI: Gemini app on Android: ask in Malayalam (text/voice), image questions | verify Gemini help + Malayalam support + free tier
 - [ ] android-app-pinning-guest | Hidden: Guest mode / multiple users when lending your phone | verify Android help + which brands
-- [ ] whatsapp-view-once-voice | Hidden: WhatsApp view-once voice messages / photos | verify WhatsApp FAQ
+- [x] whatsapp-view-once-voice | Hidden: WhatsApp view-once voice messages / photos | verify WhatsApp FAQ

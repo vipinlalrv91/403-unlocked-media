@@ -1,0 +1,87 @@
+{
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "tagline": "ZERO TO HERO · STOCK MARKET MALAYALAM",
+ "disclaimer": "Educational only · Not investment advice",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "slug": "stocks-day-27",
+ "series": {
+  "day": 27,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Ex-date-ന് മുൻപ്",
+ "thumb_text": [
+  "DIVIDEND എന്താണ്?",
+  "ലാഭത്തിന്റെ ഒരു പങ്ക്"
+ ],
+ "title": "Dividend എന്താണ്? 💰 കമ്പനിയുടെ ലാഭത്തിൽ ഒരു പങ്ക് | Day 27 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 27! Dividend = കമ്പനി തന്റെ ലാഭത്തിന്റെ ഒരു ഭാഗം shareholders-ന് കൊടുക്കുന്നത്. Record date-ൽ demat account-ൽ shares ഉള്ളവർക്കാണ് കിട്ടുക; ex-date-നോ അതിന് ശേഷമോ വാങ്ങിയാൽ ആ dividend കിട്ടില്ല. എല്ലാ കമ്പനികളും dividend കൊടുക്കണമെന്നില്ല, എല്ലാ വർഷവും ഉറപ്പുമില്ല. Dividend കിട്ടുന്നതിനനുസരിച്ച് ex-date-ൽ share വില സാധാരണ കുറയും. Tax നിയമങ്ങൾ ബാധകം.\n\nDividends explained: a share of company profit paid to shareholders; you must hold shares on the record date (buying on or after the ex-date does not qualify). Dividends are not guaranteed, and the price usually adjusts on the ex-date.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #dividend #stockmarket #investing #malayalam #sharemarket #thestoicbull",
+ "tags": [
+  "dividend malayalam",
+  "what is dividend",
+  "record date ex date malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-5%20Corporate%20Actions%20-%20Dividends,%20Bonus,%20Splits,%20etc_.pdf",
+  "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Corporate_Action_Dividends_Bonus_splits_etc.pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "DIVIDEND എന്താണ്?",
+   "sub": "Yesterday: A · Emergency fund",
+   "icon": "💰",
+   "narration": "ഇന്നലത്തെ ഉത്തരം, എമർജൻസി ഫണ്ട്! ഡേ ഇരുപത്തിയേഴ്. ഷെയർ വാങ്ങിയാൽ കമ്പനി പണം തരുമോ? ഡിവിഡൻഡ് എന്താണ്?"
+  },
+  {
+   "type": "bullets",
+   "title": "DIVIDEND",
+   "icon": "🍰",
+   "items": [
+    "ലാഭത്തിന്റെ ഒരു പങ്ക്",
+    "Shareholders-ന്",
+    "Bank account-ൽ വരും"
+   ],
+   "narration": "കമ്പനിക്ക് കിട്ടുന്ന ലാഭത്തിന്റെ ഒരു ഭാഗം ഷെയർ ഉടമകൾക്ക് കൊടുക്കുന്നതാണ് ഡിവിഡൻഡ്. അത് നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ടിൽ വരും."
+  },
+  {
+   "type": "steps",
+   "title": "ആർക്ക് കിട്ടും?",
+   "items": [
+    "Record date-ൽ shares വേണം",
+    "Ex-date-ന് മുൻപ് വാങ്ങണം",
+    "Ex-date-ൽ വാങ്ങിയാൽ കിട്ടില്ല"
+   ],
+   "narration": "റെക്കോർഡ് ഡേറ്റിൽ ഡീമാറ്റിൽ ഷെയർ ഉള്ളവർക്കാണ് കിട്ടുക. എക്സ് ഡേറ്റിനോ അതിന് ശേഷമോ വാങ്ങിയാൽ ആ ഡിവിഡൻഡ് കിട്ടില്ല."
+  },
+  {
+   "type": "bullets",
+   "title": "STOIC TIP",
+   "icon": "🧘",
+   "items": [
+    "എല്ലാ കമ്പനിയും തരില്ല",
+    "ഉറപ്പില്ല",
+    "Ex-date-ൽ വില കുറയും"
+   ],
+   "narration": "എല്ലാ കമ്പനികളും ഡിവിഡൻഡ് തരില്ല, ഉറപ്പുമില്ല. എക്സ് ഡേറ്റിൽ ഷെയർ വില സാധാരണ അത്രയും കുറയും. ഡിവിഡൻഡിന് മാത്രം വേണ്ടി ഓടി വാങ്ങരുത്."
+  },
+  {
+   "type": "quiz",
+   "question": "Dividend കിട്ടാൻ എപ്പോൾ വാങ്ങണം?",
+   "options": [
+    "Ex-date-ൽ",
+    "Ex-date-ന് മുൻപ്"
+   ],
+   "narration": "ക്വിസ്! ഡിവിഡൻഡ് കിട്ടാൻ ഷെയർ എപ്പോൾ വാങ്ങണം? എ, എക്സ് ഡേറ്റിൽ. ബി, എക്സ് ഡേറ്റിന് മുൻപ്. കമന്റ് ചെയ്യൂ!"
+  },
+  {
+   "type": "cta",
+   "narration": "സീറോ ടു ഹീറോ സീരീസ് മിസ്സ് ചെയ്യാതിരിക്കാൻ ചാനൽ ഇപ്പോൾ തന്നെ സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
