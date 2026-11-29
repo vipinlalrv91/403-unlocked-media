@@ -29,8 +29,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 24 Diversification: don't put all eggs in one basket
 - [x] 25 MYTH vs FACT: "Tips from WhatsApp groups make money"
 - [x] 26 Emergency fund before investing
-- [ ] 27 Dividends explained
-- [ ] 28 Bonus shares and stock splits
+- [x] 27 Dividends explained
+- [x] 28 Bonus shares and stock splits
 - [ ] 29 Large cap, mid cap, small cap
 - [ ] 30 Market capitalisation
 - [ ] 31 What is EPS?
