@@ -237,12 +237,13 @@ def render(path):
         t_all += nf / FPS
     tot = n / FPS
     import music
-    mw = os.path.join(work, "bg.wav"); music.write_wav(mw, music.score([("calm", tot)], 11))
+    mw = os.path.join(work, "bg.wav")
+    import explainer_music; music.write_wav(mw, explainer_music.explainer_bgm(tot + 0.5, 3))
     vin, vf = [], ""
     for i, (at, c) in enumerate(clips):
         vin += ["-i", c]; msx = int(at * 1000); vf += f"[{i + 2}:a]aresample=44100,aformat=channel_layouts=mono,adelay={msx}|{msx}[v{i}];"
     fc = (vf + "".join(f"[v{i}]" for i in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,apad=whole_dur={tot},asplit=2[nar][nar2];"
-          f"[1:a]aresample=44100,aformat=channel_layouts=mono,volume=0.22,afade=t=in:d=1,afade=t=out:st={tot - 2}:d=2[mus];"
+          f"[1:a]aresample=44100,aformat=channel_layouts=mono,volume=0.30,afade=t=in:d=1,afade=t=out:st={tot - 2}:d=2[mus];"
           "[mus][nar]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[duck];[duck][nar2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     out = os.path.join(ROOT, "videos", slug + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(fr, "%05d.jpg"), "-i", mw, *vin,
