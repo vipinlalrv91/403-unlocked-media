@@ -7,9 +7,10 @@
   "url": "https://www.amazon.in/dp/B098NS6PVG?tag=malayalikart-21",
   "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
   "added": "2026-11-30",
-  "cat": "Cables",
   "short": "Braided Type-C Cable",
-  "brand": "Ambrane"
+  "brand": "Ambrane",
+  "sub": "Cables",
+  "cat": "Electronics"
  },
  {
   "n": 2,
@@ -19,9 +20,10 @@
   "url": "https://www.amazon.in/dp/B0DDHM6D3L?tag=malayalikart-21",
   "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
   "added": "2026-11-30",
-  "cat": "Audio",
   "short": "Type-C Earphones",
-  "brand": "Portronics"
+  "brand": "Portronics",
+  "sub": "Audio",
+  "cat": "Electronics"
  },
  {
   "n": 1,
@@ -31,8 +33,9 @@
   "url": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=malayalikart-21",
   "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
   "added": "2026-11-30",
-  "cat": "Charging",
   "short": "Samsung 25W Charger",
-  "brand": "Samsung"
+  "brand": "Samsung",
+  "sub": "Charging",
+  "cat": "Electronics"
  }
 ]
