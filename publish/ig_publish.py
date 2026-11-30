@@ -34,6 +34,11 @@ def find_user_id(token, username=None):
     """Work out the Instagram professional account id from the token alone (so only the token secret is needed)."""
     if token.startswith("IG"):
         return str(_call(token, "GET", "me", fields="user_id,username")["user_id"])
+    try:   # Page token (what the setup guide makes): the page itself knows its Instagram account
+        a = _call(token, "GET", "me", fields="instagram_business_account{id,username}").get("instagram_business_account")
+        if a: return a["id"]
+    except RuntimeError:
+        pass
     pages = _call(token, "GET", "me/accounts", fields="instagram_business_account{id,username}").get("data", [])
     accts = [p["instagram_business_account"] for p in pages if p.get("instagram_business_account")]
     for a in accts:
