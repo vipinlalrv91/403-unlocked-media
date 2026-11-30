@@ -542,7 +542,7 @@ GOOGLE_FOR = {  # ElevenLabs voice id -> Google Malayalam voice (chosen 25 Nov 2
     "OPggdAvz9vtogYnK5Ge4": "Autonoe",     # Ahalya
     "8VTILyp3oibFrXwPpZJQ": "Gacrux",      # Manthara
 }
-GOOGLE_CHANNEL = {"403": "Puck", "stoic": "Charon", "kadha": "Kore"}
+GOOGLE_CHANNEL = {"403": "Puck", "stoic": "Charon", "kadha": "Kore", "kart": "Achird"}
 GOOGLE_FEMALE = {"Kore", "Aoede", "Despina", "Leda", "Callirrhoe", "Autonoe", "Gacrux"}
 
 def el_remaining():

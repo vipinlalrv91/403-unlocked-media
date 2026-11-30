@@ -10,7 +10,7 @@ import make_short as ms
 
 proj = sys.argv[1]; voice = sys.argv[2] if len(sys.argv) > 2 else "TX3LPaxmHKxFdv7VOQHJ"
 sc = json.load(open(os.path.join(proj, "script.json"), encoding="utf-8"))
-ms.VOICE = voice; ms.CHANNEL = "403"
+ms.VOICE = voice; ms.CHANNEL = os.environ.get("VOICE_CHANNEL", "403")
 need = sum(len(b.get("tts", b["say"])) for b in sc["beats"])
 rem = ms.el_remaining()
 if rem is not None and rem < need + 300:

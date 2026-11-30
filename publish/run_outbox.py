@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Post every due request in outbox/*.json to Instagram + YouTube, then move it to posted/.
 
-Request JSON: {"channel": "403" | "STOIC" | "KADHA", "publish_at": "2026-11-18T10:00:00+05:30", "video_url": "...",
+Request JSON: {"channel": "403" | "STOIC" | "KADHA" | "MALAYALI", "publish_at": "2026-11-18T10:00:00+05:30", "video_url": "...",
                "title": "...", "description": "...", "caption": "...", "tags": [...], "categoryId": "28"}
 Secrets per channel (GitHub Actions env): IG_USER_ID_<CH>, IG_TOKEN_<CH>, YT_REFRESH_<CH>; shared YT_CLIENT_ID, YT_CLIENT_SECRET.
 A platform whose secrets are missing is skipped; a request with no configured platform stays in the outbox."""
 import datetime as dt, glob, json, os, shutil, sys, tempfile, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ig_publish import publish_reel
+from ig_publish import publish_reel, find_user_id
 from yt_upload import upload_short
 
+IG_USERNAME = {"MALAYALI": "malayalikart.in"}
 YT_CHANNEL = {"403": "UCeS13InBe6Upz3qgMcAwgDA", "STOIC": "UCtMTEJfHGHxEeWn1rToKygA", "KADHA": "UC1rMC_lvwPFW6SgNsOsJLdQ"}
 now = dt.datetime.now(dt.timezone.utc); changed = False
 for path in sorted(glob.glob("outbox/*.json")):
@@ -17,7 +18,11 @@ for path in sorted(glob.glob("outbox/*.json")):
     if dt.datetime.fromisoformat(req["publish_at"]) > now:
         print(f"{path}: not due yet ({req['publish_at']})"); continue
     env = lambda k: os.environ.get(k, "").strip()
-    ig_ok = env(f"IG_USER_ID_{ch}") and env(f"IG_TOKEN_{ch}")
+    ig_uid = env(f"IG_USER_ID_{ch}")
+    if env(f"IG_TOKEN_{ch}") and not ig_uid:   # only the token saved (e.g. IG_TOKEN_MALAYALI): look the account id up
+        try: ig_uid = find_user_id(env(f"IG_TOKEN_{ch}"), IG_USERNAME.get(ch))
+        except Exception as e: print(f"{path}: Instagram account lookup failed: {e}")
+    ig_ok = ig_uid and env(f"IG_TOKEN_{ch}")
     # Override per request with "yt_secret" if a token is saved under another name.
     YT_SECRET_FOR = {"403": "403", "STOIC": "KADHA", "KADHA": "STOIC"}  # owner saved tokens swapped: KADHA slot = The Stoic Bull, STOIC slot = Kadhapetti
     yt_secret = req.get("yt_secret", YT_SECRET_FOR.get(ch, ch)).upper()
@@ -34,7 +39,7 @@ for path in sorted(glob.glob("outbox/*.json")):
     only = req.get("only") or ["instagram", "youtube"]
     ig_ok = ig_ok and "instagram" in only; yt_ok = yt_ok and "youtube" in only
     if ig_ok:
-        try: result["instagram"] = publish_reel(env(f"IG_USER_ID_{ch}"), env(f"IG_TOKEN_{ch}"), req["video_url"], req["caption"], req.get("thumbnail_url"))
+        try: result["instagram"] = publish_reel(ig_uid, env(f"IG_TOKEN_{ch}"), req["video_url"], req["caption"], req.get("thumbnail_url"))
         except Exception as e: result["instagram"] = {"error": str(e)}
     else: result["instagram"] = {"skipped": "no secrets"}
     if yt_ok:
