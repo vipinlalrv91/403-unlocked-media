@@ -17,5 +17,18 @@
  "categoryId": "27",
  "madeForKids": false,
  "privacy": "public",
- "kick": "2026-11-30T08:34:03.232854+00:00"
+ "kick": "2026-11-30T08:34:03.232854+00:00",
+ "result": {
+  "posted_at": "2026-11-30T08:35:31.186825+00:00",
+  "instagram": {
+   "error": "Instagram API 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ANBin5ovzkk7EflUd4fjujR\"}}"
+  },
+  "youtube": {
+   "id": "c8mJc7xeXyc",
+   "url": "https://www.youtube.com/shorts/c8mJc7xeXyc",
+   "privacy": "public",
+   "channel_id": "UCtMTEJfHGHxEeWn1rToKygA",
+   "thumbnail": "set"
+  }
+ }
 }
