@@ -1,0 +1,19 @@
+{
+ "title": "3 budget Type-C accessories",
+ "language": "ml",
+ "label": "Budget-ൽ PHONE ACCESSORIES 🔌",
+ "style": {"accent": "#F5BC3A"},
+ "beats": [
+  {"id": "b1", "say": "Budget-ൽ phone-ന് പറ്റിയ മൂന്ന് *accessories*.", "scene": "Charger, earphones and a cable drop onto a table one by one."},
+  {"id": "b2", "say": "ഒന്ന്: Samsung-ന്റെ *25W* charger. Support ചെയ്യുന്ന Samsung phones-ൽ Super Fast Charging കിട്ടും.", "scene": "Charger block close-up, 25W glows, phone battery fills fast."},
+  {"id": "b3", "say": "പക്ഷേ phone *25W* support ചെയ്യണം. Box-ൽ cable ഉണ്ടോ എന്ന് listing-ൽ നോക്കൂ.", "scene": "Phone shows a question mark, a checklist card appears."},
+  {"id": "b4", "say": "രണ്ട്: Portronics Conch Theta, *Type-C* earphones. Jack ഇല്ലാത്ത പുതിയ phones-ന്.", "scene": "Earphones with a glowing Type-C plug; a crossed-out round 3.5mm jack."},
+  {"id": "b5", "say": "മൂന്ന്: Ambrane-ന്റെ 1.5 metre braided *cable*. Charger-ന്റെ port-ന് ചേരുന്ന end ആണോ എന്ന് നോക്കി വാങ്ങൂ.", "scene": "A braided cable unrolls across the table with a 1.5 m tag; two plug ends compared."},
+  {"id": "b6", "say": "Links bio-യിൽ ഉണ്ട്. ഇന്നത്തെ *price* അവിടെ നോക്കൂ. Malayalikart follow ചെയ്യൂ!", "scene": "All three items in a row with a Links in bio sign and #ad tag."}
+ ],
+ "sources": [
+  {"claim": "Samsung 25W adapter gives Super Fast Charging only on supported Samsung phones", "url": "https://www.samsung.com/in/support/mobile-devices/what-is-super-fast-charging/"},
+  {"claim": "Products and tracking links supplied by owner (Amazon.in, tag malayalikart-21)", "url": "https://www.amazon.in/dp/B0D2R2MXXJ"}
+ ],
+ "sfx": [{"beat": "b1", "word": "accessories", "kind": "pop", "db": -12}, {"beat": "b2", "word": "25W", "kind": "whoosh", "db": -14}, {"beat": "b4", "word": "Type-C", "kind": "click", "db": -12}]
+}
