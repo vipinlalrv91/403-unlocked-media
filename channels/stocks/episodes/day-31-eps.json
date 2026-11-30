@@ -1,0 +1,116 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-31",
+ "series": {
+  "day": 31,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: ₹10",
+ "thumb_text": [
+  "EPS എന്താണ്?",
+  "ഒരു share-ന്റെ ലാഭം"
+ ],
+ "title": "EPS എന്താണ്? 💰 ഒരു Share-ന് എത്ര ലാഭം? | Day 31 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 31! EPS (Earnings Per Share) = കമ്പനിയുടെ net profit ÷ ആകെ shares. ഉദാഹരണത്തിന് (hypothetical): ₹100 കോടി profit, 10 കോടി shares → EPS ₹10. ഒരു share-ന് ഏകദേശം എത്ര ലാഭം ഉണ്ടാക്കി എന്ന് EPS കാണിക്കും. വർഷങ്ങളായി EPS സ്ഥിരമായി കൂടുന്നുണ്ടോ എന്ന് നോക്കുന്നത് ഉപകാരപ്രദമാണ്; പക്ഷേ EPS മാത്രം നോക്കി വാങ്ങരുത്. Company annual report-ൽ EPS കാണാം.\n\nEPS (Earnings Per Share) = net profit ÷ number of shares (hypothetical example: ₹100 crore ÷ 10 crore shares = ₹10). Look at the trend over years, and never decide on EPS alone.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #eps #fundamentalanalysis #stockmarket #malayalam #investing #thestoicbull",
+ "tags": [
+  "eps malayalam",
+  "earnings per share malayalam",
+  "fundamental analysis malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://www.investor.gov/introduction-investing/investing-basics/terms-and-definitions/earnings-share"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "ഒരു *share*-ന് എത്ര ലാഭം?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ആയിരം കോടി! ഡേ മുപ്പത്തിയൊന്ന്. ഒരു കമ്പനി ലാഭം ഉണ്ടാക്കി. അതിൽ ഒരു ഷെയറിന്റെ പങ്ക് എത്ര?",
+   "card": {
+    "type": "title",
+    "text": "EPS",
+    "sub": "Earnings Per Share"
+   }
+  },
+  {
+   "tag": "formula",
+   "text": "EPS = *ലാഭം* ÷ shares.",
+   "say": "ഇ പി എസ് എന്നാൽ ഏണിങ്സ് പെർ ഷെയർ. കമ്പനിയുടെ നെറ്റ് പ്രോഫിറ്റിനെ ആകെ ഷെയറുകളുടെ എണ്ണം കൊണ്ട് ഹരിക്കുന്നു.",
+   "card": {
+    "type": "big",
+    "value": "Profit ÷ Shares",
+    "label": "= EPS"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "₹100 കോടി ÷ 10 കോടി = *₹10*",
+   "say": "ഉദാഹരണത്തിന്, ഒരു കമ്പനിക്ക് നൂറ് കോടി ലാഭം, പത്ത് കോടി ഷെയറുകൾ. അപ്പോൾ ഇ പി എസ് പത്ത് രൂപ.",
+   "card": {
+    "type": "big",
+    "value": "₹10",
+    "label": "ഒരു share-ന്റെ ലാഭം",
+    "note": "Hypothetical example"
+   }
+  },
+  {
+   "tag": "trend",
+   "text": "വർഷങ്ങളായുള്ള *trend* നോക്കൂ.",
+   "say": "ഒരു വർഷം മാത്രം നോക്കാതെ, വർഷങ്ങളായി ഇ പി എസ് സ്ഥിരമായി കൂടുന്നുണ്ടോ എന്ന് നോക്കുന്നത് ഉപകാരപ്രദമാണ്.",
+   "card": {
+    "type": "bars",
+    "text": "EPS TREND (ഉദാഹരണം)",
+    "labels": [
+     "Yr 1",
+     "Yr 2",
+     "Yr 3",
+     "Yr 4"
+    ],
+    "values": [
+     6,
+     7,
+     8.5,
+     10
+    ],
+    "hi": 3
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "EPS *മാത്രം* നോക്കി വാങ്ങരുത്.",
+   "say": "ഇ പി എസ് കമ്പനിയുടെ ആനുവൽ റിപ്പോർട്ടിൽ കാണാം. പക്ഷേ ഇ പി എസ് മാത്രം നോക്കി ഒരു ഷെയറും വാങ്ങരുത്.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Annual report-ൽ EPS",
+     "Trend നോക്കൂ",
+     "EPS മാത്രം പോരാ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! അൻപത് കോടി ലാഭം, അഞ്ച് കോടി ഷെയർ. ഇ പി എസ് എത്ര? എ, പത്ത് രൂപ. ബി, അഞ്ച് രൂപ. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "₹50 കോടി ÷ 5 കോടി shares = ?",
+    "options": [
+     "₹10",
+     "₹5"
+    ]
+   }
+  }
+ ]
+}

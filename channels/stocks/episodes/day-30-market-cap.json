@@ -1,0 +1,100 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-30",
+ "series": {
+  "day": 30,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: ₹1,000 കോടി",
+ "thumb_text": [
+  "MARKET CAP",
+  "വില മാത്രം നോക്കരുത്"
+ ],
+ "title": "Share വില കൂടിയാൽ കമ്പനി വലുതാണോ? 🤔 Market Cap | Day 30 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 30! Market capitalisation = ആകെ shares × ഒരു share-ന്റെ വില. ഒരു share-ന്റെ വില മാത്രം നോക്കി കമ്പനി വലുതാണോ ചെറുതാണോ എന്ന് പറയാൻ പറ്റില്ല. ഉദാഹരണത്തിന് (hypothetical): A കമ്പനി ₹5,000 × 10 ലക്ഷം shares = ₹500 കോടി; B കമ്പനി ₹50 × 20 കോടി shares = ₹1,000 കോടി. വില കുറഞ്ഞ share ഉള്ള B ആണ് വലിയ കമ്പനി! Market cap വലിപ്പം കാണിക്കും, പക്ഷേ നല്ല investment ആണോ എന്ന് പറയില്ല.\n\nMarket capitalisation = total shares × share price. A low share price doesn't mean a small company (hypothetical example). Market cap shows size, not whether a stock is a good investment.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #marketcap #stockmarket #investing #malayalam #sharemarket #thestoicbull",
+ "tags": [
+  "market capitalisation malayalam",
+  "market cap malayalam",
+  "share price vs market cap",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://www.amfiindia.com/research-information/other-data/categorization-of-stocks"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Share *വില* കൂടിയാൽ കമ്പനി വലുതാണോ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, നൂറ്റിയൊന്ന് മുതൽ ഇരുന്നൂറ്റിയമ്പത് വരെ! ഡേ മുപ്പത്. ഷെയറിന്റെ വില കൂടുതലാണെങ്കിൽ കമ്പനി വലുതാണോ?",
+   "card": {
+    "type": "question",
+    "label": "PRICE = SIZE?"
+   }
+  },
+  {
+   "tag": "formula",
+   "text": "വലിപ്പം = *Market cap*.",
+   "say": "ഒരു കമ്പനിയുടെ വലിപ്പം അറിയാൻ മാർക്കറ്റ് ക്യാപ് നോക്കണം. ആകെ ഷെയറുകളുടെ എണ്ണം ഗുണം ഒരു ഷെയറിന്റെ വില.",
+   "card": {
+    "type": "big",
+    "value": "Shares × Price",
+    "label": "= Market Cap"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "വില കുറഞ്ഞിട്ടും *B വലുത്*!",
+   "say": "ഉദാഹരണത്തിന്, എ കമ്പനി: അയ്യായിരം രൂപ ഗുണം പത്ത് ലക്ഷം ഷെയർ, അഞ്ഞൂറ് കോടി. ബി കമ്പനി: അമ്പത് രൂപ ഗുണം ഇരുപത് കോടി ഷെയർ, ആയിരം കോടി. വില കുറഞ്ഞ ബി ആണ് വലുത്!",
+   "card": {
+    "type": "bars",
+    "text": "MARKET CAP (₹ കോടി)",
+    "labels": [
+     "A: ₹5,000",
+     "B: ₹50"
+    ],
+    "values": [
+     500,
+     1000
+    ],
+    "hi": 1
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "വലിപ്പം ≠ നല്ല *investment*.",
+   "say": "മാർക്കറ്റ് ക്യാപ് വലിപ്പം മാത്രമാണ് കാണിക്കുന്നത്. അതൊരു നല്ല ഇൻവെസ്റ്റ്മെന്റ് ആണോ എന്ന് പറയില്ല. വില കുറഞ്ഞ ഷെയർ വിലക്കുറവുള്ളതാകണമെന്നുമില്ല.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Price മാത്രം നോക്കരുത്",
+     "Market cap = size",
+     "Size ≠ quality"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! നൂറ് രൂപ വിലയുള്ള പത്ത് കോടി ഷെയറുകൾ, മാർക്കറ്റ് ക്യാപ് എത്ര? എ, നൂറ് കോടി. ബി, ആയിരം കോടി. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "₹100 × 10 കോടി shares = ?",
+    "options": [
+     "₹100 കോടി",
+     "₹1,000 കോടി"
+    ]
+   }
+  }
+ ]
+}

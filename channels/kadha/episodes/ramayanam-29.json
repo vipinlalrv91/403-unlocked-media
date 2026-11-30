@@ -1,0 +1,164 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "source_note": "Retold from Valmiki Ramayana, Aranya Kanda (public domain)",
+ "slug": "ramayanam-29",
+ "thumb_text": [
+  "രാമായണം",
+  "ജടായുവിന്റെ ധീരത"
+ ],
+ "title": "രാമായണം 29 🦅 ജടായുവിന്റെ ധീരത | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 29: സീതയെ രക്ഷിക്കാൻ വൃദ്ധനായ ജടായു രാവണനോട് ധൈര്യത്തോടെ പോരാടുന്നു. ശക്തനായ രാവണന്റെ മുന്നിൽ തളർന്നു വീഴുമ്പോഴും ജടായു പിന്മാറിയില്ല. സീത തന്റെ ആഭരണങ്ങൾ താഴേക്ക് ഇട്ട് രാമന് വഴി കാണിക്കുന്നു 🦅\n\nRamayanam for kids in Malayalam, part 29: Brave old Jatayu fights Ravana to save Sita and falls, never giving up. Sita drops her jewels as a trail for Rama.",
+ "tags": [
+  "ramayanam malayalam",
+  "jatayu bravery story",
+  "jatayu ravana",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ജടായുവിന്റെ ധീരത",
+   "icon": "🦅",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഒരു വലിയ പക്ഷിയുടെ വലിയ ധൈര്യത്തിന്റെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "ജടായു തടയുന്നു",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "jatayu",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 680,
+     "label": "ജടായു",
+     "who": "jatayu"
+    },
+    {
+     "img": "ravana",
+     "x": 0.72,
+     "y": 0.8,
+     "h": 700,
+     "label": "രാവണൻ",
+     "who": "ravana"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സീതയെയും കൊണ്ട് ആകാശത്തിലൂടെ പോകുന്ന രാവണന്റെ മുന്നിൽ ജടായു ചിറകുകൾ വിരിച്ച് നിന്നു."
+    },
+    {
+     "who": "jatayu",
+     "text": "രാവണാ! മറ്റൊരാളുടെ ഭാര്യയെ തട്ടിക്കൊണ്ടുപോകുന്നത് വലിയ തെറ്റാണ്. സീതയെ വിട്ടുതരൂ!"
+    },
+    {
+     "who": "ravana",
+     "text": "വയസ്സനായ പക്ഷീ, വഴിയിൽ നിന്ന് മാറ്! നിനക്ക് എന്നെ തടയാൻ കഴിയില്ല."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "ധീരമായ പോരാട്ടം",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "jatayu",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 680,
+     "label": "ജടായു",
+     "who": "jatayu",
+     "moves": [
+      {
+       "at": "L0+0.5",
+       "x": 0.45,
+       "dur": 0.6
+      },
+      {
+       "at": "L0+1.6",
+       "x": 0.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "img": "ravana",
+     "x": 0.72,
+     "y": 0.8,
+     "h": 700,
+     "label": "രാവണൻ",
+     "who": "ravana"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ജടായു തന്റെ ബലമുള്ള ചിറകുകളും കൊക്കും കൊണ്ട് രാവണന്റെ രഥം തകർത്തു. വയസ്സായിട്ടും ജടായു ഒട്ടും പേടിച്ചില്ല."
+    },
+    {
+     "who": "narrator",
+     "text": "പക്ഷേ രാവണൻ ശക്തനായിരുന്നു. അവസാനം ക്ഷീണിച്ച ജടായു താഴെ വീണു. എന്നിട്ടും സീതയെ രക്ഷിക്കാൻ ശ്രമിച്ചു എന്ന സന്തോഷം ജടായുവിന് ഉണ്ടായിരുന്നു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "സീതയുടെ ആഭരണങ്ങൾ",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 700,
+     "label": "സീത",
+     "who": "sita"
+    }
+   ],
+   "lines": [
+    {
+     "who": "sita",
+     "text": "രാമാ, എന്നെ കണ്ടെത്തണേ!"
+    },
+    {
+     "who": "narrator",
+     "text": "ബുദ്ധിമതിയായ സീത, തന്റെ ആഭരണങ്ങൾ ഓരോന്നായി താഴേക്ക് ഇട്ടു. ഒരു മലമുകളിൽ ഇരുന്ന വാനരന്മാർ അത് കണ്ടു. രാമന് വഴി കാണിക്കാനുള്ള അടയാളം!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "തെറ്റ് കണ്ടാൽ",
+    "പേടിക്കാതെ",
+    "എതിർക്കണം"
+   ],
+   "icon": "🦅",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ജടായുവിനെ പോലെ, തെറ്റ് കണ്ടാൽ പേടിക്കാതെ എതിർക്കണം. നല്ലതിനായി നിൽക്കുന്നവരാണ് യഥാർത്ഥ വീരന്മാർ."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമലക്ഷ്മണന്മാരുടെ തിരച്ചിൽ! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

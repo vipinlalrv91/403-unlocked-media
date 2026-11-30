@@ -1,0 +1,167 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "source_note": "Retold from Valmiki Ramayana, Aranya Kanda (public domain)",
+ "slug": "ramayanam-30",
+ "thumb_text": [
+  "രാമായണം",
+  "സീതയെ തേടി"
+ ],
+ "title": "രാമായണം 30 🙏 രാമലക്ഷ്മണന്മാരുടെ തിരച്ചിൽ; ജടായുവിന്റെ വാക്കുകൾ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 30: ആശ്രമത്തിൽ സീതയില്ല! രാമനും ലക്ഷ്മണനും കാട് മുഴുവൻ തിരയുന്നു. വഴിയിൽ മുറിവേറ്റ ജടായുവിനെ കാണുന്നു. രാവണൻ സീതയെ തെക്കോട്ട് കൊണ്ടുപോയെന്ന് ജടായു പറയുന്നു. തന്റെ സുഹൃത്തിനെ രാമൻ സ്നേഹത്തോടെ യാത്രയാക്കുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 30: Rama and Lakshmana search for Sita and find the wounded Jatayu, who tells them Ravana took her south. Rama lovingly bids farewell to his brave friend.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama searches sita",
+  "jatayu last words",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സീതയെ തേടി",
+   "icon": "🙏",
+   "mood": "sad",
+   "narration": "മക്കളേ, ഇന്ന് രാമൻ സീതയെ തേടി ഇറങ്ങുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "panchavati",
+   "caption": "ആശ്രമം ശൂന്യം",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana"
+    },
+    {
+     "img": "rama_forest",
+     "x": 0.62,
+     "y": 0.8,
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമനും ലക്ഷ്മണനും തിരിച്ച് പഞ്ചവടിയിൽ എത്തി. പക്ഷേ ആശ്രമം ശൂന്യമായിരുന്നു. സീത എവിടെയുമില്ല!"
+    },
+    {
+     "who": "rama",
+     "text": "സീതേ! സീതേ! നീ എവിടെയാണ്?"
+    },
+    {
+     "who": "lakshmana",
+     "text": "ചേട്ടാ, വിഷമിക്കേണ്ട. നമുക്ക് കാട് മുഴുവൻ തിരയാം. സീതാദേവിയെ നമ്മൾ കണ്ടെത്തും."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "മുറിവേറ്റ ജടായു",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "jatayu",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 680,
+     "label": "ജടായു",
+     "who": "jatayu"
+    },
+    {
+     "img": "rama_forest",
+     "x": 0.68,
+     "y": 0.8,
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "moves": [
+      {
+       "at": "L0+1.0",
+       "pose": "rama_forest_bow",
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "തിരയുന്നതിനിടെ, മുറിവേറ്റ് കിടക്കുന്ന ജടായുവിനെ അവർ കണ്ടു. രാമൻ ഓടിച്ചെന്ന് ജടായുവിന്റെ അടുത്ത് ഇരുന്നു."
+    },
+    {
+     "who": "jatayu",
+     "text": "മോനേ രാമാ, രാവണൻ സീതയെ തെക്കോട്ട് കൊണ്ടുപോയി. എനിക്ക് അവളെ രക്ഷിക്കാൻ കഴിഞ്ഞില്ല."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "ഒരു സുഹൃത്തിന്റെ യാത്ര",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama"
+    },
+    {
+     "img": "lakshmana_forest",
+     "x": 0.25,
+     "y": 0.8,
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana"
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama",
+     "text": "ജടായൂ, അങ്ങ് എന്റെ അച്ഛനെ പോലെയാണ്. അങ്ങയുടെ ധൈര്യം ഞാൻ ഒരിക്കലും മറക്കില്ല."
+    },
+    {
+     "who": "narrator",
+     "text": "ജടായു ശാന്തമായി കണ്ണുകൾ അടച്ചു, ആകാശത്തിലേക്ക് യാത്രയായി. രാമൻ ഒരു മകനെ പോലെ ജടായുവിന് എല്ലാ കർമ്മങ്ങളും ചെയ്തു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "സഹായിച്ചവരെ",
+    "ഒരിക്കലും",
+    "മറക്കരുത്"
+   ],
+   "icon": "🙏",
+   "mood": "devotional",
+   "narration": "മക്കളേ, നമ്മളെ സഹായിച്ചവരെയും സ്നേഹിച്ചവരെയും ഒരിക്കലും മറക്കരുത്. നന്ദിയുള്ള മനസ്സാണ് ഏറ്റവും വലിയ സമ്പത്ത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ശബരിയുടെ സ്നേഹവും ഭക്തിയും! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
