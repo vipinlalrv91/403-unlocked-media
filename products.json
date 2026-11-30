@@ -10,7 +10,18 @@
   "short": "Braided Type-C Cable",
   "brand": "Ambrane",
   "sub": "Cables",
-  "cat": "Electronics"
+  "cat": "Electronics",
+  "pick": true,
+  "pros": [
+   "1.5 m length: easy to use while charging",
+   "Braided outer cover",
+   "Type-C"
+  ],
+  "cons": [
+   "Check which ends (USB-A or Type-C) match your charger",
+   "Check the supported wattage in the listing"
+  ],
+  "review": "Bed-ൽ ഇരുന്ന് phone use ചെയ്യാൻ 1.5 metre നീളം സഹായിക്കും. Braided cover ആണ്. വാങ്ങുമ്പോൾ ഒരു അറ്റം USB-A ആണോ Type-C ആണോ എന്ന് നോക്കി, നിങ്ങളുടെ charger-ന് ചേരുന്നത് എടുക്കൂ."
  },
  {
   "n": 2,
@@ -23,7 +34,18 @@
   "short": "Type-C Earphones",
   "brand": "Portronics",
   "sub": "Audio",
-  "cat": "Electronics"
+  "cat": "Electronics",
+  "pick": true,
+  "pros": [
+   "Type-C plug: no adapter needed",
+   "Wired: no battery to charge",
+   "Budget range"
+  ],
+  "cons": [
+   "Only for phones with a Type-C port",
+   "Check Type-C audio compatibility in the listing"
+  ],
+  "review": "Headphone jack ഇല്ലാത്ത പുതിയ phones-ന് adapter ഇല്ലാതെ നേരിട്ട് കുത്താം. Charge ചെയ്യേണ്ട കാര്യമില്ല. വാങ്ങുന്നതിന് മുൻപ് നിങ്ങളുടെ phone model listing-ലെ compatibility-യിൽ ഉണ്ടോ എന്ന് നോക്കൂ."
  },
  {
   "n": 1,
@@ -36,6 +58,17 @@
   "short": "Samsung 25W Charger",
   "brand": "Samsung",
   "sub": "Charging",
-  "cat": "Electronics"
+  "cat": "Electronics",
+  "pick": true,
+  "pros": [
+   "Samsung original adapter",
+   "Super Fast Charging on supported Samsung phones",
+   "USB Type-C output port"
+  ],
+  "cons": [
+   "Phone must support 25W to get full speed",
+   "Cable may not be in the box: check the listing"
+  ],
+  "review": "Samsung phone-ന് original charger വേണമെങ്കിൽ ഇത് നോക്കാം. Super Fast Charging കിട്ടാൻ phone 25W support ചെയ്യണം. പഴയ phones-ൽ സാധാരണ speed മാത്രം. Box-ൽ cable ഉണ്ടോ എന്ന് listing-ൽ ഉറപ്പാക്കൂ."
  }
 ]
