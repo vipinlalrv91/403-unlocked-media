@@ -8,4 +8,4 @@
   tested it; caption ends with "#ad As an Amazon Associate I earn from qualifying purchases."; never Amazon product photos (own drawings only).
 - Publish: outbox JSON with "channel": "MALAYALI" (secret IG_TOKEN_MALAYALI; YouTube once YT_REFRESH_MALAYALI exists).
 - Link-in-bio page: branch `gh-pages` (index.html + products.json + img/). Add each new product to products.json with the next number,
-  its own image in img/, the reel link; push gh-pages. Served by GitHub Pages once enabled (Settings > Pages > gh-pages / root).
+  its own image in img/, the reel link; push gh-pages. Served by GitHub Pages at https://links.malayalikart.in (CNAME file in gh-pages; DNS: CNAME links -> vipinlalrv91.github.io in the malayalikart.in cPanel Zone Editor). Newest product = highest number = shown first.
