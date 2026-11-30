@@ -5,7 +5,7 @@
   "note": "Braided cable. Charger-ന്റെ port-ന് ചേരുന്ന end ആണോ എന്ന് നോക്കി വാങ്ങൂ.",
   "img": "img/cable.jpg",
   "url": "https://www.amazon.in/dp/B098NS6PVG?tag=malayalikart-21",
-  "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
+  "reel": true,
   "added": "2026-11-30",
   "short": "Braided Type-C Cable",
   "brand": "Ambrane",
@@ -29,7 +29,7 @@
   "note": "3.5mm jack ഇല്ലാത്ത Type-C phones-ന്.",
   "img": "img/earphones.jpg",
   "url": "https://www.amazon.in/dp/B0DDHM6D3L?tag=malayalikart-21",
-  "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
+  "reel": true,
   "added": "2026-11-30",
   "short": "Type-C Earphones",
   "brand": "Portronics",
@@ -53,7 +53,7 @@
   "note": "Support ചെയ്യുന്ന Samsung phones-ൽ Super Fast Charging. Box-ൽ cable ഉണ്ടോ എന്ന് listing-ൽ നോക്കൂ.",
   "img": "img/charger.jpg",
   "url": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=malayalikart-21",
-  "reel": "https://www.instagram.com/reel/DgXCR_Qpqzj/",
+  "reel": true,
   "added": "2026-11-30",
   "short": "Samsung 25W Charger",
   "brand": "Samsung",
@@ -70,5 +70,1105 @@
    "Cable may not be in the box: check the listing"
   ],
   "review": "Samsung phone-ന് original charger വേണമെങ്കിൽ ഇത് നോക്കാം. Super Fast Charging കിട്ടാൻ phone 25W support ചെയ്യണം. പഴയ phones-ൽ സാധാരണ speed മാത്രം. Box-ൽ cable ഉണ്ടോ എന്ന് listing-ൽ ഉറപ്പാക്കൂ."
+ },
+ {
+  "n": 4,
+  "name": "Xiaomi Power Bank 4i 20000mAh 33W",
+  "short": "20000mAh Power Bank",
+  "brand": "Xiaomi",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "img": "img/B0DCNZGW36.jpg",
+  "url": "https://www.amazon.in/dp/B0DCNZGW36?tag=malayalikart-21",
+  "pros": [
+   "33W two-way fast charging via Type-C",
+   "20000mAh capacity for multiple phone charges",
+   "12-layer circuit protection"
+  ],
+  "cons": [
+   "Not pocket-sized; check weight in listing",
+   "Check which cable comes in box"
+  ],
+  "pick": true,
+  "note": "33W two-way fast charging via Type-C. ശ്രദ്ധിക്കൂ: Not pocket-sized; check weight in listing.",
+  "review": "Xiaomi-ന്റെ 20000mAh Power Bank. പ്രധാന ഗുണങ്ങൾ: 33W two-way fast charging via Type-C, 20000mAh capacity for multiple phone charges. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Not pocket-sized; check weight in listing."
+ },
+ {
+  "n": 5,
+  "name": "Noise 20W Fast Charger Adapter, Dual Port",
+  "short": "20W Dual Charger",
+  "brand": "Noise",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "img": "img/B0FKMM61N2.jpg",
+  "url": "https://www.amazon.in/dp/B0FKMM61N2?tag=malayalikart-21",
+  "pros": [
+   "One USB-C and one USB-A port",
+   "Compact body, easy to carry",
+   "BIS certified with overcharge protection"
+  ],
+  "cons": [
+   "Check if a cable is in box",
+   "20W total; slower for laptops"
+  ],
+  "pick": true,
+  "note": "One USB-C and one USB-A port. ശ്രദ്ധിക്കൂ: Check if a cable is in box.",
+  "review": "Noise-ന്റെ 20W Dual Charger. പ്രധാന ഗുണങ്ങൾ: One USB-C and one USB-A port, Compact body, easy to carry. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check if a cable is in box."
+ },
+ {
+  "n": 6,
+  "name": "OnePlus Nord Buds 3r TWS Earbuds",
+  "short": "Nord Buds 3r",
+  "brand": "OnePlus",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "img": "img/B0FMDL81GS.jpg",
+  "url": "https://www.amazon.in/dp/B0FMDL81GS?tag=malayalikart-21",
+  "pros": [
+   "Up to 54 hours playback with case",
+   "12.4mm titanium-coated drivers",
+   "2-mic AI call noise cancellation"
+  ],
+  "cons": [
+   "AI translation needs a OnePlus phone",
+   "No active noise cancellation listed"
+  ],
+  "pick": false,
+  "note": "Up to 54 hours playback with case. ശ്രദ്ധിക്കൂ: AI translation needs a OnePlus phone.",
+  "review": "OnePlus-ന്റെ Nord Buds 3r. പ്രധാന ഗുണങ്ങൾ: Up to 54 hours playback with case, 12.4mm titanium-coated drivers. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: AI translation needs a OnePlus phone."
+ },
+ {
+  "n": 7,
+  "name": "boAt Rockerz 255 Pro+ Bluetooth Neckband",
+  "short": "Rockerz 255 Pro+",
+  "brand": "boAt",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "img": "img/B08TV2P1N8.jpg",
+  "url": "https://www.amazon.in/dp/B08TV2P1N8?tag=malayalikart-21",
+  "pros": [
+   "Up to 60 hours battery",
+   "10 minutes charge gives 20 hours",
+   "IPX7 water and sweat resistance"
+  ],
+  "cons": [
+   "Neckband style, not true wireless buds",
+   "10mm drivers; not for audiophile listening"
+  ],
+  "pick": false,
+  "note": "Up to 60 hours battery. ശ്രദ്ധിക്കൂ: Neckband style, not true wireless buds.",
+  "review": "boAt-ന്റെ Rockerz 255 Pro+. പ്രധാന ഗുണങ്ങൾ: Up to 60 hours battery, 10 minutes charge gives 20 hours. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Neckband style, not true wireless buds."
+ },
+ {
+  "n": 8,
+  "name": "JBL C100SI Wired In-Ear Earphones with Mic",
+  "short": "Wired Earphones",
+  "brand": "JBL",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "img": "img/B01DEWVZ2C.jpg",
+  "url": "https://www.amazon.in/dp/B01DEWVZ2C?tag=malayalikart-21",
+  "pros": [
+   "3.5mm jack with in-line mic",
+   "Three ear tip sizes included",
+   "1.2m cable, one-button remote"
+  ],
+  "cons": [
+   "Needs 3.5mm port; many phones lack it",
+   "Wired, no Bluetooth"
+  ],
+  "pick": false,
+  "note": "3.5mm jack with in-line mic. ശ്രദ്ധിക്കൂ: Needs 3.5mm port; many phones lack it.",
+  "review": "JBL-ന്റെ Wired Earphones. പ്രധാന ഗുണങ്ങൾ: 3.5mm jack with in-line mic, Three ear tip sizes included. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs 3.5mm port; many phones lack it."
+ },
+ {
+  "n": 9,
+  "name": "Portronics Konnect X 60W Type-C to Type-C Cable",
+  "short": "60W C-to-C Cable",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Cables",
+  "img": "img/B0CV42PXQN.jpg",
+  "url": "https://www.amazon.in/dp/B0CV42PXQN?tag=malayalikart-21",
+  "pros": [
+   "Up to 60W PD fast charging",
+   "Nylon braided, tangle-free jacket",
+   "Supports data transfer too"
+  ],
+  "cons": [
+   "Type-C on both ends; no USB-A",
+   "1 metre length only"
+  ],
+  "pick": false,
+  "note": "Up to 60W PD fast charging. ശ്രദ്ധിക്കൂ: Type-C on both ends; no USB-A.",
+  "review": "Portronics-ന്റെ 60W C-to-C Cable. പ്രധാന ഗുണങ്ങൾ: Up to 60W PD fast charging, Nylon braided, tangle-free jacket. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Type-C on both ends; no USB-A."
+ },
+ {
+  "n": 10,
+  "name": "Ambrane 360 Rotation Foldable Mobile Stand",
+  "short": "Rotating Phone Stand",
+  "brand": "Ambrane",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "img": "img/B0CQLXQKGR.jpg",
+  "url": "https://www.amazon.in/dp/B0CQLXQKGR?tag=malayalikart-21",
+  "pros": [
+   "Rotates a full 360 degrees",
+   "Angle adjusts from 0 to 90",
+   "Bottom cutout for charging while in use"
+  ],
+  "cons": [
+   "Desk use only, not for car",
+   "Check fit with heavy phone cases"
+  ],
+  "pick": false,
+  "note": "Rotates a full 360 degrees. ശ്രദ്ധിക്കൂ: Desk use only, not for car.",
+  "review": "Ambrane-ന്റെ Rotating Phone Stand. പ്രധാന ഗുണങ്ങൾ: Rotates a full 360 degrees, Angle adjusts from 0 to 90. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Desk use only, not for car."
+ },
+ {
+  "n": 11,
+  "name": "TECHONTO 22mm Silicone Magnetic Watch Strap",
+  "short": "22mm Watch Strap",
+  "brand": "TECHONTO",
+  "cat": "Electronics",
+  "sub": "Wearables",
+  "img": "img/B0C8ZCWKGF.jpg",
+  "url": "https://www.amazon.in/dp/B0C8ZCWKGF?tag=malayalikart-21",
+  "pros": [
+   "Soft silicone, sweat-friendly band",
+   "Folding magnetic lock stays secure",
+   "Quick-release pins for easy fitting"
+  ],
+  "cons": [
+   "Fits only 22mm lug watches",
+   "Check your watch model in listing"
+  ],
+  "pick": false,
+  "note": "Soft silicone, sweat-friendly band. ശ്രദ്ധിക്കൂ: Fits only 22mm lug watches.",
+  "review": "TECHONTO-ന്റെ 22mm Watch Strap. പ്രധാന ഗുണങ്ങൾ: Soft silicone, sweat-friendly band, Folding magnetic lock stays secure. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits only 22mm lug watches."
+ },
+ {
+  "n": 12,
+  "name": "Portronics Car Power 16 51W Dual Car Charger",
+  "short": "51W Car Charger",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "img": "img/B0C5QZZHP7.jpg",
+  "url": "https://www.amazon.in/dp/B0C5QZZHP7?tag=malayalikart-21",
+  "pros": [
+   "33W Type-C PD plus 18W USB",
+   "Charges two devices at once",
+   "Built-in safety protections"
+  ],
+  "cons": [
+   "Check if a cable is in box",
+   "Fits 12V car socket only"
+  ],
+  "pick": false,
+  "note": "33W Type-C PD plus 18W USB. ശ്രദ്ധിക്കൂ: Check if a cable is in box.",
+  "review": "Portronics-ന്റെ 51W Car Charger. പ്രധാന ഗുണങ്ങൾ: 33W Type-C PD plus 18W USB, Charges two devices at once. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check if a cable is in box."
+ },
+ {
+  "n": 13,
+  "name": "Portronics Clamp M2 Car Mobile Holder",
+  "short": "Car Phone Holder",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "img": "img/B0B6HM36Z8.jpg",
+  "url": "https://www.amazon.in/dp/B0B6HM36Z8?tag=malayalikart-21",
+  "pros": [
+   "Suction cup for dashboard or windshield",
+   "One-push button phone release",
+   "360-degree rotating cradle"
+  ],
+  "cons": [
+   "Fits phones of about 4 to 6 inches",
+   "Suction may weaken on textured dashboards"
+  ],
+  "pick": false,
+  "note": "Suction cup for dashboard or windshield. ശ്രദ്ധിക്കൂ: Fits phones of about 4 to 6 inches.",
+  "review": "Portronics-ന്റെ Car Phone Holder. പ്രധാന ഗുണങ്ങൾ: Suction cup for dashboard or windshield, One-push button phone release. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits phones of about 4 to 6 inches."
+ },
+ {
+  "n": 14,
+  "name": "Digitek DTR 490 LW Tripod with Phone Holder",
+  "short": "Phone Tripod",
+  "brand": "Digitek",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "img": "img/B0FJ8VXQ55.jpg",
+  "url": "https://www.amazon.in/dp/B0FJ8VXQ55?tag=malayalikart-21",
+  "pros": [
+   "Aluminium legs with rubber feet",
+   "Height 1.64 to 4.92 feet",
+   "Pan head with quick release plate"
+  ],
+  "cons": [
+   "Not a selfie stick, no Bluetooth remote listed",
+   "Folded length is 1.88 feet"
+  ],
+  "pick": false,
+  "note": "Aluminium legs with rubber feet. ശ്രദ്ധിക്കൂ: Not a selfie stick, no Bluetooth remote listed.",
+  "review": "Digitek-ന്റെ Phone Tripod. പ്രധാന ഗുണങ്ങൾ: Aluminium legs with rubber feet, Height 1.64 to 4.92 feet. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Not a selfie stick, no Bluetooth remote listed."
+ },
+ {
+  "n": 15,
+  "name": "Portronics SoundDrum 1 12W Bluetooth Speaker",
+  "short": "12W BT Speaker",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "img": "img/B095HBHKHB.jpg",
+  "url": "https://www.amazon.in/dp/B095HBHKHB?tag=malayalikart-21",
+  "pros": [
+   "12W output with 360-degree sound",
+   "Bluetooth 5.3 connection",
+   "Plays MP3 from USB drive"
+  ],
+  "cons": [
+   "No waterproof rating in key features",
+   "12W suits rooms, not outdoor parties"
+  ],
+  "pick": false,
+  "note": "12W output with 360-degree sound. ശ്രദ്ധിക്കൂ: No waterproof rating in key features.",
+  "review": "Portronics-ന്റെ 12W BT Speaker. പ്രധാന ഗുണങ്ങൾ: 12W output with 360-degree sound, Bluetooth 5.3 connection. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: No waterproof rating in key features."
+ },
+ {
+  "n": 16,
+  "name": "Bajaj Rex 500W Mixer Grinder, 3 Steel Jars",
+  "short": "500W Mixer Grinder",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Mixers",
+  "img": "img/B00HVXS7WC.jpg",
+  "url": "https://www.amazon.in/dp/B00HVXS7WC?tag=malayalikart-21",
+  "pros": [
+   "Three stainless steel jars included",
+   "1.2L, 0.8L and 0.3L jar sizes",
+   "1-year motor warranty"
+  ],
+  "cons": [
+   "500W; tough grinding may take longer",
+   "Some burning smell on first use"
+  ],
+  "pick": true,
+  "note": "Three stainless steel jars included. ശ്രദ്ധിക്കൂ: 500W; tough grinding may take longer.",
+  "review": "Bajaj-ന്റെ 500W Mixer Grinder. പ്രധാന ഗുണങ്ങൾ: Three stainless steel jars included, 1.2L, 0.8L and 0.3L jar sizes. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: 500W; tough grinding may take longer."
+ },
+ {
+  "n": 17,
+  "name": "Bajaj DX-7 1000W Dry Iron",
+  "short": "1000W Dry Iron",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Irons",
+  "img": "img/B008YW8M0G.jpg",
+  "url": "https://www.amazon.in/dp/B008YW8M0G?tag=malayalikart-21",
+  "pros": [
+   "Non-stick coated golden soleplate",
+   "Cool-touch body with comfortable grip",
+   "360-degree swivel cord, thermal fuse"
+  ],
+  "cons": [
+   "Dry iron; no steam function",
+   "Corded, needs a nearby socket"
+  ],
+  "pick": true,
+  "note": "Non-stick coated golden soleplate. ശ്രദ്ധിക്കൂ: Dry iron; no steam function.",
+  "review": "Bajaj-ന്റെ 1000W Dry Iron. പ്രധാന ഗുണങ്ങൾ: Non-stick coated golden soleplate, Cool-touch body with comfortable grip. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Dry iron; no steam function."
+ },
+ {
+  "n": 18,
+  "name": "Pigeon Amaze Plus 1.5L Electric Kettle",
+  "short": "1.5L Electric Kettle",
+  "brand": "Pigeon",
+  "cat": "Home Appliances",
+  "sub": "Kettles",
+  "img": "img/B07WMS7TWB.jpg",
+  "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=malayalikart-21",
+  "pros": [
+   "1.5 litre stainless steel body",
+   "Cordless pour from swivel base",
+   "Auto shut-off when water boils"
+  ],
+  "cons": [
+   "Steel body gets hot outside",
+   "For boiling water; avoid milk inside"
+  ],
+  "pick": false,
+  "note": "1.5 litre stainless steel body. ശ്രദ്ധിക്കൂ: Steel body gets hot outside.",
+  "review": "Pigeon-ന്റെ 1.5L Electric Kettle. പ്രധാന ഗുണങ്ങൾ: 1.5 litre stainless steel body, Cordless pour from swivel base. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Steel body gets hot outside."
+ },
+ {
+  "n": 19,
+  "name": "V-Guard Spinny Pro 180mm Table & Wall Fan",
+  "short": "Table & Wall Fan",
+  "brand": "V-Guard",
+  "cat": "Home Appliances",
+  "sub": "Fans",
+  "img": "img/B0D31RPCJ6.jpg",
+  "url": "https://www.amazon.in/dp/B0D31RPCJ6?tag=malayalikart-21",
+  "pros": [
+   "Works as table or wall fan",
+   "Copper motor with thermal overload protection",
+   "2-year warranty"
+  ],
+  "cons": [
+   "Small 180mm sweep; personal fan",
+   "Wall mounting needs drilling"
+  ],
+  "pick": false,
+  "note": "Works as table or wall fan. ശ്രദ്ധിക്കൂ: Small 180mm sweep; personal fan.",
+  "review": "V-Guard-ന്റെ Table & Wall Fan. പ്രധാന ഗുണങ്ങൾ: Works as table or wall fan, Copper motor with thermal overload protection. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Small 180mm sweep; personal fan."
+ },
+ {
+  "n": 20,
+  "name": "Bajaj 1500W Immersion Water Heater Rod",
+  "short": "1500W Immersion Rod",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Water Heaters",
+  "img": "img/B00ABMASXG.jpg",
+  "url": "https://www.amazon.in/dp/B00ABMASXG?tag=malayalikart-21",
+  "pros": [
+   "No installation required",
+   "ISI certified, nickel-plated element",
+   "2-year product warranty"
+  ],
+  "cons": [
+   "Use only in plastic bucket, never metal",
+   "Switch off before touching water"
+  ],
+  "pick": false,
+  "note": "No installation required. ശ്രദ്ധിക്കൂ: Use only in plastic bucket, never metal.",
+  "review": "Bajaj-ന്റെ 1500W Immersion Rod. പ്രധാന ഗുണങ്ങൾ: No installation required, ISI certified, nickel-plated element. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Use only in plastic bucket, never metal."
+ },
+ {
+  "n": 21,
+  "name": "AGARO Regal 800W Handheld Vacuum Cleaner",
+  "short": "Handheld Vacuum",
+  "brand": "AGARO",
+  "cat": "Home Appliances",
+  "sub": "Cleaning",
+  "img": "img/B07SRM58TP.jpg",
+  "url": "https://www.amazon.in/dp/B07SRM58TP?tag=malayalikart-21",
+  "pros": [
+   "800W motor with 6.5 kPa suction",
+   "Crevice nozzle for tight corners",
+   "0.8L dust container"
+  ],
+  "cons": [
+   "Dry vacuuming only, not for water",
+   "Corded; range limited by cable"
+  ],
+  "pick": false,
+  "note": "800W motor with 6.5 kPa suction. ശ്രദ്ധിക്കൂ: Dry vacuuming only, not for water.",
+  "review": "AGARO-ന്റെ Handheld Vacuum. പ്രധാന ഗുണങ്ങൾ: 800W motor with 6.5 kPa suction, Crevice nozzle for tight corners. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Dry vacuuming only, not for water."
+ },
+ {
+  "n": 22,
+  "name": "Prestige PIC 20 1600W Induction Cooktop",
+  "short": "Induction Cooktop",
+  "brand": "Prestige",
+  "cat": "Home Appliances",
+  "sub": "Cooktops",
+  "img": "img/B00YMJ0OI8.jpg",
+  "url": "https://www.amazon.in/dp/B00YMJ0OI8?tag=malayalikart-21",
+  "pros": [
+   "8 preset Indian menu options",
+   "Surge protection up to 4KV",
+   "Built-in timer"
+  ],
+  "cons": [
+   "Needs flat induction-base cookware",
+   "1600W; check home wiring load"
+  ],
+  "pick": false,
+  "note": "8 preset Indian menu options. ശ്രദ്ധിക്കൂ: Needs flat induction-base cookware.",
+  "review": "Prestige-ന്റെ Induction Cooktop. പ്രധാന ഗുണങ്ങൾ: 8 preset Indian menu options, Surge protection up to 4KV. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs flat induction-base cookware."
+ },
+ {
+  "n": 23,
+  "name": "Orpat HHB-100E 250W Hand Blender",
+  "short": "Hand Blender",
+  "brand": "Orpat",
+  "cat": "Home Appliances",
+  "sub": "Blenders",
+  "img": "img/B00A7PLVU6.jpg",
+  "url": "https://www.amazon.in/dp/B00A7PLVU6?tag=malayalikart-21",
+  "pros": [
+   "Stainless steel blade",
+   "Comfort grip with safe switch",
+   "Easy to store and wash"
+  ],
+  "cons": [
+   "250W; not for hard grinding",
+   "Check box contents; only blender stick listed"
+  ],
+  "pick": false,
+  "note": "Stainless steel blade. ശ്രദ്ധിക്കൂ: 250W; not for hard grinding.",
+  "review": "Orpat-ന്റെ Hand Blender. പ്രധാന ഗുണങ്ങൾ: Stainless steel blade, Comfort grip with safe switch. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: 250W; not for hard grinding."
+ },
+ {
+  "n": 24,
+  "name": "Hawkins Futura 28cm Non-Stick Dosa Tawa",
+  "short": "28cm Dosa Tawa",
+  "brand": "Hawkins",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "img": "img/B00KIL5E98.jpg",
+  "url": "https://www.amazon.in/dp/B00KIL5E98?tag=malayalikart-21",
+  "pros": [
+   "Hard anodised base with non-stick coating",
+   "Fast and even heat spread",
+   "Patented long-lasting coating process"
+  ],
+  "cons": [
+   "Lid not included",
+   "Check induction compatibility before buying"
+  ],
+  "pick": true,
+  "note": "Hard anodised base with non-stick coating. ശ്രദ്ധിക്കൂ: Lid not included.",
+  "review": "Hawkins-ന്റെ 28cm Dosa Tawa. പ്രധാന ഗുണങ്ങൾ: Hard anodised base with non-stick coating, Fast and even heat spread. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Lid not included."
+ },
+ {
+  "n": 25,
+  "name": "Prestige Popular 3L Aluminium Pressure Cooker",
+  "short": "3L Pressure Cooker",
+  "brand": "Prestige",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "img": "img/B002RL8X9U.jpg",
+  "url": "https://www.amazon.in/dp/B002RL8X9U?tag=malayalikart-21",
+  "pros": [
+   "Ideal for 3 to 4 members",
+   "Virgin aluminium with anti-bulge base",
+   "Precision weight valve"
+  ],
+  "cons": [
+   "Listed for gas; check induction support",
+   "Outer-lid design; check gasket fit"
+  ],
+  "pick": true,
+  "note": "Ideal for 3 to 4 members. ശ്രദ്ധിക്കൂ: Listed for gas; check induction support.",
+  "review": "Prestige-ന്റെ 3L Pressure Cooker. പ്രധാന ഗുണങ്ങൾ: Ideal for 3 to 4 members, Virgin aluminium with anti-bulge base. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Listed for gas; check induction support."
+ },
+ {
+  "n": 26,
+  "name": "CELLO Checkers 18-Piece Airtight Storage Set",
+  "short": "18-pc Storage Set",
+  "brand": "CELLO",
+  "cat": "Kitchen",
+  "sub": "Storage",
+  "img": "img/B01LYBZX6Y.jpg",
+  "url": "https://www.amazon.in/dp/B01LYBZX6Y?tag=malayalikart-21",
+  "pros": [
+   "18 containers in three sizes",
+   "Airtight lids, BPA-free plastic",
+   "Stackable to save shelf space"
+  ],
+  "cons": [
+   "Plastic, not glass or steel",
+   "Not for hot oil or heating"
+  ],
+  "pick": false,
+  "note": "18 containers in three sizes. ശ്രദ്ധിക്കൂ: Plastic, not glass or steel.",
+  "review": "CELLO-ന്റെ 18-pc Storage Set. പ്രധാന ഗുണങ്ങൾ: 18 containers in three sizes, Airtight lids, BPA-free plastic. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Plastic, not glass or steel."
+ },
+ {
+  "n": 27,
+  "name": "AGARO Galaxy 6-Piece Kitchen Knife Set",
+  "short": "6-pc Knife Set",
+  "brand": "AGARO",
+  "cat": "Kitchen",
+  "sub": "Knives",
+  "img": "img/B083M7M1BS.jpg",
+  "url": "https://www.amazon.in/dp/B083M7M1BS?tag=malayalikart-21",
+  "pros": [
+   "Four knives plus scissors and block",
+   "High-carbon stainless steel blades",
+   "Triple-riveted non-slip handles"
+  ],
+  "cons": [
+   "Hand wash only",
+   "Sharp blades; store away from children"
+  ],
+  "pick": false,
+  "note": "Four knives plus scissors and block. ശ്രദ്ധിക്കൂ: Hand wash only.",
+  "review": "AGARO-ന്റെ 6-pc Knife Set. പ്രധാന ഗുണങ്ങൾ: Four knives plus scissors and block, High-carbon stainless steel blades. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Hand wash only."
+ },
+ {
+  "n": 28,
+  "name": "Butterfly Premium 900ml Vegetable Chopper",
+  "short": "900ml Pull Chopper",
+  "brand": "Butterfly",
+  "cat": "Kitchen",
+  "sub": "Tools",
+  "img": "img/B085F2HVF9.jpg",
+  "url": "https://www.amazon.in/dp/B085F2HVF9?tag=malayalikart-21",
+  "pros": [
+   "Pull-string chopping, no electricity",
+   "Three stainless steel blades",
+   "Unbreakable ABS plastic body"
+  ],
+  "cons": [
+   "Small batches only at 900ml",
+   "Blades need careful cleaning"
+  ],
+  "pick": false,
+  "note": "Pull-string chopping, no electricity. ശ്രദ്ധിക്കൂ: Small batches only at 900ml.",
+  "review": "Butterfly-ന്റെ 900ml Pull Chopper. പ്രധാന ഗുണങ്ങൾ: Pull-string chopping, no electricity, Three stainless steel blades. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Small batches only at 900ml."
+ },
+ {
+  "n": 29,
+  "name": "Milton Flip Lid 1000 Thermosteel Bottle 1L",
+  "short": "1L Steel Bottle",
+  "brand": "Milton",
+  "cat": "Kitchen",
+  "sub": "Bottles",
+  "img": "img/B00MIYM0VS.jpg",
+  "url": "https://www.amazon.in/dp/B00MIYM0VS?tag=malayalikart-21",
+  "pros": [
+   "Keeps drinks hot or cold 24 hours",
+   "SS304 steel inside and outside",
+   "Leak-proof flip lid, ISI certified"
+  ],
+  "cons": [
+   "Check care notes before using dishwasher",
+   "Narrow mouth; harder to add ice"
+  ],
+  "pick": false,
+  "note": "Keeps drinks hot or cold 24 hours. ശ്രദ്ധിക്കൂ: Check care notes before using dishwasher.",
+  "review": "Milton-ന്റെ 1L Steel Bottle. പ്രധാന ഗുണങ്ങൾ: Keeps drinks hot or cold 24 hours, SS304 steel inside and outside. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check care notes before using dishwasher."
+ },
+ {
+  "n": 30,
+  "name": "Milton Executive Lunch Box with 3 Containers",
+  "short": "Insulated Lunch Box",
+  "brand": "Milton",
+  "cat": "Kitchen",
+  "sub": "Lunch Boxes",
+  "img": "img/B0D72HTWHM.jpg",
+  "url": "https://www.amazon.in/dp/B0D72HTWHM?tag=malayalikart-21",
+  "pros": [
+   "Two 280ml steel round containers",
+   "One microwave-safe oval container",
+   "Insulated carry bag with cutlery"
+  ],
+  "cons": [
+   "Steel containers not microwave safe",
+   "Small portions for big eaters"
+  ],
+  "pick": false,
+  "note": "Two 280ml steel round containers. ശ്രദ്ധിക്കൂ: Steel containers not microwave safe.",
+  "review": "Milton-ന്റെ Insulated Lunch Box. പ്രധാന ഗുണങ്ങൾ: Two 280ml steel round containers, One microwave-safe oval container. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Steel containers not microwave safe."
+ },
+ {
+  "n": 31,
+  "name": "Herrlich Homes 304 Steel Chopping Board 42x32cm",
+  "short": "Steel Chopping Board",
+  "brand": "Herrlich Homes",
+  "cat": "Kitchen",
+  "sub": "Tools",
+  "img": "img/B09VGNLG6Z.jpg",
+  "url": "https://www.amazon.in/dp/B09VGNLG6Z?tag=malayalikart-21",
+  "pros": [
+   "304 stainless steel, non-porous surface",
+   "Lip edge stops board sliding",
+   "Free rolling pin included"
+  ],
+  "cons": [
+   "Steel surface can dull knives faster",
+   "42x32cm; check counter space"
+  ],
+  "pick": false,
+  "note": "304 stainless steel, non-porous surface. ശ്രദ്ധിക്കൂ: Steel surface can dull knives faster.",
+  "review": "Herrlich Homes-ന്റെ Steel Chopping Board. പ്രധാന ഗുണങ്ങൾ: 304 stainless steel, non-porous surface, Lip edge stops board sliding. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Steel surface can dull knives faster."
+ },
+ {
+  "n": 32,
+  "name": "Sumeet Stainless Steel Masala Box, Medium",
+  "short": "Steel Masala Box",
+  "brand": "Sumeet",
+  "cat": "Kitchen",
+  "sub": "Storage",
+  "img": "img/B07C5Y29D5.jpg",
+  "url": "https://www.amazon.in/dp/B07C5Y29D5?tag=malayalikart-21",
+  "pros": [
+   "Seven removable steel cups",
+   "See-through lid to spot spices",
+   "Small spoon included"
+  ],
+  "cons": [
+   "Medium size; check dimensions in listing",
+   "Clear lid; keep away from sunlight"
+  ],
+  "pick": false,
+  "note": "Seven removable steel cups. ശ്രദ്ധിക്കൂ: Medium size; check dimensions in listing.",
+  "review": "Sumeet-ന്റെ Steel Masala Box. പ്രധാന ഗുണങ്ങൾ: Seven removable steel cups, See-through lid to spot spices. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Medium size; check dimensions in listing."
+ },
+ {
+  "n": 33,
+  "name": "Prestige Omega Select Plus 20cm Appachetty with Lid",
+  "short": "Non-Stick Appachetty",
+  "brand": "Prestige",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "img": "img/B00EICKH5O.jpg",
+  "url": "https://www.amazon.in/dp/B00EICKH5O?tag=malayalikart-21",
+  "pros": [
+   "Deep non-stick appam pan",
+   "Stainless steel lid included",
+   "Metal spoon friendly coating"
+  ],
+  "cons": [
+   "Gas stovetop; check induction support",
+   "20cm makes one appam at a time"
+  ],
+  "pick": false,
+  "note": "Deep non-stick appam pan. ശ്രദ്ധിക്കൂ: Gas stovetop; check induction support.",
+  "review": "Prestige-ന്റെ Non-Stick Appachetty. പ്രധാന ഗുണങ്ങൾ: Deep non-stick appam pan, Stainless steel lid included. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Gas stovetop; check induction support."
+ },
+ {
+  "n": 34,
+  "name": "BlushBees 44L Wardrobe Organiser Storage Box",
+  "short": "44L Cloth Organiser",
+  "brand": "BlushBees",
+  "cat": "Home & Living",
+  "sub": "Organisers",
+  "img": "img/B085ZTGN6D.jpg",
+  "url": "https://www.amazon.in/dp/B085ZTGN6D?tag=malayalikart-21",
+  "pros": [
+   "Holds about 14 to 15 sarees",
+   "Clear windows on front and side",
+   "Folds flat when not in use"
+  ],
+  "cons": [
+   "Fabric box, not waterproof",
+   "50x40x22cm; measure shelf first"
+  ],
+  "pick": true,
+  "note": "Holds about 14 to 15 sarees. ശ്രദ്ധിക്കൂ: Fabric box, not waterproof.",
+  "review": "BlushBees-ന്റെ 44L Cloth Organiser. പ്രധാന ഗുണങ്ങൾ: Holds about 14 to 15 sarees, Clear windows on front and side. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fabric box, not waterproof."
+ },
+ {
+  "n": 35,
+  "name": "Wipro Coral Rechargeable LED Emergency Lantern",
+  "short": "LED Emergency Light",
+  "brand": "Wipro",
+  "cat": "Home & Living",
+  "sub": "Lighting",
+  "img": "img/B01HNTGOFA.jpg",
+  "url": "https://www.amazon.in/dp/B01HNTGOFA?tag=malayalikart-21",
+  "pros": [
+   "84 LEDs with 360-degree light",
+   "Knob to adjust brightness",
+   "Up to 20 hours on low light"
+  ],
+  "cons": [
+   "Takes 8 to 10 hours to charge",
+   "Backup shorter at full brightness"
+  ],
+  "pick": true,
+  "note": "84 LEDs with 360-degree light. ശ്രദ്ധിക്കൂ: Takes 8 to 10 hours to charge.",
+  "review": "Wipro-ന്റെ LED Emergency Light. പ്രധാന ഗുണങ്ങൾ: 84 LEDs with 360-degree light, Knob to adjust brightness. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Takes 8 to 10 hours to charge."
+ },
+ {
+  "n": 36,
+  "name": "Philips Ace Saver 9W B22 LED Bulb, Pack of 10",
+  "short": "9W LED Bulbs x10",
+  "brand": "Philips",
+  "cat": "Home & Living",
+  "sub": "Lighting",
+  "img": "img/B01F0WCN20.jpg",
+  "url": "https://www.amazon.in/dp/B01F0WCN20?tag=malayalikart-21",
+  "pros": [
+   "Pack of 10 bulbs",
+   "Cool day white light",
+   "Eye comfort technology"
+  ],
+  "cons": [
+   "B22 pin base; check your holder",
+   "Cool white only, not warm"
+  ],
+  "pick": false,
+  "note": "Pack of 10 bulbs. ശ്രദ്ധിക്കൂ: B22 pin base; check your holder.",
+  "review": "Philips-ന്റെ 9W LED Bulbs x10. പ്രധാന ഗുണങ്ങൾ: Pack of 10 bulbs, Cool day white light. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: B22 pin base; check your holder."
+ },
+ {
+  "n": 37,
+  "name": "Huesland 144 TC Cotton Double Bedsheet with 2 Pillow Covers",
+  "short": "Cotton Double Bedsheet",
+  "brand": "Huesland",
+  "cat": "Home & Living",
+  "sub": "Bedding",
+  "img": "img/B07CN7NJQS.jpg",
+  "url": "https://www.amazon.in/dp/B07CN7NJQS?tag=malayalikart-21",
+  "pros": [
+   "Cotton fabric, 144 thread count",
+   "Bedsheet plus two pillow covers",
+   "Size 88 x 96 inches"
+  ],
+  "cons": [
+   "Flat sheet, not elastic fitted",
+   "Wash dark colours separately"
+  ],
+  "pick": false,
+  "note": "Cotton fabric, 144 thread count. ശ്രദ്ധിക്കൂ: Flat sheet, not elastic fitted.",
+  "review": "Huesland-ന്റെ Cotton Double Bedsheet. പ്രധാന ഗുണങ്ങൾ: Cotton fabric, 144 thread count, Bedsheet plus two pillow covers. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Flat sheet, not elastic fitted."
+ },
+ {
+  "n": 38,
+  "name": "Classic Mosquito Net for Double Bed, Queen",
+  "short": "Double Bed Mosquito Net",
+  "brand": "Classic Mosquito Net",
+  "cat": "Home & Living",
+  "sub": "Mosquito Control",
+  "img": "img/B07PFXFVBZ.jpg",
+  "url": "https://www.amazon.in/dp/B07PFXFVBZ?tag=malayalikart-21",
+  "pros": [
+   "Foldable steel spring frame, no hanging",
+   "Fine 30GSM polyester mesh",
+   "Zippered entry, washable"
+  ],
+  "cons": [
+   "Queen size 200x170cm; check bed size",
+   "Pop-up frame needs care to fold"
+  ],
+  "pick": false,
+  "note": "Foldable steel spring frame, no hanging. ശ്രദ്ധിക്കൂ: Queen size 200x170cm; check bed size.",
+  "review": "Classic Mosquito Net-ന്റെ Double Bed Mosquito Net. പ്രധാന ഗുണങ്ങൾ: Foldable steel spring frame, no hanging, Fine 30GSM polyester mesh. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Queen size 200x170cm; check bed size."
+ },
+ {
+  "n": 39,
+  "name": "Weird Wolf Rechargeable Mosquito Racket 1200mAh",
+  "short": "Mosquito Racket",
+  "brand": "Weird Wolf",
+  "cat": "Home & Living",
+  "sub": "Mosquito Control",
+  "img": "img/B0D8449YD5.jpg",
+  "url": "https://www.amazon.in/dp/B0D8449YD5?tag=malayalikart-21",
+  "pros": [
+   "1200mAh rechargeable battery",
+   "Type-C charging",
+   "Aircraft-grade ABS plastic body"
+  ],
+  "cons": [
+   "Keep away from children; mesh is live",
+   "6-month warranty only"
+  ],
+  "pick": false,
+  "note": "1200mAh rechargeable battery. ശ്രദ്ധിക്കൂ: Keep away from children; mesh is live.",
+  "review": "Weird Wolf-ന്റെ Mosquito Racket. പ്രധാന ഗുണങ്ങൾ: 1200mAh rechargeable battery, Type-C charging. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Keep away from children; mesh is live."
+ },
+ {
+  "n": 40,
+  "name": "ALTON SHR20520 4-inch Rain Overhead Shower",
+  "short": "4-inch Rain Shower",
+  "brand": "ALTON",
+  "cat": "Home & Living",
+  "sub": "Bathroom",
+  "img": "img/B072J8H42S.jpg",
+  "url": "https://www.amazon.in/dp/B072J8H42S?tag=malayalikart-21",
+  "pros": [
+   "Rain-style water flow",
+   "Multi-layer chrome finish",
+   "Lightweight ABS body"
+  ],
+  "cons": [
+   "Shower head only; check arm included",
+   "4-inch; smaller coverage than big heads"
+  ],
+  "pick": false,
+  "note": "Rain-style water flow. ശ്രദ്ധിക്കൂ: Shower head only; check arm included.",
+  "review": "ALTON-ന്റെ 4-inch Rain Shower. പ്രധാന ഗുണങ്ങൾ: Rain-style water flow, Multi-layer chrome finish. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Shower head only; check arm included."
+ },
+ {
+  "n": 41,
+  "name": "Hallstatt Self-Adhesive Bathroom Shelf, Pack of 2",
+  "short": "Bathroom Shelf x2",
+  "brand": "Hallstatt",
+  "cat": "Home & Living",
+  "sub": "Bathroom",
+  "img": "img/B0F3CWPXFY.jpg",
+  "url": "https://www.amazon.in/dp/B0F3CWPXFY?tag=malayalikart-21",
+  "pros": [
+   "Adhesive or screw mounting options",
+   "Rustproof aluminium build",
+   "Open grid lets water drain"
+  ],
+  "cons": [
+   "Adhesive needs smooth tile or glass",
+   "Avoid heavy bottles on adhesive mount"
+  ],
+  "pick": false,
+  "note": "Adhesive or screw mounting options. ശ്രദ്ധിക്കൂ: Adhesive needs smooth tile or glass.",
+  "review": "Hallstatt-ന്റെ Bathroom Shelf x2. പ്രധാന ഗുണങ്ങൾ: Adhesive or screw mounting options, Rustproof aluminium build. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Adhesive needs smooth tile or glass."
+ },
+ {
+  "n": 42,
+  "name": "Philips 11-in-1 Trimmer for Men",
+  "short": "11-in-1 Trimmer",
+  "brand": "Philips",
+  "cat": "Personal Care",
+  "sub": "Grooming",
+  "img": "img/B0G2S6S2PV.jpg",
+  "url": "https://www.amazon.in/dp/B0G2S6S2PV?tag=malayalikart-21",
+  "pros": [
+   "11 tools for beard, hair, body",
+   "Lengths from 0.5mm to 16mm",
+   "Nose and ear trimmer included"
+  ],
+  "cons": [
+   "Check battery runtime in listing",
+   "Combs are small; easy to lose"
+  ],
+  "pick": true,
+  "note": "11 tools for beard, hair, body. ശ്രദ്ധിക്കൂ: Check battery runtime in listing.",
+  "review": "Philips-ന്റെ 11-in-1 Trimmer. പ്രധാന ഗുണങ്ങൾ: 11 tools for beard, hair, body, Lengths from 0.5mm to 16mm. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check battery runtime in listing."
+ },
+ {
+  "n": 43,
+  "name": "Havells HD3151 1200W Foldable Hair Dryer",
+  "short": "1200W Hair Dryer",
+  "brand": "Havells",
+  "cat": "Personal Care",
+  "sub": "Hair Care",
+  "img": "img/B01N33BLDT.jpg",
+  "url": "https://www.amazon.in/dp/B01N33BLDT?tag=malayalikart-21",
+  "pros": [
+   "Three heat settings with cool shot",
+   "Foldable handle for travel",
+   "Double overheat protection"
+  ],
+  "cons": [
+   "1200W; slower for thick long hair",
+   "No diffuser listed in box"
+  ],
+  "pick": true,
+  "note": "Three heat settings with cool shot. ശ്രദ്ധിക്കൂ: 1200W; slower for thick long hair.",
+  "review": "Havells-ന്റെ 1200W Hair Dryer. പ്രധാന ഗുണങ്ങൾ: Three heat settings with cool shot, Foldable handle for travel. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: 1200W; slower for thick long hair."
+ },
+ {
+  "n": 44,
+  "name": "AGARO Atom Plus Handheld Body Massager",
+  "short": "Handheld Massager",
+  "brand": "AGARO",
+  "cat": "Personal Care",
+  "sub": "Massagers",
+  "img": "img/B0CXXG2CKL.jpg",
+  "url": "https://www.amazon.in/dp/B0CXXG2CKL?tag=malayalikart-21",
+  "pros": [
+   "Four detachable massage heads",
+   "Mesh cover prevents hair tangling",
+   "Variable speed control knob"
+  ],
+  "cons": [
+   "Check power type: corded or rechargeable",
+   "Avoid if you have a medical condition"
+  ],
+  "pick": false,
+  "note": "Four detachable massage heads. ശ്രദ്ധിക്കൂ: Check power type: corded or rechargeable.",
+  "review": "AGARO-ന്റെ Handheld Massager. പ്രധാന ഗുണങ്ങൾ: Four detachable massage heads, Mesh cover prevents hair tangling. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check power type: corded or rechargeable."
+ },
+ {
+  "n": 45,
+  "name": "HealthSense PS 120 Digital Weighing Scale",
+  "short": "Digital Weight Scale",
+  "brand": "HealthSense",
+  "cat": "Personal Care",
+  "sub": "Scales",
+  "img": "img/B0CHJ4BK2C.jpg",
+  "url": "https://www.amazon.in/dp/B0CHJ4BK2C?tag=malayalikart-21",
+  "pros": [
+   "Step-on auto power on",
+   "Error indicator for accuracy",
+   "Durable tempered glass top"
+  ],
+  "cons": [
+   "Body weight only; no body fat",
+   "Check battery type before buying"
+  ],
+  "pick": false,
+  "note": "Step-on auto power on. ശ്രദ്ധിക്കൂ: Body weight only; no body fat.",
+  "review": "HealthSense-ന്റെ Digital Weight Scale. പ്രധാന ഗുണങ്ങൾ: Step-on auto power on, Error indicator for accuracy. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Body weight only; no body fat."
+ },
+ {
+  "n": 46,
+  "name": "Havells HS4101 Ceramic Hair Straightener",
+  "short": "Hair Straightener",
+  "brand": "Havells",
+  "cat": "Personal Care",
+  "sub": "Hair Care",
+  "img": "img/B071WRNFRY.jpg",
+  "url": "https://www.amazon.in/dp/B071WRNFRY?tag=malayalikart-21",
+  "pros": [
+   "Ceramic coated plates",
+   "Heats up in about 45 seconds",
+   "Can straighten and curl"
+  ],
+  "cons": [
+   "No temperature control listed",
+   "Use heat protectant on hair"
+  ],
+  "pick": false,
+  "note": "Ceramic coated plates. ശ്രദ്ധിക്കൂ: No temperature control listed.",
+  "review": "Havells-ന്റെ Hair Straightener. പ്രധാന ഗുണങ്ങൾ: Ceramic coated plates, Heats up in about 45 seconds. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: No temperature control listed."
+ },
+ {
+  "n": 47,
+  "name": "Oral-B Vitality Rechargeable Electric Toothbrush",
+  "short": "Electric Toothbrush",
+  "brand": "Oral-B",
+  "cat": "Personal Care",
+  "sub": "Oral Care",
+  "img": "img/B07JKXSJMX.jpg",
+  "url": "https://www.amazon.in/dp/B07JKXSJMX?tag=malayalikart-21",
+  "pros": [
+   "Round rotating brush head",
+   "Daily and sensitive modes",
+   "2-minute quadrant timer"
+  ],
+  "cons": [
+   "Replacement heads cost extra",
+   "Charging stand needs a socket"
+  ],
+  "pick": false,
+  "note": "Round rotating brush head. ശ്രദ്ധിക്കൂ: Replacement heads cost extra.",
+  "review": "Oral-B-ന്റെ Electric Toothbrush. പ്രധാന ഗുണങ്ങൾ: Round rotating brush head, Daily and sensitive modes. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Replacement heads cost extra."
+ },
+ {
+  "n": 48,
+  "name": "Wipro 16A Wi-Fi Smart Plug with Energy Monitoring",
+  "short": "16A Smart Plug",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Plugs",
+  "img": "img/B08HN9Q2SZ.jpg",
+  "url": "https://www.amazon.in/dp/B08HN9Q2SZ?tag=malayalikart-21",
+  "pros": [
+   "Handles AC, geyser, microwave",
+   "Energy monitoring in app",
+   "Control from anywhere by phone"
+  ],
+  "cons": [
+   "Needs 2.4GHz Wi-Fi and Wipro app",
+   "Needs a 16A socket"
+  ],
+  "pick": true,
+  "note": "Handles AC, geyser, microwave. ശ്രദ്ധിക്കൂ: Needs 2.4GHz Wi-Fi and Wipro app.",
+  "review": "Wipro-ന്റെ 16A Smart Plug. പ്രധാന ഗുണങ്ങൾ: Handles AC, geyser, microwave, Energy monitoring in app. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs 2.4GHz Wi-Fi and Wipro app."
+ },
+ {
+  "n": 49,
+  "name": "Wipro 9W B22 Wi-Fi Smart LED Bulb",
+  "short": "9W Smart Bulb",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Lighting",
+  "img": "img/B095SWYF6M.jpg",
+  "url": "https://www.amazon.in/dp/B095SWYF6M?tag=malayalikart-21",
+  "pros": [
+   "16 million colours plus whites",
+   "Dimmable from 10 to 100 percent",
+   "Music sync through the app"
+  ],
+  "cons": [
+   "Needs Wi-Fi and Wipro Next app",
+   "B22 base; check your holder"
+  ],
+  "pick": true,
+  "note": "16 million colours plus whites. ശ്രദ്ധിക്കൂ: Needs Wi-Fi and Wipro Next app.",
+  "review": "Wipro-ന്റെ 9W Smart Bulb. പ്രധാന ഗുണങ്ങൾ: 16 million colours plus whites, Dimmable from 10 to 100 percent. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs Wi-Fi and Wipro Next app."
+ },
+ {
+  "n": 50,
+  "name": "Keepsmile 5m RGB Smart LED Neon Rope Light",
+  "short": "5m Smart LED Strip",
+  "brand": "Keepsmile",
+  "cat": "Smart Home",
+  "sub": "Smart Lighting",
+  "img": "img/B0H21YX31K.jpg",
+  "url": "https://www.amazon.in/dp/B0H21YX31K?tag=malayalikart-21",
+  "pros": [
+   "16 million colours via app or remote",
+   "Music sync in the app",
+   "IP67 waterproof for indoor and outdoor"
+  ],
+  "cons": [
+   "Check Alexa support; app and remote listed",
+   "Plan mounting before cutting or bending"
+  ],
+  "pick": false,
+  "note": "16 million colours via app or remote. ശ്രദ്ധിക്കൂ: Check Alexa support; app and remote listed.",
+  "review": "Keepsmile-ന്റെ 5m Smart LED Strip. പ്രധാന ഗുണങ്ങൾ: 16 million colours via app or remote, Music sync in the app. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check Alexa support; app and remote listed."
+ },
+ {
+  "n": 51,
+  "name": "Amazon Echo Dot 5th Gen Smart Speaker",
+  "short": "Echo Dot 5th Gen",
+  "brand": "Amazon",
+  "cat": "Smart Home",
+  "sub": "Smart Speakers",
+  "img": "img/B09B8XJDW5.jpg",
+  "url": "https://www.amazon.in/dp/B09B8XJDW5?tag=malayalikart-21",
+  "pros": [
+   "Alexa voice control for smart devices",
+   "Built-in motion and temperature sensors",
+   "Streams music from popular apps"
+  ],
+  "cons": [
+   "Some music apps need subscription",
+   "Needs Wi-Fi and Alexa app setup"
+  ],
+  "pick": false,
+  "note": "Alexa voice control for smart devices. ശ്രദ്ധിക്കൂ: Some music apps need subscription.",
+  "review": "Amazon-ന്റെ Echo Dot 5th Gen. പ്രധാന ഗുണങ്ങൾ: Alexa voice control for smart devices, Built-in motion and temperature sensors. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Some music apps need subscription."
+ },
+ {
+  "n": 52,
+  "name": "SwitchBot Hub Mini Smart IR Remote",
+  "short": "Smart IR Remote",
+  "brand": "SwitchBot",
+  "cat": "Smart Home",
+  "sub": "Smart Hubs",
+  "img": "img/B07TTH5TMW.jpg",
+  "url": "https://www.amazon.in/dp/B07TTH5TMW?tag=malayalikart-21",
+  "pros": [
+   "Controls TV, AC, fan via IR",
+   "Schedules and timers in app",
+   "Learns your existing remotes"
+  ],
+  "cons": [
+   "Supports 2.4GHz Wi-Fi only",
+   "Needs line of sight to devices"
+  ],
+  "pick": false,
+  "note": "Controls TV, AC, fan via IR. ശ്രദ്ധിക്കൂ: Supports 2.4GHz Wi-Fi only.",
+  "review": "SwitchBot-ന്റെ Smart IR Remote. പ്രധാന ഗുണങ്ങൾ: Controls TV, AC, fan via IR, Schedules and timers in app. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Supports 2.4GHz Wi-Fi only."
+ },
+ {
+  "n": 53,
+  "name": "Wipro Smart Wi-Fi Extension Board, 4 Sockets",
+  "short": "Smart Extension Board",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Plugs",
+  "img": "img/B0974PKL46.jpg",
+  "url": "https://www.amazon.in/dp/B0974PKL46?tag=malayalikart-21",
+  "pros": [
+   "4 universal sockets controlled by app",
+   "Alexa and Google voice control",
+   "Energy monitoring and schedules"
+  ],
+  "cons": [
+   "Needs 2.4GHz Wi-Fi and Wipro app",
+   "Check total load for heavy appliances"
+  ],
+  "pick": false,
+  "note": "4 universal sockets controlled by app. ശ്രദ്ധിക്കൂ: Needs 2.4GHz Wi-Fi and Wipro app.",
+  "review": "Wipro-ന്റെ Smart Extension Board. പ്രധാന ഗുണങ്ങൾ: 4 universal sockets controlled by app, Alexa and Google voice control. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs 2.4GHz Wi-Fi and Wipro app."
  }
 ]

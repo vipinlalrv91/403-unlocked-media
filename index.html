@@ -253,7 +253,7 @@ dialog::backdrop{background:rgba(8,30,22,.6)}
  </section>
 
  <section id="reviews" aria-labelledby="r-h">
-  <div class="head"><h2 id="r-h">Reel reviews</h2><p class="ml">ഓരോ product-നെക്കുറിച്ചും ചുരുക്കത്തിൽ, മലയാളത്തിൽ</p></div>
+  <div class="head"><h2 id="r-h">Quick reviews</h2><p class="ml">ഓരോ product-നെക്കുറിച്ചും ചുരുക്കത്തിൽ, മലയാളത്തിൽ</p></div>
   <div class="revs" id="revs"></div>
  </section>
 
@@ -310,15 +310,15 @@ const buy=(p,t)=>`<a class="buy ml" href="${esc(p.url)}" rel="sponsored nofollow
 const $=id=>document.getElementById(id);
 let items=[],cat='All',sub='All',cur=0,timer=null;
 
-const slideH=(p,i)=>`<div class="slide${i===0?' on':''}" role="group" aria-label="${i+1} of ${Math.min(items.length,5)}">
- <div><span class="kick">${isNew(p)?'New · ':''}Reel #${esc(p.n)} · ${esc(p.sub||p.cat)}</span>
+const slideH=(p,i)=>`<div class="slide${i===0?' on':''}" role="group" aria-label="Slide ${i+1}">
+ <div><span class="kick">${isNew(p)?'New · ':''}${p.reel?'Reel':'Top pick'} #${esc(p.n)} · ${esc(p.sub||p.cat)}</span>
   <h1>${esc(p.name)}</h1><p class="lead ml">${esc(p.review||p.note)}</p>
   <ul class="pc ml">${(p.pros||[]).slice(0,2).map(x=>`<li><span class="y">✓</span>${esc(x)}</li>`).join('')}${(p.cons||[]).slice(0,2).map(x=>`<li><span class="n">!</span>${esc(x)}</li>`).join('')}</ul>
   <div class="ctas">${buy(p,'Amazon-ൽ വാങ്ങാം')}</div></div>
  <div class="shot"><img src="${esc(p.img)}" alt="${esc(p.name)}"><span class="num">#${esc(p.n)}</span></div></div>`;
 const go=i=>{const s=[...document.querySelectorAll('.slide')];if(!s.length)return;cur=(i+s.length)%s.length;s.forEach((e,k)=>e.classList.toggle('on',k===cur));document.querySelectorAll('.dot').forEach((d,k)=>d.setAttribute('aria-current',k===cur));};
 const auto=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(cur+1),6000);};
-const drawHero=()=>{const s=items.slice(0,5);$('slides').innerHTML=s.map(slideH).join('');
+const drawHero=()=>{const s=[...items.filter(p=>p.reel),...items.filter(p=>!p.reel&&p.pick)].slice(0,5);$('slides').innerHTML=s.map(slideH).join('');
  $('dots').innerHTML=s.length>1?s.map((p,i)=>`<button class="dot" aria-label="Slide ${i+1}" aria-current="${i===0}" data-i="${i}"></button>`).join(''):'';auto();};
 
 const card=p=>`<article class="card"><button class="pic" data-n="${esc(p.n)}" aria-label="Details: ${esc(p.name)}"><img src="${esc(p.img)}" alt="" loading="lazy">${isNew(p)?'<span class="badge">NEW</span>':''}<span class="num">#${esc(p.n)}</span></button>
@@ -341,8 +341,8 @@ const drawGrid=()=>{
  $('count').textContent=show.length?`${show.length} product${show.length>1?'s':''} · newest first`:'';
  $('grid').innerHTML=show.length?show.map(card).join('')
   :`<div class="empty ml"><b>${q?'ഒന്നും കിട്ടിയില്ല.':'ഈ category-യിൽ products ഉടൻ വരും.'}</b><span>${q?'വേറെ വാക്ക് try ചെയ്യൂ.':'പുതിയ reels-ന് Instagram follow ചെയ്യൂ.'}</span>${q?'':'<a href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener">@malayalikart.in</a>'}</div>`;};
-const drawRail=()=>{const picks=items.filter(p=>p.pick);$('rail').innerHTML=(picks.length?picks:items).slice(0,10).map(card).join('');};
-const drawRevs=()=>{$('revs').innerHTML=items.filter(p=>p.review).slice(0,6).map(p=>`<article class="rev"><div class="top"><img src="${esc(p.img)}" alt=""><div><span class="meta">Reel #${esc(p.n)}</span><h3>${esc(p.name)}</h3></div></div>
+const drawRail=()=>{const picks=items.filter(p=>p.pick);$('rail').innerHTML=(picks.length?picks:items).slice(0,12).map(card).join('');};
+const drawRevs=()=>{$('revs').innerHTML=[...items.filter(p=>p.review&&p.reel),...items.filter(p=>p.review&&!p.reel&&p.pick)].slice(0,6).map(p=>`<article class="rev"><div class="top"><img src="${esc(p.img)}" alt=""><div><span class="meta">${p.reel?'Reel ':''}#${esc(p.n)}</span><h3>${esc(p.name)}</h3></div></div>
  <p class="ml">${esc(p.review)}</p><div class="verdict"><button class="more-btn" data-n="${esc(p.n)}">Pros &amp; cons</button></div></article>`).join('');};
 
 const openP=n=>{const p=items.find(x=>String(x.n)===String(n));if(!p)return;const d=$('dlg');
