@@ -1,0 +1,902 @@
+[
+ {
+  "asin": "B0DCNZGW36",
+  "name": "Xiaomi Power Bank 4i 20000mAh 33W",
+  "short": "20000mAh Power Bank",
+  "brand": "Xiaomi",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "pros": [
+   "33W two-way fast charging via Type-C",
+   "20000mAh capacity for multiple phone charges",
+   "12-layer circuit protection"
+  ],
+  "cons": [
+   "Not pocket-sized; check weight in listing",
+   "Check which cable comes in box"
+  ],
+  "look": "A thick rectangular blue power bank with a matte finish, rounded edges and a row of Type-C and USB ports on one short end."
+ },
+ {
+  "asin": "B0FKMM61N2",
+  "name": "Noise 20W Fast Charger Adapter, Dual Port",
+  "short": "20W Dual Charger",
+  "brand": "Noise",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "pros": [
+   "One USB-C and one USB-A port",
+   "Compact body, easy to carry",
+   "BIS certified with overcharge protection"
+  ],
+  "cons": [
+   "Check if a cable is in box",
+   "20W total; slower for laptops"
+  ],
+  "look": "A small matte black cube-shaped wall charger with two flat Indian plug pins and one USB-C plus one USB-A slot on the face."
+ },
+ {
+  "asin": "B0FMDL81GS",
+  "name": "OnePlus Nord Buds 3r TWS Earbuds",
+  "short": "Nord Buds 3r",
+  "brand": "OnePlus",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "pros": [
+   "Up to 54 hours playback with case",
+   "12.4mm titanium-coated drivers",
+   "2-mic AI call noise cancellation"
+  ],
+  "cons": [
+   "AI translation needs a OnePlus phone",
+   "No active noise cancellation listed"
+  ],
+  "look": "A pebble-shaped matte black charging case with its lid open, showing two black stem-style earbuds resting inside."
+ },
+ {
+  "asin": "B08TV2P1N8",
+  "name": "boAt Rockerz 255 Pro+ Bluetooth Neckband",
+  "short": "Rockerz 255 Pro+",
+  "brand": "boAt",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "pros": [
+   "Up to 60 hours battery",
+   "10 minutes charge gives 20 hours",
+   "IPX7 water and sweat resistance"
+  ],
+  "cons": [
+   "Neckband style, not true wireless buds",
+   "10mm drivers; not for audiophile listening"
+  ],
+  "look": "A flexible black neckband with two control pods and short cables ending in black magnetic earbuds clipped together at the front."
+ },
+ {
+  "asin": "B01DEWVZ2C",
+  "name": "JBL C100SI Wired In-Ear Earphones with Mic",
+  "short": "Wired Earphones",
+  "brand": "JBL",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "pros": [
+   "3.5mm jack with in-line mic",
+   "Three ear tip sizes included",
+   "1.2m cable, one-button remote"
+  ],
+  "cons": [
+   "Needs 3.5mm port; many phones lack it",
+   "Wired, no Bluetooth"
+  ],
+  "look": "A pair of black in-ear earphones with silver metal accents, a thin black cable, small in-line remote and a straight 3.5mm plug."
+ },
+ {
+  "asin": "B0CV42PXQN",
+  "name": "Portronics Konnect X 60W Type-C to Type-C Cable",
+  "short": "60W C-to-C Cable",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Cables",
+  "pros": [
+   "Up to 60W PD fast charging",
+   "Nylon braided, tangle-free jacket",
+   "Supports data transfer too"
+  ],
+  "cons": [
+   "Type-C on both ends; no USB-A",
+   "1 metre length only"
+  ],
+  "look": "A coiled black nylon braided cable with silver aluminium shells on both Type-C connector ends."
+ },
+ {
+  "asin": "B0CQLXQKGR",
+  "name": "Ambrane 360 Rotation Foldable Mobile Stand",
+  "short": "Rotating Phone Stand",
+  "brand": "Ambrane",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "pros": [
+   "Rotates a full 360 degrees",
+   "Angle adjusts from 0 to 90",
+   "Bottom cutout for charging while in use"
+  ],
+  "cons": [
+   "Desk use only, not for car",
+   "Check fit with heavy phone cases"
+  ],
+  "look": "A slim black metal phone stand with a round weighted base, a folding hinged arm and a cradle with rubber pads holding a phone upright."
+ },
+ {
+  "asin": "B0C8ZCWKGF",
+  "name": "TECHONTO 22mm Silicone Magnetic Watch Strap",
+  "short": "22mm Watch Strap",
+  "brand": "TECHONTO",
+  "cat": "Electronics",
+  "sub": "Wearables",
+  "pros": [
+   "Soft silicone, sweat-friendly band",
+   "Folding magnetic lock stays secure",
+   "Quick-release pins for easy fitting"
+  ],
+  "cons": [
+   "Fits only 22mm lug watches",
+   "Check your watch model in listing"
+  ],
+  "look": "A black perforated silicone watch strap laid flat, with a folding magnetic clasp at one end and quick-release spring pins."
+ },
+ {
+  "asin": "B0C5QZZHP7",
+  "name": "Portronics Car Power 16 51W Dual Car Charger",
+  "short": "51W Car Charger",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Charging",
+  "pros": [
+   "33W Type-C PD plus 18W USB",
+   "Charges two devices at once",
+   "Built-in safety protections"
+  ],
+  "cons": [
+   "Check if a cable is in box",
+   "Fits 12V car socket only"
+  ],
+  "look": "A short black cylindrical car charger that plugs into a car socket, with one USB-C and one USB-A port on its face."
+ },
+ {
+  "asin": "B0B6HM36Z8",
+  "name": "Portronics Clamp M2 Car Mobile Holder",
+  "short": "Car Phone Holder",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "pros": [
+   "Suction cup for dashboard or windshield",
+   "One-push button phone release",
+   "360-degree rotating cradle"
+  ],
+  "cons": [
+   "Fits phones of about 4 to 6 inches",
+   "Suction may weaken on textured dashboards"
+  ],
+  "look": "A black plastic car phone holder with a round suction cup base, an adjustable arm and a spring cradle with side grips."
+ },
+ {
+  "asin": "B0FJ8VXQ55",
+  "name": "Digitek DTR 490 LW Tripod with Phone Holder",
+  "short": "Phone Tripod",
+  "brand": "Digitek",
+  "cat": "Electronics",
+  "sub": "Accessories",
+  "pros": [
+   "Aluminium legs with rubber feet",
+   "Height 1.64 to 4.92 feet",
+   "Pan head with quick release plate"
+  ],
+  "cons": [
+   "Not a selfie stick, no Bluetooth remote listed",
+   "Folded length is 1.88 feet"
+  ],
+  "look": "A black aluminium tripod with three extended legs, a pan head on top and a phone clamp mounted on the quick release plate."
+ },
+ {
+  "asin": "B095HBHKHB",
+  "name": "Portronics SoundDrum 1 12W Bluetooth Speaker",
+  "short": "12W BT Speaker",
+  "brand": "Portronics",
+  "cat": "Electronics",
+  "sub": "Audio",
+  "pros": [
+   "12W output with 360-degree sound",
+   "Bluetooth 5.3 connection",
+   "Plays MP3 from USB drive"
+  ],
+  "cons": [
+   "No waterproof rating in key features",
+   "12W suits rooms, not outdoor parties"
+  ],
+  "look": "A black cylindrical drum-shaped speaker with fabric mesh around the sides and control buttons on the top."
+ },
+ {
+  "asin": "B00HVXS7WC",
+  "name": "Bajaj Rex 500W Mixer Grinder, 3 Steel Jars",
+  "short": "500W Mixer Grinder",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Mixers",
+  "pros": [
+   "Three stainless steel jars included",
+   "1.2L, 0.8L and 0.3L jar sizes",
+   "1-year motor warranty"
+  ],
+  "cons": [
+   "500W; tough grinding may take longer",
+   "Some burning smell on first use"
+  ],
+  "look": "A white mixer grinder base with a speed knob, shown with three stainless steel jars with clear-topped lids beside it."
+ },
+ {
+  "asin": "B008YW8M0G",
+  "name": "Bajaj DX-7 1000W Dry Iron",
+  "short": "1000W Dry Iron",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Irons",
+  "pros": [
+   "Non-stick coated golden soleplate",
+   "Cool-touch body with comfortable grip",
+   "360-degree swivel cord, thermal fuse"
+  ],
+  "cons": [
+   "Dry iron; no steam function",
+   "Corded, needs a nearby socket"
+  ],
+  "look": "A compact white and blue plastic dry iron with a golden soleplate, a round temperature dial and a cord exiting at the back."
+ },
+ {
+  "asin": "B07WMS7TWB",
+  "name": "Pigeon Amaze Plus 1.5L Electric Kettle",
+  "short": "1.5L Electric Kettle",
+  "brand": "Pigeon",
+  "cat": "Home Appliances",
+  "sub": "Kettles",
+  "pros": [
+   "1.5 litre stainless steel body",
+   "Cordless pour from swivel base",
+   "Auto shut-off when water boils"
+  ],
+  "cons": [
+   "Steel body gets hot outside",
+   "For boiling water; avoid milk inside"
+  ],
+  "look": "A mirror-polished stainless steel kettle with a black handle and lid, standing on a round black power base."
+ },
+ {
+  "asin": "B0D31RPCJ6",
+  "name": "V-Guard Spinny Pro 180mm Table & Wall Fan",
+  "short": "Table & Wall Fan",
+  "brand": "V-Guard",
+  "cat": "Home Appliances",
+  "sub": "Fans",
+  "pros": [
+   "Works as table or wall fan",
+   "Copper motor with thermal overload protection",
+   "2-year warranty"
+  ],
+  "cons": [
+   "Small 180mm sweep; personal fan",
+   "Wall mounting needs drilling"
+  ],
+  "look": "A small black table fan with a round guard, three blades, a short stand and a rear motor housing."
+ },
+ {
+  "asin": "B00ABMASXG",
+  "name": "Bajaj 1500W Immersion Water Heater Rod",
+  "short": "1500W Immersion Rod",
+  "brand": "Bajaj",
+  "cat": "Home Appliances",
+  "sub": "Water Heaters",
+  "pros": [
+   "No installation required",
+   "ISI certified, nickel-plated element",
+   "2-year product warranty"
+  ],
+  "cons": [
+   "Use only in plastic bucket, never metal",
+   "Switch off before touching water"
+  ],
+  "look": "A silver metal immersion rod with a looped hairpin heating element, a black hanging hook handle and a power cord."
+ },
+ {
+  "asin": "B07SRM58TP",
+  "name": "AGARO Regal 800W Handheld Vacuum Cleaner",
+  "short": "Handheld Vacuum",
+  "brand": "AGARO",
+  "cat": "Home Appliances",
+  "sub": "Cleaning",
+  "pros": [
+   "800W motor with 6.5 kPa suction",
+   "Crevice nozzle for tight corners",
+   "0.8L dust container"
+  ],
+  "cons": [
+   "Dry vacuuming only, not for water",
+   "Corded; range limited by cable"
+  ],
+  "look": "A black and red handheld vacuum cleaner with a long nozzle, a clear dust bowl and a carry handle on top."
+ },
+ {
+  "asin": "B00YMJ0OI8",
+  "name": "Prestige PIC 20 1600W Induction Cooktop",
+  "short": "Induction Cooktop",
+  "brand": "Prestige",
+  "cat": "Home Appliances",
+  "sub": "Cooktops",
+  "pros": [
+   "8 preset Indian menu options",
+   "Surge protection up to 4KV",
+   "Built-in timer"
+  ],
+  "cons": [
+   "Needs flat induction-base cookware",
+   "1600W; check home wiring load"
+  ],
+  "look": "A flat black glass induction cooktop with a circular cooking zone marking and a row of push buttons on the front panel."
+ },
+ {
+  "asin": "B00A7PLVU6",
+  "name": "Orpat HHB-100E 250W Hand Blender",
+  "short": "Hand Blender",
+  "brand": "Orpat",
+  "cat": "Home Appliances",
+  "sub": "Blenders",
+  "pros": [
+   "Stainless steel blade",
+   "Comfort grip with safe switch",
+   "Easy to store and wash"
+  ],
+  "cons": [
+   "250W; not for hard grinding",
+   "Check box contents; only blender stick listed"
+  ],
+  "look": "A slim white stick hand blender with a push button near the top and a stainless steel blade guard at the bottom."
+ },
+ {
+  "asin": "B00KIL5E98",
+  "name": "Hawkins Futura 28cm Non-Stick Dosa Tawa",
+  "short": "28cm Dosa Tawa",
+  "brand": "Hawkins",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "pros": [
+   "Hard anodised base with non-stick coating",
+   "Fast and even heat spread",
+   "Patented long-lasting coating process"
+  ],
+  "cons": [
+   "Lid not included",
+   "Check induction compatibility before buying"
+  ],
+  "look": "A round flat black non-stick tawa with a long black handle, shown from above on a plain background."
+ },
+ {
+  "asin": "B002RL8X9U",
+  "name": "Prestige Popular 3L Aluminium Pressure Cooker",
+  "short": "3L Pressure Cooker",
+  "brand": "Prestige",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "pros": [
+   "Ideal for 3 to 4 members",
+   "Virgin aluminium with anti-bulge base",
+   "Precision weight valve"
+  ],
+  "cons": [
+   "Listed for gas; check induction support",
+   "Outer-lid design; check gasket fit"
+  ],
+  "look": "A shiny silver aluminium pressure cooker with a black handle, black lid handle and a whistle weight on top."
+ },
+ {
+  "asin": "B01LYBZX6Y",
+  "name": "CELLO Checkers 18-Piece Airtight Storage Set",
+  "short": "18-pc Storage Set",
+  "brand": "CELLO",
+  "cat": "Kitchen",
+  "sub": "Storage",
+  "pros": [
+   "18 containers in three sizes",
+   "Airtight lids, BPA-free plastic",
+   "Stackable to save shelf space"
+  ],
+  "cons": [
+   "Plastic, not glass or steel",
+   "Not for hot oil or heating"
+  ],
+  "look": "Three stacked rows of clear plastic square containers with black lids in small, medium and large sizes."
+ },
+ {
+  "asin": "B083M7M1BS",
+  "name": "AGARO Galaxy 6-Piece Kitchen Knife Set",
+  "short": "6-pc Knife Set",
+  "brand": "AGARO",
+  "cat": "Kitchen",
+  "sub": "Knives",
+  "pros": [
+   "Four knives plus scissors and block",
+   "High-carbon stainless steel blades",
+   "Triple-riveted non-slip handles"
+  ],
+  "cons": [
+   "Hand wash only",
+   "Sharp blades; store away from children"
+  ],
+  "look": "A wooden knife block holding four black-handled steel knives and a pair of kitchen scissors."
+ },
+ {
+  "asin": "B085F2HVF9",
+  "name": "Butterfly Premium 900ml Vegetable Chopper",
+  "short": "900ml Pull Chopper",
+  "brand": "Butterfly",
+  "cat": "Kitchen",
+  "sub": "Tools",
+  "pros": [
+   "Pull-string chopping, no electricity",
+   "Three stainless steel blades",
+   "Unbreakable ABS plastic body"
+  ],
+  "cons": [
+   "Small batches only at 900ml",
+   "Blades need careful cleaning"
+  ],
+  "look": "A clear round plastic chopper bowl with a blue lid, a pull-string handle on top and steel blades visible inside."
+ },
+ {
+  "asin": "B00MIYM0VS",
+  "name": "Milton Flip Lid 1000 Thermosteel Bottle 1L",
+  "short": "1L Steel Bottle",
+  "brand": "Milton",
+  "cat": "Kitchen",
+  "sub": "Bottles",
+  "pros": [
+   "Keeps drinks hot or cold 24 hours",
+   "SS304 steel inside and outside",
+   "Leak-proof flip lid, ISI certified"
+  ],
+  "cons": [
+   "Check care notes before using dishwasher",
+   "Narrow mouth; harder to add ice"
+  ],
+  "look": "A tall silver stainless steel bottle with a plain cylindrical body and a black flip-top lid."
+ },
+ {
+  "asin": "B0D72HTWHM",
+  "name": "Milton Executive Lunch Box with 3 Containers",
+  "short": "Insulated Lunch Box",
+  "brand": "Milton",
+  "cat": "Kitchen",
+  "sub": "Lunch Boxes",
+  "pros": [
+   "Two 280ml steel round containers",
+   "One microwave-safe oval container",
+   "Insulated carry bag with cutlery"
+  ],
+  "cons": [
+   "Steel containers not microwave safe",
+   "Small portions for big eaters"
+  ],
+  "look": "A black zippered insulated lunch bag beside two round steel containers and one oval plastic container with lids."
+ },
+ {
+  "asin": "B09VGNLG6Z",
+  "name": "Herrlich Homes 304 Steel Chopping Board 42x32cm",
+  "short": "Steel Chopping Board",
+  "brand": "Herrlich Homes",
+  "cat": "Kitchen",
+  "sub": "Tools",
+  "pros": [
+   "304 stainless steel, non-porous surface",
+   "Lip edge stops board sliding",
+   "Free rolling pin included"
+  ],
+  "cons": [
+   "Steel surface can dull knives faster",
+   "42x32cm; check counter space"
+  ],
+  "look": "A rectangular brushed stainless steel cutting board with a raised lip on one edge, beside a wooden rolling pin."
+ },
+ {
+  "asin": "B07C5Y29D5",
+  "name": "Sumeet Stainless Steel Masala Box, Medium",
+  "short": "Steel Masala Box",
+  "brand": "Sumeet",
+  "cat": "Kitchen",
+  "sub": "Storage",
+  "pros": [
+   "Seven removable steel cups",
+   "See-through lid to spot spices",
+   "Small spoon included"
+  ],
+  "cons": [
+   "Medium size; check dimensions in listing",
+   "Clear lid; keep away from sunlight"
+  ],
+  "look": "A round stainless steel spice box with a belly shape, a clear lid on top and seven small steel cups inside."
+ },
+ {
+  "asin": "B00EICKH5O",
+  "name": "Prestige Omega Select Plus 20cm Appachetty with Lid",
+  "short": "Non-Stick Appachetty",
+  "brand": "Prestige",
+  "cat": "Kitchen",
+  "sub": "Cookware",
+  "pros": [
+   "Deep non-stick appam pan",
+   "Stainless steel lid included",
+   "Metal spoon friendly coating"
+  ],
+  "cons": [
+   "Gas stovetop; check induction support",
+   "20cm makes one appam at a time"
+  ],
+  "look": "A deep round black non-stick pan with curved sides, a black side handle and a shiny steel lid."
+ },
+ {
+  "asin": "B085ZTGN6D",
+  "name": "BlushBees 44L Wardrobe Organiser Storage Box",
+  "short": "44L Cloth Organiser",
+  "brand": "BlushBees",
+  "cat": "Home & Living",
+  "sub": "Organisers",
+  "pros": [
+   "Holds about 14 to 15 sarees",
+   "Clear windows on front and side",
+   "Folds flat when not in use"
+  ],
+  "cons": [
+   "Fabric box, not waterproof",
+   "50x40x22cm; measure shelf first"
+  ],
+  "look": "A brown fabric storage box with small white polka dots, clear plastic windows on the front and side, and zip and handles."
+ },
+ {
+  "asin": "B01HNTGOFA",
+  "name": "Wipro Coral Rechargeable LED Emergency Lantern",
+  "short": "LED Emergency Light",
+  "brand": "Wipro",
+  "cat": "Home & Living",
+  "sub": "Lighting",
+  "pros": [
+   "84 LEDs with 360-degree light",
+   "Knob to adjust brightness",
+   "Up to 20 hours on low light"
+  ],
+  "cons": [
+   "Takes 8 to 10 hours to charge",
+   "Backup shorter at full brightness"
+  ],
+  "look": "A white cylindrical lantern with a frosted light body, a top carry handle and a round brightness knob."
+ },
+ {
+  "asin": "B01F0WCN20",
+  "name": "Philips Ace Saver 9W B22 LED Bulb, Pack of 10",
+  "short": "9W LED Bulbs x10",
+  "brand": "Philips",
+  "cat": "Home & Living",
+  "sub": "Lighting",
+  "pros": [
+   "Pack of 10 bulbs",
+   "Cool day white light",
+   "Eye comfort technology"
+  ],
+  "cons": [
+   "B22 pin base; check your holder",
+   "Cool white only, not warm"
+  ],
+  "look": "A row of white dome-shaped LED bulbs with silver B22 pin bases."
+ },
+ {
+  "asin": "B07CN7NJQS",
+  "name": "Huesland 144 TC Cotton Double Bedsheet with 2 Pillow Covers",
+  "short": "Cotton Double Bedsheet",
+  "brand": "Huesland",
+  "cat": "Home & Living",
+  "sub": "Bedding",
+  "pros": [
+   "Cotton fabric, 144 thread count",
+   "Bedsheet plus two pillow covers",
+   "Size 88 x 96 inches"
+  ],
+  "cons": [
+   "Flat sheet, not elastic fitted",
+   "Wash dark colours separately"
+  ],
+  "look": "A neatly made double bed with a yellow and grey patterned cotton bedsheet and two matching pillow covers."
+ },
+ {
+  "asin": "B07PFXFVBZ",
+  "name": "Classic Mosquito Net for Double Bed, Queen",
+  "short": "Double Bed Mosquito Net",
+  "brand": "Classic Mosquito Net",
+  "cat": "Home & Living",
+  "sub": "Mosquito Control",
+  "pros": [
+   "Foldable steel spring frame, no hanging",
+   "Fine 30GSM polyester mesh",
+   "Zippered entry, washable"
+  ],
+  "cons": [
+   "Queen size 200x170cm; check bed size",
+   "Pop-up frame needs care to fold"
+  ],
+  "look": "A blue dome-shaped mosquito net tent with fine see-through mesh and a zip door, set on a bed."
+ },
+ {
+  "asin": "B0D8449YD5",
+  "name": "Weird Wolf Rechargeable Mosquito Racket 1200mAh",
+  "short": "Mosquito Racket",
+  "brand": "Weird Wolf",
+  "cat": "Home & Living",
+  "sub": "Mosquito Control",
+  "pros": [
+   "1200mAh rechargeable battery",
+   "Type-C charging",
+   "Aircraft-grade ABS plastic body"
+  ],
+  "cons": [
+   "Keep away from children; mesh is live",
+   "6-month warranty only"
+  ],
+  "look": "A maroon plastic racket with a long handle, rectangular metal mesh head and a charging port in the handle."
+ },
+ {
+  "asin": "B072J8H42S",
+  "name": "ALTON SHR20520 4-inch Rain Overhead Shower",
+  "short": "4-inch Rain Shower",
+  "brand": "ALTON",
+  "cat": "Home & Living",
+  "sub": "Bathroom",
+  "pros": [
+   "Rain-style water flow",
+   "Multi-layer chrome finish",
+   "Lightweight ABS body"
+  ],
+  "cons": [
+   "Shower head only; check arm included",
+   "4-inch; smaller coverage than big heads"
+  ],
+  "look": "A round 4-inch chrome shower head with a flat face of small nozzles and a short threaded neck."
+ },
+ {
+  "asin": "B0F3CWPXFY",
+  "name": "Hallstatt Self-Adhesive Bathroom Shelf, Pack of 2",
+  "short": "Bathroom Shelf x2",
+  "brand": "Hallstatt",
+  "cat": "Home & Living",
+  "sub": "Bathroom",
+  "pros": [
+   "Adhesive or screw mounting options",
+   "Rustproof aluminium build",
+   "Open grid lets water drain"
+  ],
+  "cons": [
+   "Adhesive needs smooth tile or glass",
+   "Avoid heavy bottles on adhesive mount"
+  ],
+  "look": "Two black metal wall shelves with open grid bases and low rails, mounted on a tiled bathroom wall."
+ },
+ {
+  "asin": "B0G2S6S2PV",
+  "name": "Philips 11-in-1 Trimmer for Men",
+  "short": "11-in-1 Trimmer",
+  "brand": "Philips",
+  "cat": "Personal Care",
+  "sub": "Grooming",
+  "pros": [
+   "11 tools for beard, hair, body",
+   "Lengths from 0.5mm to 16mm",
+   "Nose and ear trimmer included"
+  ],
+  "cons": [
+   "Check battery runtime in listing",
+   "Combs are small; easy to lose"
+  ],
+  "look": "A light grey cordless trimmer with a slim handle, a steel blade head and several plastic comb attachments beside it."
+ },
+ {
+  "asin": "B01N33BLDT",
+  "name": "Havells HD3151 1200W Foldable Hair Dryer",
+  "short": "1200W Hair Dryer",
+  "brand": "Havells",
+  "cat": "Personal Care",
+  "sub": "Hair Care",
+  "pros": [
+   "Three heat settings with cool shot",
+   "Foldable handle for travel",
+   "Double overheat protection"
+  ],
+  "cons": [
+   "1200W; slower for thick long hair",
+   "No diffuser listed in box"
+  ],
+  "look": "A turquoise compact hair dryer with a folding handle, a round rear air inlet and a narrow front nozzle."
+ },
+ {
+  "asin": "B0CXXG2CKL",
+  "name": "AGARO Atom Plus Handheld Body Massager",
+  "short": "Handheld Massager",
+  "brand": "AGARO",
+  "cat": "Personal Care",
+  "sub": "Massagers",
+  "pros": [
+   "Four detachable massage heads",
+   "Mesh cover prevents hair tangling",
+   "Variable speed control knob"
+  ],
+  "cons": [
+   "Check power type: corded or rechargeable",
+   "Avoid if you have a medical condition"
+  ],
+  "look": "A white handheld massager with a long handle and a round vibrating head, with four plastic attachment heads beside it."
+ },
+ {
+  "asin": "B0CHJ4BK2C",
+  "name": "HealthSense PS 120 Digital Weighing Scale",
+  "short": "Digital Weight Scale",
+  "brand": "HealthSense",
+  "cat": "Personal Care",
+  "sub": "Scales",
+  "pros": [
+   "Step-on auto power on",
+   "Error indicator for accuracy",
+   "Durable tempered glass top"
+  ],
+  "cons": [
+   "Body weight only; no body fat",
+   "Check battery type before buying"
+  ],
+  "look": "A square black tempered glass bathroom scale with a small digital display near the top edge."
+ },
+ {
+  "asin": "B071WRNFRY",
+  "name": "Havells HS4101 Ceramic Hair Straightener",
+  "short": "Hair Straightener",
+  "brand": "Havells",
+  "cat": "Personal Care",
+  "sub": "Hair Care",
+  "pros": [
+   "Ceramic coated plates",
+   "Heats up in about 45 seconds",
+   "Can straighten and curl"
+  ],
+  "cons": [
+   "No temperature control listed",
+   "Use heat protectant on hair"
+  ],
+  "look": "A slim purple and black flat hair straightener with two ceramic plates, slightly open, with a swivel cord."
+ },
+ {
+  "asin": "B07JKXSJMX",
+  "name": "Oral-B Vitality Rechargeable Electric Toothbrush",
+  "short": "Electric Toothbrush",
+  "brand": "Oral-B",
+  "cat": "Personal Care",
+  "sub": "Oral Care",
+  "pros": [
+   "Round rotating brush head",
+   "Daily and sensitive modes",
+   "2-minute quadrant timer"
+  ],
+  "cons": [
+   "Replacement heads cost extra",
+   "Charging stand needs a socket"
+  ],
+  "look": "A white electric toothbrush with a small round brush head and a single power button, standing on a round charging base."
+ },
+ {
+  "asin": "B08HN9Q2SZ",
+  "name": "Wipro 16A Wi-Fi Smart Plug with Energy Monitoring",
+  "short": "16A Smart Plug",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Plugs",
+  "pros": [
+   "Handles AC, geyser, microwave",
+   "Energy monitoring in app",
+   "Control from anywhere by phone"
+  ],
+  "cons": [
+   "Needs 2.4GHz Wi-Fi and Wipro app",
+   "Needs a 16A socket"
+  ],
+  "look": "A white square plug-in smart socket with a large three-pin face and a small status light."
+ },
+ {
+  "asin": "B095SWYF6M",
+  "name": "Wipro 9W B22 Wi-Fi Smart LED Bulb",
+  "short": "9W Smart Bulb",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Lighting",
+  "pros": [
+   "16 million colours plus whites",
+   "Dimmable from 10 to 100 percent",
+   "Music sync through the app"
+  ],
+  "cons": [
+   "Needs Wi-Fi and Wipro Next app",
+   "B22 base; check your holder"
+  ],
+  "look": "A white dome LED bulb with a B22 pin base, shown glowing in soft colour gradients."
+ },
+ {
+  "asin": "B0H21YX31K",
+  "name": "Keepsmile 5m RGB Smart LED Neon Rope Light",
+  "short": "5m Smart LED Strip",
+  "brand": "Keepsmile",
+  "cat": "Smart Home",
+  "sub": "Smart Lighting",
+  "pros": [
+   "16 million colours via app or remote",
+   "Music sync in the app",
+   "IP67 waterproof for indoor and outdoor"
+  ],
+  "cons": [
+   "Check Alexa support; app and remote listed",
+   "Plan mounting before cutting or bending"
+  ],
+  "look": "A flexible silicone neon rope light coiled in a loop, glowing in rainbow colours, with a small remote beside it."
+ },
+ {
+  "asin": "B09B8XJDW5",
+  "name": "Amazon Echo Dot 5th Gen Smart Speaker",
+  "short": "Echo Dot 5th Gen",
+  "brand": "Amazon",
+  "cat": "Smart Home",
+  "sub": "Smart Speakers",
+  "pros": [
+   "Alexa voice control for smart devices",
+   "Built-in motion and temperature sensors",
+   "Streams music from popular apps"
+  ],
+  "cons": [
+   "Some music apps need subscription",
+   "Needs Wi-Fi and Alexa app setup"
+  ],
+  "look": "A small blue fabric-covered sphere speaker with a light ring glowing at its base and buttons on top."
+ },
+ {
+  "asin": "B07TTH5TMW",
+  "name": "SwitchBot Hub Mini Smart IR Remote",
+  "short": "Smart IR Remote",
+  "brand": "SwitchBot",
+  "cat": "Smart Home",
+  "sub": "Smart Hubs",
+  "pros": [
+   "Controls TV, AC, fan via IR",
+   "Schedules and timers in app",
+   "Learns your existing remotes"
+  ],
+  "cons": [
+   "Supports 2.4GHz Wi-Fi only",
+   "Needs line of sight to devices"
+  ],
+  "look": "A small white rounded-square hub with a soft glossy face and a tiny light, placed on a shelf."
+ },
+ {
+  "asin": "B0974PKL46",
+  "name": "Wipro Smart Wi-Fi Extension Board, 4 Sockets",
+  "short": "Smart Extension Board",
+  "brand": "Wipro",
+  "cat": "Smart Home",
+  "sub": "Smart Plugs",
+  "pros": [
+   "4 universal sockets controlled by app",
+   "Alexa and Google voice control",
+   "Energy monitoring and schedules"
+  ],
+  "cons": [
+   "Needs 2.4GHz Wi-Fi and Wipro app",
+   "Check total load for heavy appliances"
+  ],
+  "look": "A long white power strip with four universal sockets in a row, a master switch and a cord."
+ }
+]
