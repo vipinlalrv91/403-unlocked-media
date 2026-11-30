@@ -1,0 +1,16 @@
+{
+ "title": "Translate camera",
+ "language": "ml",
+ "label": "ഇംഗ്ലീഷ് വായിക്കാൻ പാടാണോ? 📷",
+ "style": {"accent": "#4DD0E1"},
+ "beats": [
+  {"id": "b1", "say": "English *board* വായിക്കാൻ പാടാണോ?", "scene": "A signboard with English text swings in; question marks."},
+  {"id": "b2", "say": "Google Translate-ൽ *camera* തുറന്ന്, board-ലേക്ക് ചൂണ്ടൂ.", "scene": "A phone rises in front of the board, camera viewfinder corners appear."},
+  {"id": "b3", "say": "ഉടനെ അതേ സ്ഥലത്ത് *മലയാളം* തെളിയും!", "scene": "The text on the phone screen morphs from English to Malayalam."},
+  {"id": "b4", "say": "Menu card-ഉം medicine *label*-ഉം പോലും വായിക്കാം.", "scene": "A menu card and a medicine box slide past the phone."},
+  {"id": "b5", "say": "പക്ഷേ AI translation *തെറ്റാം*. പ്രധാന കാര്യങ്ങൾ ആരോടെങ്കിലും ചോദിച്ച് ഉറപ്പാക്കൂ.", "scene": "A small warning badge pops; check mark."},
+  {"id": "b6", "say": "അച്ഛനും അമ്മയ്ക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Phone glowing with Malayalam text and a check."}
+ ],
+ "sources": [{"claim": "Google Translate camera translation supports Malayalam (added Oct 2018).", "url": "https://blog.google/intl/en-mena/product-updates/connect-communicate/2018-camera-translate-new-languages-arabic-en/"}],
+ "sfx": [{"beat": "b2", "word": "camera", "kind": "click", "db": -12}, {"beat": "b3", "word": "മലയാളം", "kind": "pop", "db": -12}]
+}

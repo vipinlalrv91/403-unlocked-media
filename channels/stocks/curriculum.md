@@ -32,8 +32,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 27 Dividends explained
 - [x] 28 Bonus shares and stock splits
 - [x] 29 Large cap, mid cap, small cap
-- [ ] 30 Market capitalisation
-- [ ] 31 What is EPS?
+- [x] 30 Market capitalisation
+- [x] 31 What is EPS?
 - [ ] 32 What is P/E ratio? (and why low P/E isn't automatically "cheap")
 - [ ] 33 MYTH vs FACT: "Low share price = cheap stock"
 - [ ] 34 Revenue vs profit

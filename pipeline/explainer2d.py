@@ -113,7 +113,7 @@ def draw_card(im, c, k, t):
         d.polygon([(x0 + 160, y1 - 205), (x0 + 150, y1 - 140), (x0 + 230, y1 - 205)], fill=(242, 240, 248))
         for i in range(3):
             a = back((k - 0.1 - i * 0.12) / 0.35)
-            if a > 0: text(d, 0, y0 + 200 - 20 * math.sin(t * 4 + i), "?", int(150 * a), ORANGE, center=cx - 190 + i * 190)
+            if a > 0: text(d, 0, y0 + 200 - 20 * math.sin(t * 4 + i), "?", max(2, int(150 * a)), ORANGE, center=cx - 190 + i * 190)
         if c.get("label"): pill(d, cx, y1 - 110, c["label"])
     elif typ == "buysell":
         text(d, 0, y0 + 80, c.get("text", "JUST CLICKING?"), 50, INK, center=cx)

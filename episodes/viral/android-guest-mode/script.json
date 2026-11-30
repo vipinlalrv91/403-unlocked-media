@@ -1,0 +1,16 @@
+{
+ "title": "Guest mode",
+ "language": "ml",
+ "label": "PHONE കൊടുക്കുമ്പോൾ ശ്രദ്ധിക്കൂ 👀",
+ "style": {"accent": "#FFB703"},
+ "beats": [
+  {"id": "b1", "say": "Phone ആർക്കെങ്കിലും *കൊടുക്കാറുണ്ടോ*?", "scene": "A phone slides across a table toward an empty spot; chats, photos and gallery icons glow."},
+  {"id": "b2", "say": "അവർക്ക് നിങ്ങളുടെ photos-ഉം chats-ഉം *കാണാം*.", "scene": "Private icons (photos, chat, bank) pulse red."},
+  {"id": "b3", "say": "Android-ൽ ഇതിന് *Guest* mode ഉണ്ട്.", "scene": "The screen flips to an empty fresh home screen with a guest badge."},
+  {"id": "b4", "say": "Notification panel താഴേക്ക് വലിച്ച്, *User* icon tap ചെയ്ത് Add guest.", "scene": "A panel slides down, a user icon lights up, 'Add guest' button pops."},
+  {"id": "b5", "say": "തിരിച്ച് കിട്ടുമ്പോൾ Remove guest. അവരുടെ data എല്ലാം *മായും*.", "scene": "Guest screen dissolves; original screen returns."},
+  {"id": "b6", "say": "ചില phones-ൽ ഇത് ഇല്ല. കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Phone with a shield and check."}
+ ],
+ "sources": [{"claim": "Android guest profile: Quick Settings > User > Add guest; Remove guest deletes the guest's data; not available on all Android phones.", "url": "https://support.google.com/pixelphone/answer/6115141"}],
+ "sfx": [{"beat": "b3", "word": "Guest", "kind": "pop", "db": -12}, {"beat": "b4", "word": "User", "kind": "click", "db": -12}]
+}
