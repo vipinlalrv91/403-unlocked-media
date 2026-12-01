@@ -28,3 +28,14 @@ Every day:
    set script label " " and style.caption_y 6000, render a 1080-wide still (render.mjs with the tile scale changed to
    1080, temp copy, delete after), crop a square around the product, save gh-pages img/<file>.jpg. Push gh-pages.
 7. Log channels/kart/runs/log.csv (<date>,<slug>,#<n>,queued HH:MM) and push main.
+
+## Real product photos (owner asked 1 Dec 2026)
+Amazon's Associates rules allow Amazon's product images only through Amazon's own tools (SiteStripe / Product
+Advertising API), shown from Amazon's servers; never download Amazon listing photos into reels or the site.
+Real images therefore come from the OWNER: photos / 5-10 s phone clips of products he has bought, uploaded to the
+Google Drive folder "Malayalikart products" (one sub-folder or file name per product, e.g. "55 flosser.jpg").
+Before making a product's reel, search Drive (Google Drive connector) for that folder/product. If found: use the
+real clip/photo as the opening and product shots (crop 9:16, keep captions clear of the 1240 px caption line) and as
+the website image (square crop, 800 px); then the caption may say "ഞങ്ങൾ ഉപയോഗിച്ചു നോക്കി" ONLY if the owner
+confirms he used it. If not found: 3D-only reel as above.
+When the Product Advertising API is approved (after ~10 qualifying sales), switch the website to official images.
