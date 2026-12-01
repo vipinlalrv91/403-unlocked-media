@@ -1,0 +1,30 @@
+# Malayalikart daily run (owner, 1 Dec 2026): 2 ad reels per day, Instagram 13:00 + 21:00 IST
+
+Products come from the store catalog (gh-pages branch, products.json; ~54 items, all with the malayalikart-21 tag or the
+owner's own link.amazon short links). New trending products arrive WEEKLY as a JSON batch the owner fetches with Claude in
+Chrome (prompt: channels/kart/WEEKLY_PRODUCTS_PROMPT.md); add them like the 30 Nov batch (channels/kart/catalog/).
+
+Every day:
+1. git -C /tmp/ghp pull (worktree of gh-pages; recreate with `git worktree add /tmp/ghp gh-pages` if missing). Pick the
+   next 2 products WITHOUT "reel": true. Prefer variety (different categories) and higher-commission categories
+   (Kitchen, Home & Living, Home Appliances, Personal Care) over Electronics; skip anything medical-claim heavy.
+2. Facts: use ONLY the product's pros/cons in products.json (from the Amazon listing). No prices, ratings, "best", "No.1",
+   discounts or "tested by me". Every reel has one honest caution (a con) on screen and in the voice.
+3. Reel = 3D viral-animate project in the scratchpad, Malayalikart look (green #0c3a2a room, gold #F5BC3A accent, table).
+   Templates: channels/kart/episodes/agaro-water-flosser/ (single product, best) and 3-budget-typec/.
+   5-6 beats, 20-30 s: hook (a problem, <= 6 words) -> product + what it does -> 2 key features as tags -> the caution ->
+   "Link bio-യിൽ, product number <n>. Malayalikart follow ചെയ്യൂ!" Last scene: LINKS IN BIO #<n> + "#ad · Amazon affiliate".
+   Build the product from simple shapes in the right colours (see its "look"); no logos, no fake text on it.
+   Check stills (signs fully inside the frame, nothing under the caption), voice:
+   TTS_ENGINE=google VOICE_CHANNEL=kart python3 pipeline/beat_voice.py <proj> none ; viral-voice voice.py --engine file ;
+   finish.py ; viral-check must pass. Render the two reels ONE AFTER ANOTHER (memory) and not while Kadha renders.
+4. Save channels/kart/videos/<date>_<slug>.mp4 + _thumb.jpg and channels/kart/episodes/<slug>/ (script.json, scenes.js).
+5. Outbox: outbox/<date>_kart-<slug>.json, channel "MALAYALI", only ["instagram"] (until YT_REFRESH_MALAYALI exists),
+   publish_at 13:00 / 21:00 IST, caption = hook line, product name with #<n>, ✅ 2-3 pros, ⚠️ caution,
+   "🛒 Link bio-യിൽ: links.malayalikart.in → #<n>. ഇന്നത്തെ price link-ൽ നോക്കൂ.", blank line,
+   "#ad As an Amazon Associate I earn from qualifying purchases.", hashtags (#malayalikart + 4-6 topical).
+6. Website: in products.json set "reel": true, "pick": true, "added": <date>, "reel": true; if its img is a placeholder
+   card (see channels/kart/catalog/TODO_photos.md) replace it with a clean 3D still of the product: copy the project,
+   set script label " " and style.caption_y 6000, render a 1080-wide still (render.mjs with the tile scale changed to
+   1080, temp copy, delete after), crop a square around the product, save gh-pages img/<file>.jpg. Push gh-pages.
+7. Log channels/kart/runs/log.csv (<date>,<slug>,#<n>,queued HH:MM) and push main.
