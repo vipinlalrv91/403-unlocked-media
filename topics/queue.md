@@ -47,3 +47,4 @@
 - [x] android-private-space | Hidden: Android 15 Private space | done 29 Nov (3D, owner post-now)
 - [x] google-translate-camera | AI: Google Translate camera to Malayalam (posted 30 Nov)
 - [x] google-photos-text-search | AI: find any photo/screenshot by a word inside it (Google Photos text search) | done 1 Dec
+- [x] android-wifi-qr-share | Hidden: share Wi-Fi with a QR code, no password typing | done 1 Dec

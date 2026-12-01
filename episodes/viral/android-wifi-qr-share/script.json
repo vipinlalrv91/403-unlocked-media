@@ -1,0 +1,19 @@
+{
+ "title": "WiFi QR share",
+ "language": "ml",
+ "label": "WIFI PASSWORD പറയേണ്ട 📶",
+ "style": {"accent": "#4DABF7"},
+ "beats": [
+  {"id": "b1", "say": "WiFi password ചോദിച്ച് *മടുത്തോ*?", "scene": "Phone buzzes with repeated 'password?' bubbles."},
+  {"id": "b2", "say": "Android-ൽ WiFi settings തുറന്ന്, network-ന്റെ അടുത്തുള്ള *settings* icon tap ചെയ്യൂ.", "scene": "WiFi list, gear icon next to the home network lights up."},
+  {"id": "b3", "say": "*Share* അല്ലെങ്കിൽ QR code tap ചെയ്യൂ. Phone lock ചോദിച്ചേക്കാം.", "scene": "Share button pops, a lock icon flashes."},
+  {"id": "b4", "say": "ഒരു *QR* code വരും. Guest-ന്റെ camera കൊണ്ട് scan ചെയ്താൽ മതി.", "scene": "QR appears; a second phone slides in and scans it with a beam."},
+  {"id": "b5", "say": "Password പറയേണ്ട, type ചെയ്യേണ്ട. ചില phones-ൽ menu പേര് *വ്യത്യാസം* ആകാം.", "scene": "Second phone shows Connected tick."},
+  {"id": "b6", "say": "വീട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Both phones with a check."}
+ ],
+ "sources": [
+  {"claim": "Android 10+: Settings > Wi-Fi > gear next to network > Share shows a QR code; may ask to verify; names vary by device", "url": "https://www.androidauthority.com/share-wifi-password-android-3184916/"},
+  {"claim": "Receiving phone scans with camera / Google Lens and joins", "url": "https://www.tomsguide.com/phones/you-can-use-a-qr-code-to-share-your-wi-fi-password-heres-how"}
+ ],
+ "sfx": [{"beat": "b2", "word": "settings", "kind": "click", "db": -12}, {"beat": "b4", "word": "QR", "kind": "pop", "db": -12}]
+}
