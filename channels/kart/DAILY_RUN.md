@@ -39,3 +39,15 @@ real clip/photo as the opening and product shots (crop 9:16, keep captions clear
 the website image (square crop, 800 px); then the caption may say "ഞങ്ങൾ ഉപയോഗിച്ചു നോക്കി" ONLY if the owner
 confirms he used it. If not found: 3D-only reel as above.
 When the Product Advertising API is approved (after ~10 qualifying sales), switch the website to official images.
+
+## WhatsApp channel (owner, 1 Dec 2026): https://whatsapp.com/channel/0029VbEL5P0JENxvK8A5dI2O
+WhatsApp has no API for posting to Channels, so the owner posts by hand. For every Malayalikart reel, write a
+ready-to-paste WhatsApp post to channels/kart/whatsapp/<date>.md (and include both texts in the daily summary):
+  🛒 *#<n> <short name>*
+  <one-line problem/benefit in Malayalam>
+  ✅ <pro 1>  ✅ <pro 2>
+  ⚠️ <caution>
+  👉 <the product's Amazon link exactly as in products.json>
+  🎬 Reel: <Instagram reel link, once posted>
+  #ad · As an Amazon Associate I earn from qualifying purchases.
+Never shorten or mask the Amazon link with other shorteners.
