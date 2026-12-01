@@ -1,0 +1,164 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-32",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "ഹനുമാനെ കാണുന്നു"
+ ],
+ "title": "രാമായണം 32 🐒 ഋഷ്യമൂകം: ഹനുമാനെ ആദ്യമായി കണ്ടുമുട്ടുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 32: ഋഷ്യമൂക മലയിൽ നിന്ന് സുഗ്രീവൻ രണ്ട് വില്ലാളികളെ കണ്ട് പേടിക്കുന്നു. അവർ ആരെന്ന് അറിയാൻ ഹനുമാൻ ഒരു ബ്രാഹ്മണന്റെ വേഷത്തിൽ വരുന്നു. ഹനുമാന്റെ മനോഹരമായ സംസാരം കേട്ട് രാമൻ സന്തോഷിക്കുന്നു. ഒരു വലിയ സൗഹൃദത്തിന്റെ തുടക്കം 🙏\n\nRamayanam for kids in Malayalam, part 32: At Rishyamukha, Sugriva sends Hanuman disguised as a brahmin to meet two archers. Rama is delighted by Hanuman's gentle, wise words, and a great friendship begins.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama meets hanuman",
+  "hanuman story malayalam",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ഹനുമാനെ കാണുന്നു",
+   "icon": "🐒",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഇന്ന് രാമൻ ഹനുമാനെ ആദ്യമായി കാണുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "river",
+   "caption": "പമ്പയുടെ തീരത്ത്",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.65,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമനും ലക്ഷ്മണനും പമ്പാ തടാകത്തിന്റെ തീരത്തെത്തി. ഭംഗിയുള്ള താമരപ്പൂക്കൾ കണ്ടപ്പോൾ രാമന് സീതയെ ഓർമ്മ വന്നു."
+    },
+    {
+     "who": "rama",
+     "text": "ലക്ഷ്മണാ, ഈ പൂക്കൾ കാണുമ്പോൾ സീതയെ ഓർമ്മ വരുന്നു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ചേട്ടാ, ധൈര്യമായിരിക്കൂ. ശബരി പറഞ്ഞ ഋഷ്യമൂക മല അടുത്താണ്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "chitrakoot",
+   "caption": "വേഷം മാറിയ ഹനുമാൻ",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.25,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 740,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.55,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "മലയുടെ മുകളിൽ നിന്ന് വാനരരാജാവ് സുഗ്രീവൻ രണ്ട് വില്ലാളികളെ കണ്ട് പേടിച്ചു. അവർ ആരെന്ന് അറിയാൻ, തന്റെ കൂട്ടുകാരൻ ഹനുമാനെ ഒരു ബ്രാഹ്മണന്റെ വേഷത്തിൽ അയച്ചു."
+    },
+    {
+     "who": "hanuman",
+     "text": "ഹേ വീരന്മാരേ, നിങ്ങൾ ആരാണ്? ഈ കാട്ടിലേക്ക് എന്തിനാണ് വന്നത്?"
+    },
+    {
+     "who": "rama",
+     "text": "ലക്ഷ്മണാ, ഇദ്ദേഹം എത്ര മനോഹരമായാണ് സംസാരിക്കുന്നത്! ഒരു തെറ്റുമില്ലാതെ, വിനയത്തോടെ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "സൗഹൃദത്തിന്റെ തുടക്കം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 760,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.68,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമനാണെന്ന് അറിഞ്ഞപ്പോൾ ഹനുമാൻ സന്തോഷത്തോടെ തന്റെ ശരിക്കുള്ള രൂപം കാണിച്ചു."
+    },
+    {
+     "who": "hanuman",
+     "text": "പ്രഭോ, ഞാൻ ഹനുമാൻ. വരൂ, ഞാൻ നിങ്ങളെ എന്റെ ചുമലിൽ എടുത്ത് സുഗ്രീവന്റെ അടുത്തേക്ക് കൊണ്ടുപോകാം."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നല്ല വാക്കുകൾ",
+    "എല്ലാവരുടെയും",
+    "മനസ്സ് നേടും"
+   ],
+   "icon": "🗣️",
+   "mood": "happy",
+   "narration": "മക്കളേ, വിനയത്തോടെയും സ്നേഹത്തോടെയും സംസാരിച്ചാൽ എല്ലാവരും നമ്മളെ ഇഷ്ടപ്പെടും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമനും സുഗ്രീവനും അഗ്നിസാക്ഷിയായി കൂട്ടുകാരാകുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

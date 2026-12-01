@@ -1,0 +1,114 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-32",
+ "series": {
+  "day": 32,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: 20",
+ "thumb_text": [
+  "P/E Ratio എന്താണ്?",
+  "Low P/E = cheap?"
+ ],
+ "title": "P/E Ratio എന്താണ്? 🤔 Low P/E എപ്പോഴും cheap ആണോ? | Day 32 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 32! P/E ratio = share price ÷ EPS. ഉദാഹരണത്തിന് (hypothetical): വില ₹200, EPS ₹10 → P/E 20. അതായത് കമ്പനിയുടെ ഒരു രൂപ വാർഷിക ലാഭത്തിന് investors ഏകദേശം ₹20 കൊടുക്കുന്നു. Low P/E എപ്പോഴും 'cheap' അല്ല: വളർച്ച കുറവോ പ്രശ്നങ്ങളോ ആകാം. ഒരേ industry-യിലെ കമ്പനികളുമായി മാത്രം താരതമ്യം ചെയ്യൂ, P/E മാത്രം നോക്കി തീരുമാനിക്കരുത്.\n\nP/E = share price ÷ EPS (hypothetical: ₹200 ÷ ₹10 = 20). A low P/E isn't automatically cheap; compare within the same industry and never decide on P/E alone.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #peratio #fundamentalanalysis #stockmarket #malayalam #investing #thestoicbull",
+ "tags": [
+  "pe ratio malayalam",
+  "price to earnings ratio malayalam",
+  "fundamental analysis malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://www.investor.gov/introduction-investing/investing-basics/terms-and-definitions/price-earnings-ratio"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "ഈ share *വിലകൂടിയതാണോ*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, പത്ത് രൂപ! ഡേ മുപ്പത്തിരണ്ട്. ഒരു ഷെയർ വില കൂടിയതാണോ കുറഞ്ഞതാണോ എന്ന് എങ്ങനെ നോക്കും?",
+   "card": {
+    "type": "title",
+    "text": "P/E",
+    "sub": "Price to Earnings"
+   }
+  },
+  {
+   "tag": "formula",
+   "text": "P/E = *വില* ÷ EPS.",
+   "say": "പി ഇ റേഷ്യോ എന്നാൽ ഷെയറിന്റെ വിലയെ ഇ പി എസ് കൊണ്ട് ഹരിക്കുന്നത്.",
+   "card": {
+    "type": "big",
+    "value": "Price ÷ EPS",
+    "label": "= P/E"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "₹200 ÷ ₹10 = *20*",
+   "say": "ഉദാഹരണത്തിന്, വില ഇരുനൂറ് രൂപ, ഇ പി എസ് പത്ത് രൂപ. പി ഇ ഇരുപത്. അതായത് ഒരു രൂപ ലാഭത്തിന് ഏകദേശം ഇരുപത് രൂപ കൊടുക്കുന്നു.",
+   "card": {
+    "type": "big",
+    "value": "20",
+    "label": "P/E ratio",
+    "note": "Hypothetical example"
+   }
+  },
+  {
+   "tag": "careful",
+   "text": "Low P/E = *cheap*? എപ്പോഴും അല്ല.",
+   "say": "പി ഇ കുറവാണെങ്കിൽ എപ്പോഴും ലാഭമല്ല. കമ്പനിയുടെ വളർച്ച കുറവാകാം, അല്ലെങ്കിൽ എന്തെങ്കിലും പ്രശ്നങ്ങൾ ഉണ്ടാകാം.",
+   "card": {
+    "type": "bars",
+    "text": "P/E (ഉദാഹരണം)",
+    "labels": [
+     "Bank A",
+     "Bank B",
+     "IT C"
+    ],
+    "values": [
+     12,
+     15,
+     30
+    ],
+    "hi": 1
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരേ *industry*-യുമായി മാത്രം.",
+   "say": "പി ഇ താരതമ്യം ചെയ്യുമ്പോൾ ഒരേ ഇൻഡസ്ട്രിയിലെ കമ്പനികളുമായി മാത്രം ചെയ്യൂ. പി ഇ മാത്രം നോക്കി തീരുമാനിക്കരുത്.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Same industry compare",
+     "Growth-ഉം നോക്കൂ",
+     "P/E മാത്രം പോരാ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! വില മുന്നൂറ് രൂപ, ഇ പി എസ് പതിനഞ്ച് രൂപ. പി ഇ എത്ര? എ, ഇരുപത്. ബി, നാൽപ്പത്തിയഞ്ച്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "₹300 ÷ ₹15 EPS = P/E ?",
+    "options": [
+     "20",
+     "45"
+    ]
+   }
+  }
+ ]
+}

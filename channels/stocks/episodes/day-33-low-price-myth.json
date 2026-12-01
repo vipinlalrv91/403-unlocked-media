@@ -1,0 +1,101 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-33",
+ "series": {
+  "day": 33,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B",
+ "thumb_text": [
+  "₹50 share cheap ആണോ?",
+  "MYTH vs FACT"
+ ],
+ "title": "MYTH: വില കുറഞ്ഞ share = cheap? ❌ Myth vs Fact | Day 33 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 33! MYTH: ₹50-ന്റെ share, ₹2,000-ന്റെ share-നേക്കാൾ cheap ആണ്. FACT: ഒരു share-ന്റെ വില മാത്രം നോക്കി cheap ആണോ എന്ന് പറയാൻ പറ്റില്ല. ലാഭവുമായി (EPS, P/E) താരതമ്യം ചെയ്യണം. ഉദാഹരണത്തിന് (hypothetical): ₹50 share, P/E 60 vs ₹2,000 share, P/E 15 → ലാഭത്തിന്റെ അടിസ്ഥാനത്തിൽ രണ്ടാമത്തേതാണ് കുറഞ്ഞ valuation. വില കുറഞ്ഞ 'penny stocks'-ൽ risk കൂടുതലാകാം.\n\nMyth: a low share price means a cheap stock. Fact: price alone says nothing; compare it with earnings (P/E). Hypothetical: ₹50 at P/E 60 vs ₹2,000 at P/E 15.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #stockmarketmyths #peratio #stockmarket #malayalam #investing #thestoicbull",
+ "tags": [
+  "stock market myths malayalam",
+  "low price share cheap",
+  "penny stocks malayalam",
+  "pe ratio malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "myth",
+   "text": "₹50 share *cheap* ആണോ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ഇരുപത്! ഡേ മുപ്പത്തിമൂന്ന്. മിത്ത്: അൻപത് രൂപയുടെ ഷെയർ, രണ്ടായിരം രൂപയുടെ ഷെയറിനേക്കാൾ ചീപ്പ് ആണ്. ശരിയാണോ?",
+   "card": {
+    "type": "title",
+    "text": "MYTH",
+    "sub": "വില കുറവ് = cheap?"
+   }
+  },
+  {
+   "tag": "fact",
+   "text": "വില *മാത്രം* പോരാ.",
+   "say": "ഫാക്ട്: ഒരു ഷെയറിന്റെ വില മാത്രം നോക്കി ചീപ്പ് ആണോ എന്ന് പറയാൻ പറ്റില്ല. ലാഭവുമായി താരതമ്യം ചെയ്യണം.",
+   "card": {
+    "type": "big",
+    "value": "Price ÷ EPS",
+    "label": "= P/E നോക്കൂ"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "₹50 share-ന് P/E *60*",
+   "say": "ഉദാഹരണത്തിന്, അൻപത് രൂപ ഷെയറിന്റെ പി ഇ അറുപത്. രണ്ടായിരം രൂപ ഷെയറിന്റെ പി ഇ പതിനഞ്ച്. ലാഭം വെച്ച് നോക്കിയാൽ രണ്ടാമത്തേതാണ് കുറഞ്ഞ വിലയിൽ.",
+   "card": {
+    "type": "bars",
+    "text": "P/E (ഉദാഹരണം)",
+    "labels": [
+     "A: ₹50",
+     "B: ₹2,000"
+    ],
+    "values": [
+     60,
+     15
+    ],
+    "hi": 1
+   }
+  },
+  {
+   "tag": "careful",
+   "text": "Penny stocks-ൽ *risk* കൂടുതൽ.",
+   "say": "വളരെ വില കുറഞ്ഞ പെന്നി സ്റ്റോക്കുകളിൽ റിസ്ക് കൂടുതലാകാം. ചെറിയ വില കണ്ട് മാത്രം വാങ്ങരുത്.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Price മാത്രം നോക്കരുത്",
+     "P/E, EPS നോക്കൂ",
+     "Penny stocks: risk"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ലാഭം വെച്ച് നോക്കിയാൽ ഏതാണ് കുറഞ്ഞ വാല്യുവേഷൻ? എ, അൻപത് രൂപ, പി ഇ അറുപത്. ബി, രണ്ടായിരം രൂപ, പി ഇ പതിനഞ്ച്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "കുറഞ്ഞ valuation?",
+    "options": [
+     "₹50, P/E 60",
+     "₹2,000, P/E 15"
+    ]
+   }
+  }
+ ]
+}
