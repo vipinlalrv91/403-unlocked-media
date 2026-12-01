@@ -35,6 +35,8 @@ button{font:inherit}
 .search svg{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--soft)}
 .follow{display:inline-flex;align-items:center;gap:7px;flex:none;text-decoration:none;font-weight:800;font-size:14px;padding:10px 14px;border-radius:12px;background:var(--g);color:#fff}
 .follow svg{width:17px;height:17px}
+.follow.wa{background:#25d366;color:#06301a}
+.search{margin-inline:auto}
 nav{background:var(--gd);color:var(--cream)}
 nav .in{display:flex;align-items:center;gap:4px;height:46px}
 .nl{flex:none;background:none;border:0;color:inherit;text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 12px;border-radius:9px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
@@ -174,7 +176,7 @@ dialog::backdrop{background:rgba(8,30,22,.6)}
 @media(max-width:760px){
  .hdr .row{flex-wrap:wrap;height:auto;padding-block:10px;gap:10px}
  .search{order:3;flex-basis:100%;max-width:none}
- .follow span{display:none}.follow{margin-left:auto;padding:10px 12px}
+ .follow span{display:none}.follow{margin-left:8px;padding:10px 12px}.follow.wa{margin-left:auto}
  nav .in{overflow-x:auto;scrollbar-width:none}
  .navr{display:none}
  .mega .in{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -208,6 +210,7 @@ dialog::backdrop{background:rgba(8,30,22,.6)}
  <div class="in row">
   <a class="logo" href="#top"><img src="img/logo.png" alt=""><b>Malayalikart</b></a>
   <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search products, brands or reel #" aria-label="Search products"></label>
+  <a class="follow wa" href="https://whatsapp.com/channel/0029VbEL5P0JENxvK8A5dI2O" target="_blank" rel="noopener" aria-label="WhatsApp channel"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
   <a class="follow" href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Follow on Instagram</span></a>
  </div>
  <nav><div class="in">
@@ -258,8 +261,8 @@ dialog::backdrop{background:rgba(8,30,22,.6)}
  </section>
 
  <div class="band">
-  <div><h2 class="ml">പുതിയ products ആദ്യം അറിയണോ?</h2><p class="ml">എല്ലാ ദിവസവും പുതിയ reel. Follow ചെയ്താൽ ഒന്നും miss ആകില്ല.</p></div>
-  <a class="buy" href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener">Follow @malayalikart.in</a>
+  <div><h2 class="ml">പുതിയ products ആദ്യം അറിയണോ?</h2><p class="ml">എല്ലാ ദിവസവും പുതിയ products. WhatsApp channel join ചെയ്യൂ, ഒന്നും miss ആകില്ല.</p></div>
+  <div class="ctas"><a class="buy" href="https://whatsapp.com/channel/0029VbEL5P0JENxvK8A5dI2O" target="_blank" rel="noopener" style="background:#25d366;color:#06301a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>WhatsApp channel</a><a class="buy" href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener">Instagram</a></div>
  </div>
 
  <section id="how" aria-labelledby="h-h">
@@ -277,7 +280,7 @@ dialog::backdrop{background:rgba(8,30,22,.6)}
   <div><div class="flogo"><img src="img/logo.png" alt=""><b>Malayalikart</b></div><p class="ml" style="margin:0;max-width:40ch">നല്ല സാധനങ്ങൾ, മലയാളത്തിൽ. ഓരോ product-ന്റെയും ഗുണവും കുറവും honest ആയി.</p></div>
   <div><h4>Categories</h4><ul id="fcats"></ul></div>
   <div><h4>Explore</h4><ul><li><a href="#picks">Top picks</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#how">How to buy</a></li></ul></div>
-  <div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+  <div><h4>Follow</h4><ul><li><a href="https://whatsapp.com/channel/0029VbEL5P0JENxvK8A5dI2O" target="_blank" rel="noopener">WhatsApp channel</a></li><li><a href="https://www.instagram.com/malayalikart.in" target="_blank" rel="noopener">Instagram</a></li></ul></div>
  </div>
  <div class="in legal">#ad · As an Amazon Associate I earn from qualifying purchases. Prices, availability and offers are set by Amazon and change often; the current price is always on Amazon. Product pictures are illustrations. © Malayalikart</div>
 </footer>
