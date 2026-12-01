@@ -1,0 +1,49 @@
+{
+ "title": "hair-dryer",
+ "language": "ml",
+ "label": "മുടി പെട്ടെന്ന് ഉണക്കാം 💨",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "കുളി കഴിഞ്ഞ് മുടി *ഉണങ്ങാൻ* late ആകുന്നോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Havells-ന്റെ 1200W hair *dryer*. Handle മടക്കി bag-ൽ വെക്കാം.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മൂന്ന് heat settings, *cool* shot.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ നീളമുള്ള കട്ടി മുടിക്ക് കുറച്ച് *സമയം* എടുക്കും.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *43*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കുളി",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

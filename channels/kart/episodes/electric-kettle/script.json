@@ -1,0 +1,49 @@
+{
+ "title": "electric-kettle",
+ "language": "ml",
+ "label": "ചായക്ക് വെള്ളം പെട്ടെന്ന് ☕",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ചായക്ക് വെള്ളം *പെട്ടെന്ന്* വേണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Pigeon-ന്റെ 1.5 litre electric *kettle*. തിളച്ചാൽ തനിയെ off ആകും.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Steel body, base-ൽ നിന്ന് *cordless* ആയി എടുക്കാം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ body *ചൂടാകും*. പാൽ ഇതിൽ തിളപ്പിക്കരുത്.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *18*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചായക്ക്",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

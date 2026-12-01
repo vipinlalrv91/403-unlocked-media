@@ -1,0 +1,49 @@
+{
+ "title": "pressure-cooker",
+ "language": "ml",
+ "label": "ചെറിയ FAMILY-ക്ക് COOKER 🍚",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ചെറിയ family-ക്ക് പറ്റിയ *cooker*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Prestige-ന്റെ 3 litre pressure *cooker*. മൂന്നോ നാലോ പേർക്ക്.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Anti-bulge base, *precision* weight valve.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് gas stove-ന്. Induction-ൽ പറ്റുമോ എന്ന് listing-ൽ *നോക്കൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *25*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചെറിയ",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "title": "pull-chopper",
+ "language": "ml",
+ "label": "ONION അരിയാൻ ഇനി എളുപ്പം 🧅",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Onion അരിഞ്ഞ് *കണ്ണ്* നിറയുന്നോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Butterfly-യുടെ ഈ pull *chopper*. Current വേണ്ട, string വലിച്ചാൽ മതി.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മൂന്ന് steel *blades*, 900ml bowl.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഒരു തവണ കുറച്ച് മാത്രം. Blades *ശ്രദ്ധിച്ച്* കഴുകൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *28*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Onion",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

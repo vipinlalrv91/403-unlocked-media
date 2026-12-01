@@ -1,0 +1,49 @@
+{
+ "title": "mosquito-racket",
+ "language": "ml",
+ "label": "കൊതുക് ശല്യം തീർക്കാം 🦟",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "രാത്രി കൊതുക് *ശല്യം*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Weird Wolf-ന്റെ rechargeable mosquito *racket*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "1200mAh battery, *Type-C* charging.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ mesh-ൽ current ഉണ്ട്. കുട്ടികളിൽ നിന്ന് *അകറ്റി* വെക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *39*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "രാത്രി",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
