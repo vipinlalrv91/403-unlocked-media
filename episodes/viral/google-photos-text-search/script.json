@@ -1,0 +1,19 @@
+{
+ "title": "Google Photos text search",
+ "language": "ml",
+ "label": "BILL-ന്റെ PHOTO കാണാനില്ലേ? 🔎",
+ "style": {"accent": "#FFB703"},
+ "beats": [
+  {"id": "b1", "say": "Bill-ന്റെ photo *കാണാനില്ലേ*?", "scene": "Thousands of photo tiles scroll past fast."},
+  {"id": "b2", "say": "Google Photos-ൽ search box-ൽ, ആ photo-യിലുള്ള ഒരു *വാക്ക്* type ചെയ്യൂ.", "scene": "Search bar, word INVOICE types in."},
+  {"id": "b3", "say": "AI photo-യിലെ *text* വായിച്ച്, ആ photo കണ്ടുപിടിക്കും.", "scene": "Grid filters down, one bill photo lights up with a scan line."},
+  {"id": "b4", "say": "Screenshot, bill, notice, *board* എല്ലാം ഇങ്ങനെ കിട്ടും.", "scene": "Cards fly in: screenshot, bill, notice, board."},
+  {"id": "b5", "say": "പക്ഷേ മങ്ങിയ photo-യിലും ചെറിയ letters-ലും *കിട്ടണമെന്നില്ല*.", "scene": "A blurred photo with a question mark."},
+  {"id": "b6", "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Phone with a check."}
+ ],
+ "sources": [
+  {"claim": "Google Photos can search for text inside photos and screenshots (OCR, since 2019); quotes give exact matches", "url": "https://www.androidauthority.com/google-photos-search-text-match-3563838/"},
+  {"claim": "Search your photos (Google Photos Help)", "url": "https://support.google.com/photos/answer/15235862"}
+ ],
+ "sfx": [{"beat": "b2", "word": "വാക്ക്", "kind": "click", "db": -12}, {"beat": "b3", "word": "text", "kind": "pop", "db": -12}]
+}
