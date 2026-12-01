@@ -1,0 +1,16 @@
+{
+ "title": "AGARO water flosser",
+ "language": "ml",
+ "label": "പല്ലിനിടയിലെ FOOD മാറ്റാം 🦷",
+ "style": {"accent": "#F5BC3A"},
+ "beats": [
+  {"id": "b1", "say": "Brush ചെയ്തിട്ടും പല്ലിനിടയിൽ *food* കുടുങ്ങുന്നോ?", "scene": "Row of teeth, a food bit stuck between two teeth, a red warning pulse."},
+  {"id": "b2", "say": "ഇതാണ് AGARO-യുടെ water *flosser*. വെള്ളം jet ആയി പല്ലിനിടയും gum line-ഉം clean ചെയ്യും.", "scene": "Flosser slides in, water jet sprays between the teeth and washes the food bit away."},
+  {"id": "b3", "say": "Cordless, rechargeable. *4* cleaning modes, IPX7 waterproof.", "scene": "Flosser spins slowly; tags CORDLESS, 4 MODES, IPX7 pop around it."},
+  {"id": "b4", "say": "200ml water tank. Travel-നും *കൊണ്ടുപോകാം*.", "scene": "Tank fills up with water to a 200ml line."},
+  {"id": "b5", "say": "പക്ഷേ ഇത് brushing-ന് *പകരം* അല്ല. Gum പ്രശ്നം ഉണ്ടെങ്കിൽ dentist-നോട് ചോദിക്കൂ.", "scene": "Toothbrush plus flosser with a plus sign between them."},
+  {"id": "b6", "say": "Link bio-യിൽ, product number *55*. Malayalikart follow ചെയ്യൂ!", "scene": "Flosser with LINKS IN BIO #55 sign and #ad tag."}
+ ],
+ "sources": [{"claim": "Product features from the Amazon.in listing title (owner supplied): cordless, rechargeable, 4 cleaning modes, IPX7, 200ml tank", "url": "https://link.amazon/B05zZKlJ2"}],
+ "sfx": [{"beat": "b2", "word": "flosser", "kind": "whoosh", "db": -14}, {"beat": "b3", "word": "4", "kind": "pop", "db": -12}]
+}
