@@ -10,3 +10,4 @@ Regenerate with the prompts in regen_photos.py, CHECK ports/plugs/no text, copy 
 - B00ABMASXG
 - B01F0WCN20
 - B0CHJ4BK2C
+- kitchen-rack-3tier (img/kitchen-rack-3tier.jpg): 3-tier stainless steel wall-mounted kitchen rack with spice boxes; ask owner for the product's main photo details if unsure
