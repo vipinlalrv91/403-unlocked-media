@@ -34,8 +34,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 29 Large cap, mid cap, small cap
 - [x] 30 Market capitalisation
 - [x] 31 What is EPS?
-- [ ] 32 What is P/E ratio? (and why low P/E isn't automatically "cheap")
-- [ ] 33 MYTH vs FACT: "Low share price = cheap stock"
+- [x] 32 What is P/E ratio? (and why low P/E isn't automatically "cheap")
+- [x] 33 MYTH vs FACT: "Low share price = cheap stock"
 - [ ] 34 Revenue vs profit
 - [ ] 35 What is debt? Debt-to-equity
 - [ ] 36 Book value and P/B
