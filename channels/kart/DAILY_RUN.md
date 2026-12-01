@@ -51,3 +51,7 @@ ready-to-paste WhatsApp post to channels/kart/whatsapp/<date>.md (and include bo
   🎬 Reel: <Instagram reel link, once posted>
   #ad · As an Amazon Associate I earn from qualifying purchases.
 Never shorten or mask the Amazon link with other shorteners.
+Also append each new product (and fill the "Reel link" column after posting) in the owner's Google Sheet
+"Malayalikart WhatsApp posts" (id 1f82xmJwqS5vH2jcSFX0XxaAUPR18eX4cxEGzZlKq8PI, tab "WhatsApp posts"; columns:
+No. | Product | Category | Amazon link | WhatsApp post | Reel link | Posted on WhatsApp (date)) with the Google Sheets
+connector (append to the same file; never create a new sheet). Leave column G for the owner.
