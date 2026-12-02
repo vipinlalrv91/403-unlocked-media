@@ -86,3 +86,15 @@ Kit: channels/kadha/flow/kit (FLOW_PROMPTS.txt + reference images of rama/lakshm
 When the owner sends clips: save them to channels/kadha/flow/clips/ramayanam-NN-shotK.mp4 (gitignored if >50 MB), check faces/style against
 our characters, cut them into that episode's _wide render for the weekly long video (16:9; the daily shorts stay as they are),
 and mark the upload as AI-generated. Daily automatic episodes never wait for Flow clips.
+
+## AFTER RAMAYANAM (owner, 2 Dec 2026): kids stories in the "inkcel" hand-inked cartoon style
+When channels/kadha/ramayanam.md is complete, the next Kadha Petti kids stories use the inkcel style approved from the
+10 s test (videos/inkcel/colachel_test_10s.mp4; renderer pipeline/inkcel/kit.py, example story pipeline/inkcel/colachel.py
++ run_colachel.py). Keep the style rules (dip-pen ink, 5 locked flat colours, caricature cast, ticks/dash textures,
+two-tone hard-edged light, old-cartoon finish, yellow rounded captions), with these kids adaptations:
+- Original cast per story (never copy characters from other channels); friendly caricature, no scary faces.
+- No violence or weapons shown in use; conflicts resolved gently; moral line at the end in Malayalam.
+- Narration: muthashi voice (n4fEDQwxuAjplyp0aJy4 / Google Kore fallback) + character voices as in voices.json.
+- 60-90 s, made for kids, captions in Malayalam (Baloo Chettan 2 font in pipeline/inkcel/fonts).
+- Render memory: one inkcel render at a time (~10 min per 10 s at 1080x1920).
+Before starting the first one, pitch the owner 5 story ideas and wait for a pick.
