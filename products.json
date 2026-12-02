@@ -711,9 +711,11 @@
    "Medium size; check dimensions in listing",
    "Clear lid; keep away from sunlight"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Seven removable steel cups. ശ്രദ്ധിക്കൂ: Medium size; check dimensions in listing.",
-  "review": "Sumeet-ന്റെ Steel Masala Box. പ്രധാന ഗുണങ്ങൾ: Seven removable steel cups, See-through lid to spot spices. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Medium size; check dimensions in listing."
+  "review": "Sumeet-ന്റെ Steel Masala Box. പ്രധാന ഗുണങ്ങൾ: Seven removable steel cups, See-through lid to spot spices. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Medium size; check dimensions in listing.",
+  "reel": true,
+  "added": "2026-12-02"
  },
  {
   "n": 33,
@@ -779,7 +781,9 @@
   ],
   "pick": true,
   "note": "84 LEDs with 360-degree light. ശ്രദ്ധിക്കൂ: Takes 8 to 10 hours to charge.",
-  "review": "Wipro-ന്റെ LED Emergency Light. പ്രധാന ഗുണങ്ങൾ: 84 LEDs with 360-degree light, Knob to adjust brightness. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Takes 8 to 10 hours to charge."
+  "review": "Wipro-ന്റെ LED Emergency Light. പ്രധാന ഗുണങ്ങൾ: 84 LEDs with 360-degree light, Knob to adjust brightness. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Takes 8 to 10 hours to charge.",
+  "reel": true,
+  "added": "2026-12-02"
  },
  {
   "n": 36,
