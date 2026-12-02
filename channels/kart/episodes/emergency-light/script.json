@@ -1,0 +1,49 @@
+{
+ "title": "emergency-light",
+ "language": "ml",
+ "label": "CURRENT പോയാലും വെളിച്ചം 💡",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Current പോയാൽ *ഇരുട്ട്*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Wipro-യുടെ rechargeable emergency *light*. 84 LED-കൾ, ചുറ്റും വെളിച്ചം.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Knob കൊണ്ട് *brightness* മാറ്റാം. Low-ൽ 20 മണിക്കൂർ വരെ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ full charge-ന് 8 മുതൽ 10 *മണിക്കൂർ* വേണം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *35*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Current",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

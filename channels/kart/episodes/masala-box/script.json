@@ -1,0 +1,49 @@
+{
+ "title": "masala-box",
+ "language": "ml",
+ "label": "MASALA എല്ലാം ഒരിടത്ത് 🌶️",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Masala എടുക്കാൻ ഏഴ് *dabba* തുറക്കണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Sumeet-ന്റെ steel masala *box*. എല്ലാം ഒരു box-ൽ.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഏഴ് steel *cups*, clear lid, ഒരു ചെറിയ spoon.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ medium size ആണ്. Box-ന്റെ *അളവ്* listing-ൽ നോക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *32*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Masala",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
