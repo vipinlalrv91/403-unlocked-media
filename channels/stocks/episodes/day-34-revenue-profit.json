@@ -17,7 +17,7 @@
   "വിൽപ്പന ≠ ലാഭം"
  ],
  "title": "Revenue vs Profit 💸 വിൽപ്പന കൂടിയാൽ ലാഭം കൂടുമോ? | Day 34 #shorts",
- "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 34! Revenue = കമ്പനി വിൽപ്പനയിലൂടെ കിട്ടുന്ന ആകെ പണം. Profit = എല്ലാ ചെലവുകളും കഴിഞ്ഞ് ബാക്കി വരുന്നത്. ഉദാഹരണത്തിന് (hypothetical): Revenue ₹1,000 കോടി, ചെലവ് ₹900 കോടി → profit ₹100 കോടി. Revenue കൂടുന്നുണ്ടെങ്കിലും ചെലവ് അതിലും വേഗത്തിൽ കൂടിയാൽ profit കുറയാം. രണ്ടും ഒരുമിച്ച് നോക്കൂ.\n\nRevenue is total sales; profit is what remains after all expenses (hypothetical: ₹1,000 cr − ₹900 cr = ₹100 cr). Rising revenue with rising costs can still mean falling profit.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 34! Revenue = കമ്പനി വിൽപ്പനയിലൂടെ കിട്ടുന്ന ആകെ പണം. Profit = എല്ലാ ചെലവുകളും കഴിഞ്ഞ് ബാക്കി വരുന്നത്. ഉദാഹരണത്തിന് (hypothetical): Revenue ₹1,000 കോടി, ചെലവ് ₹900 കോടി → profit ₹100 കോടി. Revenue കൂടുന്നുണ്ടെങ്കിലും ചെലവ് അതിലും വേഗത്തിൽ കൂടിയാൽ profit കുറയാം. രണ്ടും ഒരുമിച്ച് നോക്കൂ.\n\nRevenue is total sales; profit is what remains after all expenses (hypothetical: ₹1,000 cr - ₹900 cr = ₹100 cr). Rising revenue with rising costs can still mean falling profit.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
  "hashtags": "#shorts #revenue #profit #fundamentalanalysis #stockmarket #malayalam #thestoicbull",
  "tags": [
   "revenue vs profit malayalam",
@@ -54,17 +54,17 @@
   },
   {
    "tag": "profit",
-   "text": "Profit = Revenue − *ചെലവ്*",
+   "text": "Profit = Revenue - *ചെലവ്*",
    "say": "പ്രോഫിറ്റ് എന്നാൽ എല്ലാ ചെലവുകളും കഴിഞ്ഞ് ബാക്കി വരുന്ന പണം.",
    "card": {
     "type": "big",
-    "value": "Revenue − Cost",
+    "value": "Revenue - Cost",
     "label": "= Profit"
    }
   },
   {
    "tag": "example",
-   "text": "₹1,000 − ₹900 = *₹100* കോടി",
+   "text": "₹1,000 - ₹900 = *₹100* കോടി",
    "say": "ഉദാഹരണത്തിന്, ആയിരം കോടി റെവന്യൂ, തൊള്ളായിരം കോടി ചെലവ്. ലാഭം നൂറ് കോടി മാത്രം.",
    "card": {
     "type": "bars",
@@ -102,7 +102,7 @@
    "say": "ക്വിസ്! റെവന്യൂ അഞ്ഞൂറ് കോടി, ചെലവ് നാനൂറ്റി അൻപത് കോടി. ലാഭം എത്ര? എ, അൻപത് കോടി. ബി, തൊള്ളായിരത്തി അൻപത് കോടി. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
    "card": {
     "type": "quiz",
-    "question": "₹500 − ₹450 കോടി = ?",
+    "question": "₹500 - ₹450 കോടി = ?",
     "options": [
      "₹50 കോടി",
      "₹950 കോടി"

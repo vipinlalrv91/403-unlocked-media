@@ -36,8 +36,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 31 What is EPS?
 - [x] 32 What is P/E ratio? (and why low P/E isn't automatically "cheap")
 - [x] 33 MYTH vs FACT: "Low share price = cheap stock"
-- [ ] 34 Revenue vs profit
-- [ ] 35 What is debt? Debt-to-equity
+- [x] 34 Revenue vs profit
+- [x] 35 What is debt? Debt-to-equity
 - [ ] 36 Book value and P/B
 - [ ] 37 ROE in one minute
 - [ ] 38 Where to read annual reports (exchange filings)
