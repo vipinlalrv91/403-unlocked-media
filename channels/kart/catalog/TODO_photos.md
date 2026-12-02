@@ -10,4 +10,6 @@ Regenerate with the prompts in regen_photos.py, CHECK ports/plugs/no text, copy 
 - B00ABMASXG
 - B01F0WCN20
 - B0CHJ4BK2C
-- kitchen-rack-3tier (img/kitchen-rack-3tier.jpg): 3-tier stainless steel wall-mounted kitchen rack with spice boxes; ask owner for the product's main photo details if unsure
+- FIXED 2 Dec: kitchen-rack-3tier (img/kitchen-rack-3tier.jpg): 3-tier stainless steel wall-mounted kitchen rack with spice boxes; ask owner for the product's main photo details if unsure
+
+2 Dec retry: AI photos rejected again (wrong details) for B0FKMM61N2 (USB-A only), B0CV42PXQN (USB-A end), B00ABMASXG (hook, not heating loop), B01F0WCN20 (screw base, product is B22), B0CHJ4BK2C (wrong colour), B07JKXSJMX (wrong brush head). Use the 3D still from each product reel instead.
