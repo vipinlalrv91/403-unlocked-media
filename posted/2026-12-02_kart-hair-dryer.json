@@ -15,5 +15,15 @@
  "privacy": "public",
  "only": [
   "instagram"
- ]
+ ],
+ "result": {
+  "posted_at": "2026-12-02T13:14:52.319845+00:00",
+  "instagram": {
+   "id": "18441757078194989",
+   "url": "https://www.instagram.com/reel/Dgco_WMBNg8/"
+  },
+  "youtube": {
+   "skipped": "no secrets"
+  }
+ }
 }

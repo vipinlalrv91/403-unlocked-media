@@ -14,5 +14,19 @@
   "403 unlocked"
  ],
  "categoryId": "28",
- "privacy": "public"
+ "privacy": "public",
+ "result": {
+  "posted_at": "2026-12-02T13:14:52.319845+00:00",
+  "instagram": {
+   "id": "18652156618005180",
+   "url": "https://www.instagram.com/reel/Dgco17BMHeb/"
+  },
+  "youtube": {
+   "id": "kTEL9osSyTE",
+   "url": "https://www.youtube.com/shorts/kTEL9osSyTE",
+   "privacy": "public",
+   "channel_id": "UCeS13InBe6Upz3qgMcAwgDA",
+   "thumbnail": "set"
+  }
+ }
 }
