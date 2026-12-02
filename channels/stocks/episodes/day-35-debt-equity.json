@@ -1,0 +1,114 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-35",
+ "series": {
+  "day": 35,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: 3",
+ "thumb_text": [
+  "Debt-to-Equity",
+  "കടം എത്ര?"
+ ],
+ "title": "Debt-to-Equity എന്താണ്? 🏦 കമ്പനിയുടെ കടം എത്ര? | Day 35 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 35! Debt = കമ്പനി കടം വാങ്ങിയ പണം. Debt-to-Equity (D/E) = ആകെ debt ÷ shareholders' equity. ഉദാഹരണത്തിന് (hypothetical): debt ₹200 കോടി, equity ₹400 കോടി → D/E 0.5. D/E കൂടുതലാണെങ്കിൽ പലിശ ഭാരവും risk-ഉം കൂടാം. പക്ഷേ banks, infrastructure പോലുള്ള industries-ൽ D/E സാധാരണ കൂടുതലാണ്, അതുകൊണ്ട് ഒരേ industry-യുമായി മാത്രം താരതമ്യം ചെയ്യൂ.\n\nDebt-to-equity = total debt ÷ shareholders' equity (hypothetical: ₹200 cr ÷ ₹400 cr = 0.5). Higher D/E can mean more interest burden and risk; compare only within the same industry.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #debttoequity #fundamentalanalysis #stockmarket #malayalam #investing #thestoicbull",
+ "tags": [
+  "debt to equity ratio malayalam",
+  "company debt malayalam",
+  "fundamental analysis malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://www.investor.gov/introduction-investing/investing-basics/terms-and-definitions"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "കമ്പനിക്ക് എത്ര *കടം*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, അൻപത് കോടി! ഡേ മുപ്പത്തിയഞ്ച്. ഒരു കമ്പനിക്ക് എത്ര കടം ഉണ്ടെന്ന് എങ്ങനെ നോക്കും?",
+   "card": {
+    "type": "title",
+    "text": "D/E",
+    "sub": "Debt to Equity"
+   }
+  },
+  {
+   "tag": "formula",
+   "text": "D/E = Debt ÷ *Equity*",
+   "say": "ഡെറ്റ് ടു ഇക്വിറ്റി എന്നാൽ ആകെ കടത്തെ ഷെയർഹോൾഡർമാരുടെ ഇക്വിറ്റി കൊണ്ട് ഹരിക്കുന്നത്.",
+   "card": {
+    "type": "big",
+    "value": "Debt ÷ Equity",
+    "label": "= D/E"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "₹200 ÷ ₹400 = *0.5*",
+   "say": "ഉദാഹരണത്തിന്, ഇരുനൂറ് കോടി കടം, നാനൂറ് കോടി ഇക്വിറ്റി. ഡി ബൈ ഇ പോയിന്റ് ഫൈവ്.",
+   "card": {
+    "type": "big",
+    "value": "0.5",
+    "label": "D/E ratio",
+    "note": "Hypothetical example"
+   }
+  },
+  {
+   "tag": "careful",
+   "text": "കടം കൂടിയാൽ *risk* കൂടാം.",
+   "say": "ഡി ബൈ ഇ കൂടുതലാണെങ്കിൽ പലിശ ഭാരവും റിസ്കും കൂടാം. പക്ഷേ ബാങ്ക്, ഇൻഫ്രാ പോലുള്ള മേഖലകളിൽ ഇത് സാധാരണ കൂടുതലാണ്.",
+   "card": {
+    "type": "bars",
+    "text": "D/E (ഉദാഹരണം)",
+    "labels": [
+     "Co. A",
+     "Co. B",
+     "Co. C"
+    ],
+    "values": [
+     0.3,
+     0.8,
+     2.5
+    ],
+    "hi": 2
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരേ *industry*-യുമായി മാത്രം.",
+   "say": "അതുകൊണ്ട് ഒരേ ഇൻഡസ്ട്രിയിലെ കമ്പനികളുമായി മാത്രം താരതമ്യം ചെയ്യൂ.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Same industry compare",
+     "കടം കൂടുന്നുണ്ടോ?",
+     "D/E മാത്രം പോരാ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! കടം മുന്നൂറ് കോടി, ഇക്വിറ്റി നൂറ് കോടി. ഡി ബൈ ഇ എത്ര? എ, മൂന്ന്. ബി, പോയിന്റ് മൂന്ന് മൂന്ന്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "₹300 ÷ ₹100 = D/E ?",
+    "options": [
+     "3",
+     "0.33"
+    ]
+   }
+  }
+ ]
+}
