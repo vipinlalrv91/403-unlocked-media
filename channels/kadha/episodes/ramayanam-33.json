@@ -1,0 +1,168 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-33",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "സുഗ്രീവ സൗഹൃദം"
+ ],
+ "title": "രാമായണം 33 🔥 സുഗ്രീവ സൗഹൃദം: അഗ്നിസാക്ഷിയായ വാക്ക് | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 33: ഹനുമാൻ രാമനെയും ലക്ഷ്മണനെയും സുഗ്രീവന്റെ അടുത്തെത്തിക്കുന്നു. തീ കത്തിച്ച്, അഗ്നിയെ സാക്ഷിയാക്കി രാമനും സുഗ്രീവനും കൂട്ടുകാരാകുന്നു. സീത വഴിയിൽ ഇട്ടുപോയ ആഭരണങ്ങൾ സുഗ്രീവൻ കാണിക്കുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 33: Hanuman brings Rama and Lakshmana to Sugriva. With the sacred fire as witness they become friends, and Sugriva shows the jewels Sita dropped on the way.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama sugriva friendship",
+  "sugriva story malayalam",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സുഗ്രീവ സൗഹൃദം",
+   "icon": "🔥",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഇന്ന് രാമനും സുഗ്രീവനും കൂട്ടുകാരാകുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "സുഗ്രീവന്റെ സങ്കടം",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 740,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.68,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ രാമനെയും ലക്ഷ്മണനെയും ഋഷ്യമൂക മലയിലെ സുഗ്രീവന്റെ അടുത്തെത്തിച്ചു."
+    },
+    {
+     "who": "sugriva",
+     "text": "പ്രഭോ, എന്റെ ചേട്ടൻ ബാലി എന്നെ രാജ്യത്തിൽ നിന്ന് ഓടിച്ചു. ഞാൻ പേടിച്ച് ഈ മലയിൽ ഒളിച്ചു കഴിയുകയാണ്."
+    },
+    {
+     "who": "rama",
+     "text": "സുഗ്രീവാ, പേടിക്കേണ്ട. ഞാൻ നിന്നെ സഹായിക്കാം."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "അഗ്നിസാക്ഷിയായ വാക്ക്",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 740,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ ഒരു ചെറിയ തീ കത്തിച്ചു. ആ അഗ്നിയെ സാക്ഷിയാക്കി, രാമനും സുഗ്രീവനും എന്നും കൂട്ടുകാരായിരിക്കും എന്ന് വാക്ക് കൊടുത്തു."
+    },
+    {
+     "who": "sugriva",
+     "text": "രാമാ, ഞാനും എന്റെ വാനരസേനയും സീതാദേവിയെ കണ്ടെത്താൻ സഹായിക്കും."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "സീതയുടെ ആഭരണങ്ങൾ",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.25,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 740,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.55,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 680,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.82,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സീത പോകുന്ന വഴിയിൽ താഴേക്ക് ഇട്ട ആഭരണങ്ങൾ സുഗ്രീവൻ രാമന് കാണിച്ചു. അത് കണ്ട് രാമന്റെ കണ്ണുകൾ നിറഞ്ഞു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ചേട്ടാ, ഈ പാദസരങ്ങൾ എനിക്കറിയാം. എല്ലാ ദിവസവും ഞാൻ സീതാദേവിയുടെ കാൽ തൊട്ട് വന്ദിക്കുമായിരുന്നു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നല്ല കൂട്ടുകാർ",
+    "ആവശ്യത്തിൽ",
+    "കൂടെ നിൽക്കും"
+   ],
+   "icon": "🤝",
+   "mood": "happy",
+   "narration": "മക്കളേ, യഥാർത്ഥ കൂട്ടുകാർ വിഷമത്തിൽ നമ്മളെ സഹായിക്കും. നമ്മളും അങ്ങനെ ആകണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ബാലിയും സുഗ്രീവനും! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-34",
+ "source_note": "Retold gently from Valmiki Ramayana, Kishkindha Kanda (public domain); simplified, non-graphic for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ബാലിയും സുഗ്രീവനും"
+ ],
+ "title": "രാമായണം 34 🌸 ബാലിയും സുഗ്രീവനും | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 34: സുഗ്രീവൻ ബാലിയെ വെല്ലുവിളിക്കുന്നു. രണ്ടുപേരും ഒരുപോലെ ഇരുന്നതിനാൽ രാമന് ആദ്യം തിരിച്ചറിയാൻ കഴിഞ്ഞില്ല. ലക്ഷ്മണൻ സുഗ്രീവന്റെ കഴുത്തിൽ ഒരു പൂമാല ഇട്ടു. ഒടുവിൽ ബാലി തന്റെ തെറ്റ് മനസ്സിലാക്കി, മകൻ അംഗദനെ നോക്കണമെന്ന് രാമനോട് പറയുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 34: Sugriva challenges Vali. Lakshmana places a flower garland on Sugriva so Rama can tell the brothers apart. In the end Vali understands his mistake and asks Rama to look after his son Angada. (Told gently for children.)",
+ "tags": [
+  "ramayanam malayalam",
+  "vali sugriva story",
+  "bali sugriva malayalam",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ബാലിയും സുഗ്രീവനും",
+   "icon": "🌸",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ബാലിയുടെയും സുഗ്രീവന്റെയും കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "ഒരുപോലെയുള്ള സഹോദരന്മാർ",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "vali",
+     "h": 800,
+     "label": "ബാലി",
+     "who": "vali",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സുഗ്രീവൻ കിഷ്കിന്ധയിൽ ചെന്ന് ബാലിയെ വെല്ലുവിളിച്ചു. പക്ഷേ രണ്ട് സഹോദരന്മാരും കാണാൻ ഒരുപോലെ ആയിരുന്നു. ആരാണ് ആരെന്ന് രാമന് തിരിച്ചറിയാൻ കഴിഞ്ഞില്ല."
+    },
+    {
+     "who": "vali",
+     "text": "സുഗ്രീവാ, നീ വീണ്ടും വന്നോ? പോ, ഇവിടെ നിന്ന് പോ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "പൂമാല",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.66,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സുഗ്രീവൻ ക്ഷീണിച്ച് തിരിച്ചു വന്നു. ഇത്തവണ തിരിച്ചറിയാൻ, ലക്ഷ്മണൻ സുഗ്രീവന്റെ കഴുത്തിൽ ഒരു പൂമാല ഇട്ടു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "സുഗ്രീവാ, ഈ മാല ഇട്ട് പോകൂ. ഇനി ചേട്ടന് നിന്നെ എളുപ്പം തിരിച്ചറിയാം."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "ബാലിയുടെ തിരിച്ചറിവ്",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "vali",
+     "h": 800,
+     "label": "ബാലി",
+     "who": "vali",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 740,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമന്റെ അമ്പ് ആ പോരാട്ടം അവസാനിപ്പിച്ചു. താൻ അനിയനോട് ചെയ്തത് തെറ്റാണെന്ന് ബാലി മനസ്സിലാക്കി."
+    },
+    {
+     "who": "vali",
+     "text": "രാമാ, എന്റെ മകൻ അംഗദനെ സ്നേഹത്തോടെ നോക്കണേ."
+    },
+    {
+     "who": "rama",
+     "text": "ബാലീ, വിഷമിക്കേണ്ട. അംഗദൻ എന്നും സുരക്ഷിതനായിരിക്കും."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "സഹോദരങ്ങളോട്",
+    "എന്നും",
+    "സ്നേഹം വേണം"
+   ],
+   "icon": "💛",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ചേട്ടനും അനിയനും എപ്പോഴും സ്നേഹത്തോടെ ഇരിക്കണം. ദേഷ്യം വന്നാലും പിണങ്ങി പിരിയരുത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, സുഗ്രീവൻ രാജാവാകുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

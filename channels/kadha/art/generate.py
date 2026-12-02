@@ -45,6 +45,8 @@ CHARS = {
  "maricha": "Maricha, an old rakshasa uncle drawn cute and comic for small children (not scary, no fangs, no weapons), grey-blue skin, long thin grey beard, worried kind face, simple brown sage-like robe with rudraksha beads, thin and bent, full body head to toe visible with feet, ",
  "shabari": "Shabari, a very kind elderly tribal woman devotee, gentle wrinkled smiling face, grey hair in a simple bun, plain light brown cotton saree, wooden bead necklace, holding a small woven basket of round red berries (ilantha fruits), barefoot, full body head to toe visible with feet, ",
  "hanuman_brahmin": "Lord Hanuman disguised as a young brahmin scholar for a children's storybook, kind face with a gentle vanara look, reddish orange fur face, short hair with a small tuft, white dhoti, saffron upper cloth, sacred thread, hands folded in namaste, full body head to toe visible with feet, ",
+ "sugriva": "Sugriva the friendly vanara king for a children's storybook, golden-brown monkey face with a kind but worried smile, small golden crown, red and gold royal dhoti, golden armlets and necklace, holding a simple wooden mace, full body head to toe visible with feet, ",
+ "vali": "Vali the mighty vanara king for a children's storybook, strong golden monkey with a proud (not scary) face, tall golden crown, golden necklace, green and gold royal dhoti, muscular arms, full body head to toe visible with feet, ",
  "ravana_sanyasi": "an old wandering sanyasi holy man drawn for a children's storybook (secretly a disguised king, sly little smile), single head, grey beard, saffron robe, rudraksha beads, holding a wooden staff and a begging bowl, full body head to toe visible with feet, ",
  "atri": "Sage Atri, kind very old rishi, long flowing white beard, white hair in a top bun, light saffron robes, rudraksha beads, holding a wooden staff, gentle smile, full body head to toe visible with feet, ",
  "anasuya": "Anasuya Devi, kind elderly hermit mother, gentle wrinkled smiling face, white and light orange cotton saree, grey hair in a bun with flowers, rudraksha bracelet, hands together in blessing, full body head to toe visible with feet, ",
@@ -67,6 +69,7 @@ BGS = {
  "chitrakoot": "a small leaf-and-bamboo hut beside a gentle mountain stream at Chitrakoot hill, flowering trees, peacocks, deer, soft golden sunlight, peaceful, no people, no letters, no watermark, ",
  "pampa_lake": "Pampa lake surrounded by forest, clear blue water with pink lotuses, a small hermitage hut and fruit trees on the bank, birds, soft morning light, ",
  "rishyamukha": "Rishyamukha mountain, a rocky green hill with big boulders and trees above a forest valley, a narrow path climbing up, bright sky with clouds, ",
+ "kishkindha": "Kishkindha, a vanara kingdom in a rocky green valley with caves, waterfalls, big boulders and fruit trees, warm sunlight, ",
  "night_forest": "forest at night under a full moon and stars, fireflies, peaceful, ",
 }
 
