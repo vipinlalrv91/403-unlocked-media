@@ -1,0 +1,10 @@
+{"title":"Battery usage","language":"ml","label":"BATTERY തിന്നുന്നത് ആരാ? 🔋","style":{"accent":"#2ECC71"},
+"beats":[
+{"id":"b1","say":"Battery പെട്ടെന്ന് *തീരുന്നോ*?","scene":"Battery icon drains fast to red."},
+{"id":"b2","say":"Settings തുറന്ന് *Battery*, പിന്നെ Battery usage.","scene":"Settings list, Battery row taps."},
+{"id":"b3","say":"ഏത് app ആണ് battery കൂടുതൽ *തിന്നുന്നത്* എന്ന് കാണാം.","scene":"Bars of apps by usage, top one glows."},
+{"id":"b4","say":"അധികം use ചെയ്യാത്ത app മുകളിൽ ഉണ്ടെങ്കിൽ, അതിന്റെ battery setting *Restricted* ആക്കാം.","scene":"Three options, Restricted selected."},
+{"id":"b5","say":"Samsung-ൽ ഇത് Battery and device *care*-ൽ ആണ്.","scene":"Alternate menu label."},
+{"id":"b6","say":"കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!","scene":"Battery green, check."}],
+"sources":[{"claim":"Android: Settings > Battery > Battery usage; Samsung: Battery and device care > Battery; apps can be set Unrestricted/Optimized/Restricted","url":"https://www.howtogeek.com/244748/how-to-see-which-apps-are-draining-your-battery-on-an-android-phone-or-tablet/"}],
+"sfx":[{"beat":"b2","word":"Battery","kind":"click","db":-12}]}

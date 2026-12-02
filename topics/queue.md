@@ -48,3 +48,5 @@
 - [x] google-translate-camera | AI: Google Translate camera to Malayalam (posted 30 Nov)
 - [x] google-photos-text-search | AI: find any photo/screenshot by a word inside it (Google Photos text search) | done 1 Dec
 - [x] android-wifi-qr-share | Hidden: share Wi-Fi with a QR code, no password typing | done 1 Dec
+- [x] gemini-free-image-generation | AI: make images free in the Gemini app (watermark) | done 2 Dec
+- [x] android-battery-usage-apps | Hidden: see which app drains battery, set Restricted | done 2 Dec

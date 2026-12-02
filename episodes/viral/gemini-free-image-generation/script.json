@@ -1,0 +1,10 @@
+{"title":"Gemini image","language":"ml","label":"AI കൊണ്ട് ചിത്രം വരയ്ക്കാം 🎨","style":{"accent":"#B57CFF"},
+"beats":[
+{"id":"b1","say":"ചിത്രം വരയ്ക്കാൻ *അറിയില്ലേ*?","scene":"Blank canvas on phone, pencil scribble fails."},
+{"id":"b2","say":"Google-ന്റെ free *Gemini* app തുറക്കൂ.","scene":"Phone opens a chat-style AI app."},
+{"id":"b3","say":"Tools-ൽ Create images എടുത്ത്, എന്ത് വേണമെന്ന് *type* ചെയ്യൂ.","scene":"Create images chip, prompt typed."},
+{"id":"b4","say":"ഉദാഹരണം: മഴയത്ത് ഒരു കേരള *വീട്*. Seconds-ൽ ചിത്രം റെഡി!","scene":"Painted Kerala house in rain appears."},
+{"id":"b5","say":"AI ചിത്രങ്ങളിൽ *watermark* ഉണ്ടാകും. AI ആണെന്ന് പറഞ്ഞ് മാത്രം share ചെയ്യൂ.","scene":"AI watermark badge pops on the image."},
+{"id":"b6","say":"കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!","scene":"Phone with check."}],
+"sources":[{"claim":"Gemini app: Create images is free in India (Nano Banana); images carry a visible watermark and SynthID","url":"https://gemini.google/in/overview/image-generation/"}],
+"sfx":[{"beat":"b4","word":"വീട്","kind":"pop","db":-12}]}
