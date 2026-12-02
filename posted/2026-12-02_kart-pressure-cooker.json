@@ -16,5 +16,15 @@
  "only": [
   "instagram"
  ],
- "kick": "2026-12-02T06:04:16.133029+00:00"
+ "kick": "2026-12-02T06:04:16.133029+00:00",
+ "result": {
+  "posted_at": "2026-12-02T06:06:26.455979+00:00",
+  "instagram": {
+   "id": "18109245143197057",
+   "url": "https://www.instagram.com/reel/Dgb36zABwPx/"
+  },
+  "youtube": {
+   "skipped": "no secrets"
+  }
+ }
 }
