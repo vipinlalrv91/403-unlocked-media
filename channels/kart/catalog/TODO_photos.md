@@ -5,7 +5,7 @@ Regenerate with the prompts in regen_photos.py, CHECK ports/plugs/no text, copy 
 - B0FKMM61N2
 - B0CV42PXQN
 - B002RL8X9U (FIXED 1 Dec: 3D still from reel)
-- B07C5Y29D5
+- B07C5Y29D5 (FIXED 2 Dec: 3D still from reel)
 - B07JKXSJMX
 - B00ABMASXG
 - B01F0WCN20
