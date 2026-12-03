@@ -1,0 +1,114 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-37",
+ "series": {
+  "day": 37,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: 20%",
+ "thumb_text": [
+  "ROE എന്താണ്?",
+  "പണത്തിന് എത്ര ലാഭം?"
+ ],
+ "title": "ROE എന്താണ്? 💰 Shareholders-ന്റെ പണത്തിന് എത്ര ലാഭം? | Day 37 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 37! ROE (Return on Equity) = net profit ÷ shareholders' equity × 100. ഉദാഹരണത്തിന് (hypothetical): profit ₹15 കോടി, equity ₹100 കോടി → ROE 15%. Shareholders ഇട്ട ഓരോ ₹100-നും കമ്പനി ഒരു വർഷം എത്ര ലാഭം ഉണ്ടാക്കി എന്ന് ROE കാണിക്കും. പക്ഷേ കടം കൂട്ടിയും ROE കൂട്ടാം, അതുകൊണ്ട് debt-to-equity-യും ഒരുമിച്ച് നോക്കൂ.\n\nROE = net profit ÷ shareholders' equity × 100 (hypothetical: ₹15 cr ÷ ₹100 cr = 15%). High debt can inflate ROE, so check debt-to-equity too.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #roe #returnonequity #fundamentalanalysis #stockmarket #malayalam #thestoicbull",
+ "tags": [
+  "roe malayalam",
+  "return on equity malayalam",
+  "fundamental analysis malayalam",
+  "stock market for beginners malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/static/learn/glossary",
+  "https://www.investor.gov/introduction-investing/investing-basics/terms-and-definitions"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "നിങ്ങളുടെ പണത്തിന് എത്ര *ലാഭം*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, നാല്! ഡേ മുപ്പത്തിയേഴ്. ഷെയർഹോൾഡർമാർ ഇട്ട പണം കൊണ്ട് കമ്പനി എത്ര ലാഭം ഉണ്ടാക്കി?",
+   "card": {
+    "type": "title",
+    "text": "ROE",
+    "sub": "Return on Equity"
+   }
+  },
+  {
+   "tag": "formula",
+   "text": "ROE = Profit ÷ *Equity*",
+   "say": "ആർ ഒ ഇ എന്നാൽ നെറ്റ് പ്രോഫിറ്റിനെ ഇക്വിറ്റി കൊണ്ട് ഹരിച്ച്, നൂറ് കൊണ്ട് ഗുണിക്കുന്നത്.",
+   "card": {
+    "type": "big",
+    "value": "Profit ÷ Equity",
+    "label": "× 100 = ROE %"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "₹15 ÷ ₹100 = *15%*",
+   "say": "ഉദാഹരണത്തിന്, പതിനഞ്ച് കോടി ലാഭം, നൂറ് കോടി ഇക്വിറ്റി. ആർ ഒ ഇ പതിനഞ്ച് ശതമാനം.",
+   "card": {
+    "type": "big",
+    "value": "15%",
+    "label": "ROE",
+    "note": "Hypothetical example"
+   }
+  },
+  {
+   "tag": "careful",
+   "text": "കടം കൂട്ടിയും ROE *കൂടാം*.",
+   "say": "പക്ഷേ ശ്രദ്ധിക്കൂ, കടം കൂട്ടിയും ആർ ഒ ഇ കൂട്ടാം. അതുകൊണ്ട് ഡെറ്റ് ടു ഇക്വിറ്റിയും ഒരുമിച്ച് നോക്കൂ.",
+   "card": {
+    "type": "bars",
+    "text": "ROE (ഉദാഹരണം)",
+    "labels": [
+     "Yr 1",
+     "Yr 2",
+     "Yr 3"
+    ],
+    "values": [
+     12,
+     14,
+     15
+    ],
+    "hi": 2
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "വർഷങ്ങളായുള്ള *trend* നോക്കൂ.",
+   "say": "ഒരു വർഷം മാത്രം നോക്കാതെ, വർഷങ്ങളായി ആർ ഒ ഇ സ്ഥിരമാണോ എന്ന് നോക്കൂ.",
+   "card": {
+    "type": "list",
+    "text": "STOIC TIP",
+    "items": [
+     "Trend നോക്കൂ",
+     "D/E-ഉം നോക്കൂ",
+     "ROE മാത്രം പോരാ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ലാഭം ഇരുപത് കോടി, ഇക്വിറ്റി നൂറ് കോടി. ആർ ഒ ഇ എത്ര? എ, ഇരുപത് ശതമാനം. ബി, അഞ്ച് ശതമാനം. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "₹20 ÷ ₹100 കോടി = ROE ?",
+    "options": [
+     "20%",
+     "5%"
+    ]
+   }
+  }
+ ]
+}

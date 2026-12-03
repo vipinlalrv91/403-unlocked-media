@@ -1,0 +1,156 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-36",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "വാക്ക് ഓർക്കണം"
+ ],
+ "title": "രാമായണം 36 🙏 ലക്ഷ്മണൻ സുഗ്രീവനെ ഓർമ്മിപ്പിക്കുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 36: മഴ കഴിഞ്ഞിട്ടും സുഗ്രീവൻ ആഘോഷത്തിൽ മുഴുകി, രാമന് കൊടുത്ത വാക്ക് മറന്നു. ലക്ഷ്മണൻ കിഷ്കിന്ധയിൽ ചെന്ന് ഓർമ്മിപ്പിക്കുന്നു. സുഗ്രീവൻ തെറ്റ് മനസ്സിലാക്കി ക്ഷമ ചോദിക്കുന്നു, വാനരസേനയെ വിളിച്ചു കൂട്ടുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 36: After the rains, Sugriva forgets his promise while celebrating. Lakshmana goes to Kishkindha to remind him; Sugriva says sorry and calls the vanara army together.",
+ "tags": [
+  "ramayanam malayalam",
+  "lakshmana sugriva",
+  "keeping promises story",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "വാക്ക് ഓർക്കണം",
+   "icon": "🙏",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് കൊടുത്ത വാക്ക് മറന്നുപോയ സുഗ്രീവന്റെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "മഴ കഴിഞ്ഞു",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.65,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "മഴക്കാലം കഴിഞ്ഞു, ആകാശം തെളിഞ്ഞു. പക്ഷേ സുഗ്രീവൻ ഇതുവരെ വന്നില്ല."
+    },
+    {
+     "who": "rama",
+     "text": "ലക്ഷ്മണാ, സുഗ്രീവൻ വാക്ക് മറന്നോ? ഒന്ന് ചെന്ന് ഓർമ്മിപ്പിക്കൂ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "ലക്ഷ്മണൻ കിഷ്കിന്ധയിൽ",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ലക്ഷ്മണൻ കിഷ്കിന്ധയിലെത്തി. അവിടെ സുഗ്രീവൻ ആഘോഷത്തിൽ മുഴുകിയിരിക്കുകയായിരുന്നു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "സുഗ്രീവാ, ചേട്ടന് കൊടുത്ത വാക്ക് മറന്നോ? സീതാദേവിയെ തേടാൻ സമയമായി!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "ക്ഷമ ചോദിക്കുന്നു",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.35,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "sugriva",
+     "text": "ലക്ഷ്മണാ, എന്നോട് ക്ഷമിക്കൂ. ഞാൻ തെറ്റ് ചെയ്തു. ഇപ്പോൾ തന്നെ എല്ലാ വാനരന്മാരെയും വിളിക്കാം!"
+    },
+    {
+     "who": "narrator",
+     "text": "ഹനുമാന്റെ വിളി കേട്ട് ലക്ഷക്കണക്കിന് വാനരന്മാർ കിഷ്കിന്ധയിൽ ഓടിയെത്തി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "കൊടുത്ത വാക്ക്",
+    "എന്നും",
+    "പാലിക്കണം"
+   ],
+   "icon": "🤝",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഒരാൾക്ക് വാക്ക് കൊടുത്താൽ അത് മറക്കരുത്. തെറ്റിയാൽ ക്ഷമ ചോദിക്കാനും മടിക്കരുത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, വാനരസേന നാല് ദിക്കിലേക്കും! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

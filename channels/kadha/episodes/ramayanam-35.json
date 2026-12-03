@@ -1,0 +1,156 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-35",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "മഴക്കാലം"
+ ],
+ "title": "രാമായണം 35 🌧️ സുഗ്രീവൻ രാജാവാകുന്നു; മഴക്കാലത്തെ കാത്തിരിപ്പ് | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 35: സുഗ്രീവൻ കിഷ്കിന്ധയുടെ രാജാവാകുന്നു, അംഗദൻ യുവരാജാവും. പക്ഷേ മഴക്കാലം തുടങ്ങിയതിനാൽ സീതയെ തേടാൻ കഴിയില്ല. രാമനും ലക്ഷ്മണനും ഒരു മലയിലെ ഗുഹയിൽ നാല് മാസം കാത്തിരിക്കുന്നു 🙏\n\nRamayanam for kids in Malayalam, part 35: Sugriva becomes king of Kishkindha and Angada the crown prince. The monsoon arrives, so Rama and Lakshmana wait four months in a mountain cave before the search can begin.",
+ "tags": [
+  "ramayanam malayalam",
+  "sugriva king",
+  "rama monsoon wait",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "മഴക്കാലം",
+   "icon": "🌧️",
+   "mood": "calm",
+   "narration": "മക്കളേ, ഇന്ന് സുഗ്രീവൻ രാജാവാകുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "പുതിയ രാജാവ്",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.25,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.55,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.82,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കിഷ്കിന്ധയിൽ വലിയ ആഘോഷം! സുഗ്രീവൻ വാനരന്മാരുടെ രാജാവായി. ബാലിയുടെ മകൻ അംഗദനെ യുവരാജാവാക്കി."
+    },
+    {
+     "who": "sugriva",
+     "text": "രാമാ, അങ്ങയുടെ സഹായം ഞാൻ ഒരിക്കലും മറക്കില്ല. സീതാദേവിയെ ഞങ്ങൾ കണ്ടെത്തും."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "മഴക്കാലം തുടങ്ങി",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 740,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.65,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "പക്ഷേ അപ്പോഴേക്കും മഴക്കാലം തുടങ്ങി. ഇടിയും മിന്നലും വലിയ മഴയും. ഈ സമയത്ത് കാട്ടിലൂടെ തിരയാൻ കഴിയില്ല."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ചേട്ടാ, മഴ കഴിയുന്നത് വരെ ഈ മലയിലെ ഗുഹയിൽ കാത്തിരിക്കാം."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "രാമന്റെ കാത്തിരിപ്പ്",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "നാല് മാസം രാമൻ മഴ നോക്കി ഇരുന്നു. ഓരോ ദിവസവും സീതയെ ഓർത്തു."
+    },
+    {
+     "who": "rama",
+     "text": "സീതേ, മഴ കഴിഞ്ഞാൽ ഉടൻ ഞാൻ നിന്നെ തേടി വരും."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ക്ഷമയോടെ",
+    "കാത്തിരിക്കാൻ",
+    "പഠിക്കണം"
+   ],
+   "icon": "⏳",
+   "mood": "calm",
+   "narration": "മക്കളേ, ചില നല്ല കാര്യങ്ങൾക്ക് കാത്തിരിക്കേണ്ടി വരും. ക്ഷമ ഒരു വലിയ ശക്തിയാണ്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ലക്ഷ്മണൻ സുഗ്രീവനെ വാക്ക് ഓർമ്മിപ്പിക്കുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
