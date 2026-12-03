@@ -1,0 +1,49 @@
+{
+ "title": "dosa-tawa",
+ "language": "ml",
+ "label": "DOSA ഒട്ടിപ്പിടിക്കുന്നോ? 🥞",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Dosa tawa-യിൽ *ഒട്ടിപ്പിടിക്കുന്നോ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Hawkins-ന്റെ 28cm non-stick *dosa* tawa.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Hard anodised base, ചൂട് *എല്ലായിടത്തും* ഒരുപോലെ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ lid ഇല്ല. Induction-ൽ പറ്റുമോ എന്ന് listing-ൽ *നോക്കൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *24*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Dosa",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

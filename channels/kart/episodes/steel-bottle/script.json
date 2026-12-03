@@ -1,0 +1,49 @@
+{
+ "title": "steel-bottle",
+ "language": "ml",
+ "label": "24 മണിക്കൂർ ചൂടും തണുപ്പും 🧊",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ചായ ഉച്ചയ്ക്ക് *തണുത്തുപോകുന്നോ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Milton-ന്റെ 1 litre thermosteel *bottle*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "24 മണിക്കൂർ വരെ ചൂടും തണുപ്പും. *Leak*-proof flip lid.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ വായ ചെറുതാണ്, ice ഇടാൻ കുറച്ച് *പാട്*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *29*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചായ",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
