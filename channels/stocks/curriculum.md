@@ -39,7 +39,7 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 34 Revenue vs profit
 - [x] 35 What is debt? Debt-to-equity
 - [x] 36 Book value and P/B
-- [ ] 37 ROE in one minute
+- [x] 37 ROE in one minute
 - [ ] 38 Where to read annual reports (exchange filings)
 - [ ] 39 MYTH vs FACT: "Buy what's in the news"
 - [ ] 40 Promoter holding: what it tells you
