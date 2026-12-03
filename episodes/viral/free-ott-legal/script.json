@@ -1,0 +1,11 @@
+{"title":"Free OTT legal","language":"ml","label":"FREE OTT, LEGAL ആയി 🎬","style":{"accent":"#4DABF7","caption_y":770},
+"beats":[
+{"id":"b1","say":"Subscription ഇല്ലാതെ movies *കാണണോ*?","scene":""},
+{"id":"b2","say":"Play Store-ൽ നിന്ന് Prime Video app *install* ചെയ്യൂ.","scene":""},
+{"id":"b3","say":"Prime ഇല്ലെങ്കിലും, Free to Me എന്ന *tab* തുറക്കൂ.","scene":""},
+{"id":"b4","say":"പഴയ MX Player, miniTV shows-ഉം കുറെ *movies*-ഉം free ആയി കാണാം.","scene":""},
+{"id":"b5","say":"Ads ഉണ്ടാകും. പുതിയ releases-ന് Prime *വേണം*.","scene":""},
+{"id":"b6","say":"Pirated apps *വേണ്ട*. അവയിൽ malware ഉണ്ടാകാം.","scene":""},
+{"id":"b7","say":"കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!","scene":""}],
+"sources":[{"claim":"Non-Prime users watch free ad-supported titles in the Prime Video 'Free to Me' tab; former MX Player/miniTV titles included; MX Player Android app rebranded","url":"https://www.aboutamazon.in/news/company-news/prime-video-mx-player-india-largest-streaming-service"},{"claim":"Free section is ad-supported; new releases and Originals need Prime","url":"https://variety.com/2026/tv/news/amazon-mx-player-merges-prime-video-india-1236740262/"}],
+"sfx":[{"beat":"b3","word":"tab","kind":"click","db":-12},{"beat":"b6","word":"വേണ്ട","kind":"thump","db":-14},{"beat":"b7","word":"share","kind":"pop","db":-12}]}
