@@ -1,0 +1,11 @@
+{"title":"Where is my Train offline","language":"ml","label":"INTERNET ഇല്ലാതെ TRAIN TRACKING 🚆","style":{"accent":"#FFD43B","caption_y":1000,"label_until":1.3},
+"beats":[
+{"id":"b1","say":"Internet ഇല്ലാതെ train എവിടെയെന്ന് *അറിയാമോ*?","scene":""},
+{"id":"b2","say":"Where is my Train app-ൽ timetable phone-ൽ തന്നെ *save* ആണ്.","scene":""},
+{"id":"b3","say":"Train ഓടുമ്പോൾ phone അടുത്തുള്ള mobile *tower*-മായി connect ആകും.","scene":""},
+{"id":"b4","say":"ഓരോ tower-ഉം track-ൽ എവിടെയെന്ന് app-ന് *അറിയാം*. Users-ന്റെ data-യിൽ നിന്ന് പഠിച്ചതാണ്.","scene":""},
+{"id":"b5","say":"അങ്ങനെ GPS-ഉം internet-ഉം ഇല്ലാതെ train-ന്റെ *സ്ഥാനം* കണ്ടെത്തും.","scene":""},
+{"id":"b6","say":"പക്ഷേ train-ന് പുറത്ത് നിന്ന് മറ്റൊരു train നോക്കാൻ internet *വേണം*.","scene":""},
+{"id":"b7","say":"Train യാത്രക്കാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!","scene":""}],
+"sources":[{"claim":"Uses cell tower information plus cached timetable to estimate train position without GPS or internet; crowdsourced anonymised data improves it","url":"https://en.wikipedia.org/wiki/Where_Is_My_Train"},{"claim":"Uses cell-tower data, no GPS or data; needs data only when you are outside the train","url":"https://yourstory.com/2018/11/app-fridays-access-irctc-timetable-check-live-train-status-set-station-alarms-without-internet"}],
+"sfx":[{"beat":"b3","word":"tower","kind":"swell","db":-14},{"beat":"b5","word":"സ്ഥാനം","kind":"pop","db":-12},{"beat":"b6","word":"വേണം","kind":"click","db":-12},{"beat":"b1","word":"അറിയാമോ","kind":"whoosh","db":-14}]}
