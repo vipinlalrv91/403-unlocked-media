@@ -1,0 +1,175 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-37",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "രാമന്റെ മോതിരം"
+ ],
+ "title": "രാമായണം 37 🙏 വാനരസേന നാല് ദിക്കിലേക്കും | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 37: സുഗ്രീവൻ വാനരസേനയെ നാല് ദിക്കിലേക്കും സീതാദേവിയെ തേടാൻ അയക്കുന്നു. തെക്കോട്ട് പോകുന്നത് അംഗദനും ഹനുമാനും. ശ്രീരാമൻ തന്റെ പേരെഴുതിയ മോതിരം ഹനുമാന്റെ കയ്യിൽ കൊടുക്കുന്നു 💍🙏\n\nRamayanam for kids in Malayalam, part 37: Sugriva sends the vanara army in all four directions to search for Sita. Angada and Hanuman lead the southern team, and Rama gives Hanuman his ring as a sign for Sita.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama ring hanuman",
+  "vanara sena search sita",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "രാമന്റെ മോതിരം",
+   "icon": "💍",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ശ്രീരാമൻ ഹനുമാന് ഒരു പ്രത്യേക സമ്മാനം കൊടുക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "വാനരസേന ഒത്തുകൂടി",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "sugriva",
+     "h": 760,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.68,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കിഷ്കിന്ധയിൽ ആയിരക്കണക്കിന് വാനരന്മാർ ഒത്തുകൂടി. എല്ലാവരും സുഗ്രീവന്റെ വാക്ക് കേൾക്കാൻ കാത്തുനിന്നു."
+    },
+    {
+     "who": "sugriva",
+     "text": "വാനരന്മാരേ, നാല് ദിക്കിലേക്കും പോകൂ. ഒരു മാസത്തിനുള്ളിൽ സീതാദേവിയെ കണ്ടെത്തി തിരിച്ചുവരണം!"
+    },
+    {
+     "who": "rama",
+     "text": "സുഗ്രീവാ, നിന്റെ സഹായം ഞാൻ ഒരിക്കലും മറക്കില്ല."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "തെക്കോട്ട് അംഗദനും ഹനുമാനും",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 720,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.3,
+     "y": 0.8,
+     "enter": "left"
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.7,
+     "y": 0.8,
+     "enter": "right",
+     "t0": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കിഴക്കോട്ടും പടിഞ്ഞാറോട്ടും വടക്കോട്ടും ഓരോ സംഘം പുറപ്പെട്ടു. ഏറ്റവും പ്രയാസമുള്ള തെക്കേ ദിക്കിലേക്ക് ബാലിയുടെ മകൻ അംഗദനും ഹനുമാനും പോകാൻ തയ്യാറായി."
+    },
+    {
+     "who": "angada",
+     "text": "ഹനുമാൻ, നമ്മൾ ഒരുമിച്ച് പോകാം. സീതാദേവിയെ കണ്ടെത്താതെ നമ്മൾ മടങ്ങില്ല!"
+    },
+    {
+     "who": "hanuman",
+     "text": "ശരി അംഗദാ, ശ്രീരാമന്റെ അനുഗ്രഹം നമ്മുടെ കൂടെയുണ്ട്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "രാമന്റെ മോതിരം",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 780,
+     "label": "ശ്രീരാമൻ",
+     "who": "rama",
+     "x": 0.32,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ യാത്ര പറയാൻ ചെന്നപ്പോൾ, ശ്രീരാമൻ തന്റെ പേരെഴുതിയ സ്വർണ്ണ മോതിരം ഊരി ഹനുമാന്റെ കയ്യിൽ കൊടുത്തു."
+    },
+    {
+     "who": "rama",
+     "text": "ഹനുമാൻ, സീതയെ കണ്ടാൽ ഈ മോതിരം കാണിക്കൂ. നീ എന്റെ ആളാണെന്ന് അവൾക്ക് മനസ്സിലാകും."
+    },
+    {
+     "who": "hanuman",
+     "text": "രാമാ, ഈ മോതിരം ഞാൻ ജീവനെപ്പോലെ സൂക്ഷിക്കും. സീതാദേവിയെ ഞാൻ കണ്ടെത്തും!"
+    },
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ രാമനെ വണങ്ങി, മോതിരം നെഞ്ചോട് ചേർത്ത് തെക്കോട്ട് യാത്രയായി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "വിശ്വാസം",
+    "ഏൽപ്പിച്ചാൽ",
+    "കാത്തുസൂക്ഷിക്കണം"
+   ],
+   "icon": "💍",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഒരാൾ നമ്മളെ വിശ്വസിച്ച് ഒരു കാര്യം ഏൽപ്പിച്ചാൽ, ഹനുമാനെപ്പോലെ അത് ശ്രദ്ധയോടെ ചെയ്യണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, കടൽക്കരയിൽ ഒരു വലിയ പക്ഷി! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

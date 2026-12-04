@@ -1,0 +1,177 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-38",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "സീത ലങ്കയിൽ!"
+ ],
+ "title": "രാമായണം 38 🙏 സമ്പാതി പറയുന്നു: സീത ലങ്കയിൽ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 38: തെക്കോട്ട് പോയ വാനരന്മാർ ഒരുപാട് അലഞ്ഞ് കടൽക്കരയിലെത്തി. അവിടെ ജടായുവിന്റെ ചേട്ടൻ സമ്പാതി എന്ന വലിയ പക്ഷിയെ കണ്ടു. സമ്പാതി തന്റെ കൂർത്ത കണ്ണുകൊണ്ട് നോക്കി പറഞ്ഞു: സീതാദേവി കടലിനക്കരെ ലങ്കയിലുണ്ട്! 🦅🌊\n\nRamayanam for kids in Malayalam, part 38: The southern search team reaches the sea, tired and sad. They meet Sampati, Jatayu's elder brother, whose sharp eyes see Sita far across the sea in Lanka.",
+ "tags": [
+  "ramayanam malayalam",
+  "sampati jatayu brother",
+  "sita in lanka",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സീത ലങ്കയിൽ!",
+   "icon": "🦅",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് സീതാദേവി എവിടെയാണെന്ന് ആദ്യമായി അറിയുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "കടൽക്കരയിൽ",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 720,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.7,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "തെക്കോട്ട് പോയ വാനരന്മാർ കാടും മലയും കടന്ന് ഒരുപാട് തിരഞ്ഞു. ഒരു മാസം കഴിഞ്ഞു. ഒടുവിൽ അവർ വലിയ കടലിന്റെ കരയിലെത്തി."
+    },
+    {
+     "who": "angada",
+     "text": "സീതാദേവിയെ കണ്ടില്ലല്ലോ. ഇനി എങ്ങനെ രാമന്റെ മുന്നിൽ ചെല്ലും?"
+    },
+    {
+     "who": "hanuman",
+     "text": "അംഗദാ, വിഷമിക്കല്ലേ. എന്തെങ്കിലും വഴി തെളിയും."
+    },
+    {
+     "who": "angada",
+     "text": "പാവം ജടായു, സീതാദേവിയെ രക്ഷിക്കാൻ ജീവൻ കൊടുത്തല്ലോ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ജടായുവിന്റെ ചേട്ടൻ",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "sampati",
+     "h": 700,
+     "label": "സമ്പാതി",
+     "who": "sampati",
+     "x": 0.32,
+     "y": 0.8,
+     "enter": "fade"
+    },
+    {
+     "img": "angada",
+     "h": 720,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ആ പേര് കേട്ട് അടുത്തുള്ള പാറയിൽ നിന്ന് ഒരു വയസ്സായ വലിയ പക്ഷി പതുക്കെ അടുത്തുവന്നു."
+    },
+    {
+     "who": "sampati",
+     "text": "ജടായു എന്റെ അനിയനാണ്! ഞാൻ സമ്പാതി. പണ്ട് സൂര്യന്റെ ചൂടിൽ നിന്ന് അവനെ രക്ഷിക്കാൻ നോക്കി, എന്റെ ചിറക് കരിഞ്ഞുപോയി."
+    },
+    {
+     "who": "angada",
+     "text": "സമ്പാതീ, ജടായു രാമന്റെ സീതാദേവിയെ രക്ഷിക്കാൻ ധീരമായി പോരാടി. സീതാദേവിയെ ഞങ്ങൾ തേടുകയാണ്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "സീത ലങ്കയിൽ!",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sampati",
+     "h": 700,
+     "label": "സമ്പാതി",
+     "who": "sampati",
+     "x": 0.32,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സമ്പാതിക്ക് വളരെ ദൂരെ വരെ കാണാൻ കഴിയുന്ന കൂർത്ത കണ്ണുകളുണ്ടായിരുന്നു. സമ്പാതി കടലിനക്കരേക്ക് നോക്കി."
+    },
+    {
+     "who": "sampati",
+     "text": "കടലിനക്കരെ ലങ്കയിൽ, ഒരു അശോകവനത്തിൽ സീതാദേവി ഇരിക്കുന്നത് ഞാൻ കാണുന്നു! രാവണൻ അവിടെയാണ് സീതയെ ഒളിപ്പിച്ചത്."
+    },
+    {
+     "who": "hanuman",
+     "text": "നന്ദി സമ്പാതീ! ഇനി ഈ കടൽ എങ്ങനെ കടക്കും?"
+    },
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ ഒരു അത്ഭുതം നടന്നു. സമ്പാതിയുടെ ചിറകുകൾ വീണ്ടും മുളച്ചു! സന്തോഷത്തോടെ സമ്പാതി ആകാശത്തേക്ക് പറന്നു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "തളരരുത്",
+    "വഴി",
+    "തെളിയും"
+   ],
+   "icon": "🌅",
+   "mood": "happy",
+   "narration": "മക്കളേ, എത്ര വിഷമം വന്നാലും പ്രതീക്ഷ കൈവിടരുത്. ശ്രമം തുടർന്നാൽ സഹായം എവിടെനിന്നെങ്കിലും വരും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ജാംബവാൻ ഹനുമാന് സ്വന്തം ശക്തി ഓർമ്മിപ്പിക്കുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

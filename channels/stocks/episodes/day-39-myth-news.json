@@ -1,0 +1,115 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-39",
+ "series": {
+  "day": 39,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: ഉടനെ",
+ "thumb_text": [
+  "News കണ്ട് വാങ്ങണോ?",
+  "MYTH vs FACT"
+ ],
+ "title": "News കണ്ട് share വാങ്ങണോ? 📰 MYTH vs FACT | Day 39 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 39! MYTH: news-ൽ വന്ന share വാങ്ങിയാൽ ലാഭം ഉറപ്പ്. FACT: news പുറത്ത് വരുമ്പോൾ തന്നെ ഒരുപാട് പേർ അത് അറിയും, വില പലപ്പോഴും ഉടനെ മാറും. Hype കണ്ട് ഓടിക്കേറാതെ കമ്പനിയുടെ business, ലാഭം, കടം എന്നിവ നോക്കൂ. Unregistered 'tips' സൂക്ഷിക്കൂ.\n\nMYTH: buying stocks in the news means easy profit. FACT: prices often react quickly once news is public, so by the time you read it, much of it may already be in the price. Check the business, profits and debt instead of chasing hype, and be careful with unregistered tips.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #mythvsfact #stockmarket #investing #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "stock market myths malayalam",
+  "buy news stocks malayalam",
+  "investor awareness malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/social-media-and"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "News കണ്ട് *വാങ്ങണോ*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഫ്രീ! ഡേ മുപ്പത്തിയൊമ്പത്. ന്യൂസിൽ വന്ന ഷെയർ വാങ്ങിയാൽ ലാഭം ഉറപ്പാണോ?",
+   "card": {
+    "type": "question",
+    "label": "MYTH or FACT?"
+   }
+  },
+  {
+   "tag": "myth",
+   "text": "MYTH: ലാഭം *ഉറപ്പ്*",
+   "say": "മിത്ത്. ന്യൂസിൽ കണ്ടാൽ ഉടനെ വാങ്ങിയാൽ ലാഭം കിട്ടും.",
+   "card": {
+    "type": "compare",
+    "text": "MYTH vs FACT",
+    "lt": "FACT",
+    "left": [
+     "വില ഉടനെ",
+     "മാറാം"
+    ],
+    "rt": "MYTH",
+    "right": [
+     "ലാഭം",
+     "ഉറപ്പ്"
+    ]
+   }
+  },
+  {
+   "tag": "fact",
+   "text": "വില *ഉടനെ* മാറും",
+   "say": "ഫാക്ട്. ന്യൂസ് പുറത്ത് വരുമ്പോൾ തന്നെ ലക്ഷക്കണക്കിന് ആളുകൾ അറിയും. നമ്മൾ വായിക്കുമ്പോഴേക്കും വില പലപ്പോഴും മാറിയിരിക്കും. ചിലപ്പോൾ പിന്നീട് താഴേക്കും പോകാം.",
+   "card": {
+    "type": "chart_up",
+    "text": "News വന്ന ദിവസം",
+    "note": "Illustration only"
+   }
+  },
+  {
+   "tag": "hype",
+   "text": "Hype-ൽ *ഓടിക്കേറരുത്*",
+   "say": "അതുകൊണ്ട് ഹൈപ്പ് കണ്ട് ഓടിക്കേറരുത്. വാട്സാപ്പിലോ ടെലിഗ്രാമിലോ ആരെങ്കിലും ലാഭം ഉറപ്പ് എന്ന് പറഞ്ഞ് ടിപ്പ് തന്നാൽ നന്നായി സൂക്ഷിക്കൂ.",
+   "card": {
+    "type": "list",
+    "text": "സൂക്ഷിക്കൂ",
+    "items": [
+     "Hype",
+     "WhatsApp tips",
+     "'ഉറപ്പ്' വാക്കുകൾ"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "Business *നോക്കൂ*",
+   "say": "പകരം കമ്പനിയുടെ ബിസിനസ്, ലാഭം, കടം ഇവ നോക്കൂ. ശാന്തമായി തീരുമാനിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Business",
+     "ലാഭം",
+     "കടം"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! വലിയ ന്യൂസ് പുറത്ത് വന്നാൽ ഷെയർ വില സാധാരണ എപ്പോൾ മാറും? എ, ഉടനെ. ബി, ഒരു മാസം കഴിഞ്ഞ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "News വന്നാൽ വില മാറുന്നത്?",
+    "options": [
+     "ഉടനെ",
+     "1 മാസം കഴിഞ്ഞ്"
+    ]
+   }
+  }
+ ]
+}

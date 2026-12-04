@@ -1,0 +1,118 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-38",
+ "series": {
+  "day": 38,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Free",
+ "thumb_text": [
+  "Annual report",
+  "എവിടെ കിട്ടും?"
+ ],
+ "title": "Annual report എവിടെ കിട്ടും? 📘 Free ആയി വായിക്കാം | Day 38 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 38! ഒരു listed കമ്പനിയുടെ annual report free ആയി വായിക്കാം: കമ്പനിയുടെ website-ലെ Investor Relations പേജിലും, NSE / BSE website-ലെ company page-ൽ corporate filings / annual reports ഭാഗത്തും. ആദ്യം നോക്കാൻ: Management Discussion & Analysis (MD&A), financial statements, notes, auditor's report.\n\nListed companies' annual reports are free on the company's Investor Relations page and on the NSE / BSE company pages (corporate filings). Start with MD&A, the financial statements, the notes and the auditor's report.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #annualreport #fundamentalanalysis #nse #bse #stockmarket #malayalam #thestoicbull",
+ "tags": [
+  "annual report malayalam",
+  "how to read annual report malayalam",
+  "nse bse filings malayalam",
+  "fundamental analysis malayalam",
+  "share market malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/companies-listing/corporate-filings-annual-reports",
+  "https://www.bseindia.com/corporates/ann.html",
+  "https://www.sebi.gov.in/legal/regulations/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "കമ്പനിയുടെ *ജാതകം* free!",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഇരുപത് ശതമാനം! ഡേ മുപ്പത്തിയെട്ട്. ഒരു കമ്പനിയുടെ മുഴുവൻ കഥയും ഒരു ബുക്കിലുണ്ട്. അതാണ് ആനുവൽ റിപ്പോർട്ട്.",
+   "card": {
+    "type": "title",
+    "text": "Annual Report",
+    "sub": "വർഷത്തെ റിപ്പോർട്ട് കാർഡ്"
+   }
+  },
+  {
+   "tag": "where",
+   "text": "എവിടെ *കിട്ടും*?",
+   "say": "എവിടെ കിട്ടും? കമ്പനിയുടെ വെബ്സൈറ്റിലെ ഇൻവെസ്റ്റർ റിലേഷൻസ് പേജിൽ. പിന്നെ എൻ എസ് ഇ, ബി എസ് ഇ വെബ്സൈറ്റിലെ കമ്പനി പേജിൽ.",
+   "card": {
+    "type": "steps",
+    "text": "എവിടെ നോക്കാം",
+    "items": [
+     "Company website",
+     "Investor Relations",
+     "NSE / BSE filings"
+    ]
+   }
+  },
+  {
+   "tag": "free",
+   "text": "പൈസ *വേണ്ട*",
+   "say": "ലിസ്റ്റഡ് കമ്പനികൾ ഇത് പ്രസിദ്ധീകരിക്കണം. ആർക്കും ഫ്രീ ആയി ഡൗൺലോഡ് ചെയ്യാം.",
+   "card": {
+    "type": "big",
+    "value": "₹0",
+    "label": "Free download"
+   }
+  },
+  {
+   "tag": "read first",
+   "text": "ആദ്യം ഇത് *വായിക്കൂ*",
+   "say": "മുഴുവൻ വായിക്കണ്ട. ആദ്യം മാനേജ്മെന്റ് ഡിസ്കഷൻ, പിന്നെ ഫിനാൻഷ്യൽ സ്റ്റേറ്റ്മെന്റ്സ്, നോട്ട്സ്, ഓഡിറ്ററുടെ റിപ്പോർട്ട്.",
+   "card": {
+    "type": "list",
+    "text": "ആദ്യം നോക്കാൻ",
+    "items": [
+     "MD&A",
+     "Financial statements",
+     "Notes",
+     "Auditor's report"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "Tip-നേക്കാൾ *source*",
+   "say": "ആരുടെയെങ്കിലും ടിപ്പിനേക്കാൾ, കമ്പനി തന്നെ എഴുതിയ റിപ്പോർട്ട് വായിക്കൂ.",
+   "card": {
+    "type": "compare",
+    "text": "എന്ത് വിശ്വസിക്കാം?",
+    "lt": "Report",
+    "left": [
+     "Official",
+     "Audited"
+    ],
+    "rt": "Random tip",
+    "right": [
+     "Unknown",
+     "Hype"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ലിസ്റ്റഡ് കമ്പനിയുടെ ആനുവൽ റിപ്പോർട്ട് വായിക്കാൻ പൈസ കൊടുക്കണോ? എ, വേണ്ട, ഫ്രീ. ബി, പൈസ കൊടുക്കണം. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Annual report വായിക്കാൻ?",
+    "options": [
+     "Free",
+     "Paid"
+    ]
+   }
+  }
+ ]
+}
