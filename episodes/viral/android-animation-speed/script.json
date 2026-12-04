@@ -1,0 +1,17 @@
+{"title": "Android animation speed", "language": "ml", "label": "PHONE FAST ആക്കാം ⚡", "style": {"accent": "#20C997"},
+ "beats": [
+  {"id": "b1", "say": "Phone slow ആയി *തോന്നുന്നോ*?", "scene": ""},
+  {"id": "b2", "say": "Settings, About phone-ൽ Build number ഏഴ് തവണ *tap* ചെയ്യൂ.", "scene": ""},
+  {"id": "b3", "say": "അപ്പോൾ Developer *options* on ആകും.", "scene": ""},
+  {"id": "b4", "say": "അതിലെ മൂന്ന് *animation* scale-ഉം 0.5x ആക്കൂ.", "scene": ""},
+  {"id": "b5", "say": "Apps തുറക്കുന്നത് ഇരട്ടി *വേഗത്തിൽ* തോന്നും.", "scene": ""},
+  {"id": "b6", "say": "Phone ശരിക്കും fast ആകില്ല, animation മാത്രം *കുറയും*. മറ്റ് settings തൊടരുത്.", "scene": ""},
+  {"id": "b7", "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": ""}
+ ],
+ "sources": [
+  {"claim": "Window, Transition and Animator duration scale in Developer options; 0.5x halves animation time", "url": "https://www.androidpolice.com/how-to-speed-up-animations-on-your-android-phone/"},
+  {"claim": "It feels faster but does not make the hardware faster", "url": "https://laptopmag.com/phones/android-phones/i-used-this-hidden-setting-to-make-my-android-phone-feel-faster"},
+  {"claim": "Tap Build number 7 times to enable Developer options", "url": "https://www.howtogeek.com/175033/how-to-speed-up-any-android-phone-by-disabling-animations/"}
+ ],
+ "sfx": [{"beat": "b1", "word": "തോന്നുന്നോ", "kind": "thump", "db": -12}, {"beat": "b2", "word": "tap", "kind": "tick", "db": -12}, {"beat": "b3", "word": "options", "kind": "pop", "db": -12}, {"beat": "b5", "word": "വേഗത്തിൽ", "kind": "whoosh", "db": -12}]
+}
