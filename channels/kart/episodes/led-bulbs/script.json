@@ -1,0 +1,61 @@
+{
+ "title": "led-bulbs",
+ "language": "ml",
+ "label": "BULB പോയോ? 💡",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "വീട്ടിലെ bulb *പോയോ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Philips-ന്റെ 9W LED bulb, പത്തെണ്ണത്തിന്റെ *pack*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Cool day white light, eye comfort *technology*.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് B22 pin type ആണ്, holder *ചെക്ക്* ചെയ്യൂ. Warm yellow light അല്ല.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *36*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പോയോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "pack",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ചെക്ക്",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

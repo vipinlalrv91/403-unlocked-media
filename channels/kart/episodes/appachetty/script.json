@@ -1,0 +1,55 @@
+{
+ "title": "appachetty",
+ "language": "ml",
+ "label": "APPAM ശരിയാകുന്നില്ലേ? 🥥",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Appam ശരിയായി *വരുന്നില്ലേ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Prestige-ന്റെ non-stick *appachetty*, steel lid-ഓട് കൂടി.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Deep pan. Metal spoon-ഉം *ഉപയോഗിക്കാം*.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഒരു സമയം ഒരു appam മാത്രം. Induction-ൽ പറ്റുമോ എന്ന് listing-ൽ *നോക്കൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *33*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വരുന്നില്ലേ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "appachetty",
+   "kind": "whoosh",
+   "db": -14
+  }
+ ]
+}
