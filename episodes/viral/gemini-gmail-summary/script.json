@@ -1,0 +1,17 @@
+{"title": "Gemini Gmail summary", "language": "ml", "label": "നീണ്ട EMAIL വായിക്കണ്ട 📩", "style": {"accent": "#FF6B6B"},
+ "beats": [
+  {"id": "b1", "say": "നീണ്ട email ഇനി *വായിക്കണ്ട*!", "scene": ""},
+  {"id": "b2", "say": "Gmail-ൽ ഇപ്പോൾ Gemini *summary* വരുന്നുണ്ട്, free account-ലും.", "scene": ""},
+  {"id": "b3", "say": "ഒരുപാട് reply ഉള്ള email thread *തുറക്കൂ*.", "scene": ""},
+  {"id": "b4", "say": "മുകളിൽ പ്രധാന *points* ഉള്ള ഒരു summary card കാണാം.", "scene": ""},
+  {"id": "b5", "say": "India-യിൽ പതിയെയാണ് *rollout*, എല്ലാ mail-ലും ഇപ്പോൾ വരില്ല.", "scene": ""},
+  {"id": "b6", "say": "AI തെറ്റാം. പ്രധാന കാര്യങ്ങൾ mail-ൽ തന്നെ *ഉറപ്പാക്കൂ*.", "scene": ""},
+  {"id": "b7", "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": ""}
+ ],
+ "sources": [
+  {"claim": "Gmail AI Overviews thread summaries rolling out globally to free, paid and Workspace accounts", "url": "https://androidauthority.com/google-gmail-ai-summaries-global-turn-off-3677798/"},
+  {"claim": "Global rollout on Android, iOS and web", "url": "https://www.eweek.com/news/google-gmail-ai-summaries-global-rollout/"},
+  {"claim": "AI Overviews in Gmail, India coverage", "url": "https://www.businesstoday.in/technology/story/google-ai-overviews-comes-to-gmail-know-how-to-find-key-info-without-opening-emails-527076-2026-04-23"}
+ ],
+ "sfx": [{"beat": "b1", "word": "വായിക്കണ്ട", "kind": "whoosh", "db": -12}, {"beat": "b3", "word": "തുറക്കൂ", "kind": "click", "db": -12}, {"beat": "b4", "word": "points", "kind": "pop", "db": -12}, {"beat": "b6", "word": "ഉറപ്പാക്കൂ", "kind": "tick", "db": -14}]
+}
