@@ -791,6 +791,8 @@ def main(path):
     global CHANNEL, ENGINE
     ap = os.path.abspath(path) + " " + json.dumps(ep.get("brand", ""))
     CHANNEL = "kadha" if "kadha" in ap.lower() or ep.get("theme") == "kids" else "stoic" if ("stocks" in ap or "stoic" in ap.lower()) else "403"
+    if CHANNEL == "kadha" and "TTS_ENGINE" not in os.environ:
+        ENGINE = "google"   # owner, 4 Dec 2026: Kadha always uses Google Chirp3-HD voices (narrator Kore), not ElevenLabs
     VOICE = ep.get("voice_id", VOICE); SERIES = ep.get("series"); DISCLAIMER = ep.get("disclaimer"); NEXT_TIME = ep.get("next_time")
     slug = ep["slug"]; work = os.path.join("/tmp", "short_" + slug); os.makedirs(work, exist_ok=True)
     clips, sd = [], []

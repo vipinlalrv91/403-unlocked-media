@@ -78,6 +78,8 @@ Characters still stand still while talking (owner: no extra body motion).
 On Saturdays build the next part and send it to the owner. Daily shorts are unchanged (Sunday 19:30 short posts to YouTube too).
 
 
+> VOICE (owner, 4 Dec 2026): Kadha uses GOOGLE voices from now on (Chirp3-HD: narrator Kore, each character its own voice from GOOGLE_FOR in
+> pipeline/make_short.py). make_short.py does this by default for Kadha; do not spend ElevenLabs credits on Kadha.
 > Voice fallback (owner, 25 Nov 2026): never skip for low ElevenLabs credits; make_short.py switches to Google Chirp3-HD, then the free Edge voice, automatically. See pipeline/DAILY_RUN.md "Voice fallback".
 
 ## Google Flow hero shots (owner, 26 Nov 2026), MANUAL, for the WEEKLY LONG VIDEOS only (16:9)
