@@ -1,0 +1,164 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-39",
+ "source_note": "Retold from Valmiki Ramayana, Kishkindha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "ഹനുമാന്റെ ശക്തി!"
+ ],
+ "title": "രാമായണം 39 🙏 ജാംബവാൻ ഹനുമാന്റെ ശക്തി ഓർമ്മിപ്പിക്കുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 39: കടൽ കടക്കാൻ ആർക്ക് കഴിയും? എല്ലാവരും വിഷമിച്ചിരിക്കുമ്പോൾ ജ്ഞാനിയായ കരടിരാജാവ് ജാംബവാൻ ഹനുമാന് സ്വന്തം ശക്തി ഓർമ്മിപ്പിച്ചു. ഹനുമാൻ വലുതായി മഹേന്ദ്രപർവ്വതത്തിൽ കയറി! 🐻💪\n\nRamayanam for kids in Malayalam, part 39: Nobody can cross the ocean. Wise bear king Jambavan reminds Hanuman of the great strength he had forgotten, and Hanuman grows huge and climbs Mount Mahendra.",
+ "tags": [
+  "ramayanam malayalam",
+  "jambavan hanuman",
+  "hanuman strength story",
+  "ramayana for kids malayalam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ഹനുമാന്റെ ശക്തി!",
+   "icon": "🐻",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഹനുമാൻ സ്വന്തം ശക്തി ഓർമ്മിക്കുന്ന കഥയാണ് ഇന്ന്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ആര് കടൽ കടക്കും?",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 720,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "jambavan",
+     "h": 700,
+     "label": "ജാംബവാൻ",
+     "who": "jambavan",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സീതാദേവി ലങ്കയിലാണെന്ന് അറിഞ്ഞ് വാനരന്മാർ സന്തോഷിച്ചു. പക്ഷേ മുന്നിൽ നൂറ് യോജന നീളമുള്ള വലിയ കടൽ!"
+    },
+    {
+     "who": "angada",
+     "text": "ഇത്ര വലിയ കടൽ ആര് ചാടിക്കടക്കും? എനിക്ക് പോകാം, പക്ഷേ തിരിച്ചുവരാൻ പറ്റുമോ എന്നറിയില്ല."
+    },
+    {
+     "who": "jambavan",
+     "text": "അംഗദാ, നീയാണ് നമ്മുടെ നേതാവ്. നിന്നെ അയയ്ക്കാൻ പാടില്ല. എനിക്ക് പണ്ട് കഴിയുമായിരുന്നു, ഇപ്പോൾ ഞാൻ വയസ്സനായി."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ഓർക്കൂ ഹനുമാനേ!",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "jambavan",
+     "h": 700,
+     "label": "ജാംബവാൻ",
+     "who": "jambavan",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ ജാംബവാൻ ഒരു മൂലയിൽ മിണ്ടാതിരിക്കുന്ന ഹനുമാനെ നോക്കി."
+    },
+    {
+     "who": "jambavan",
+     "text": "ഹനുമാനേ, നീ എന്തിനാണ് മിണ്ടാതിരിക്കുന്നത്? നീ വായുദേവന്റെ മകനാണ്. കുഞ്ഞായിരിക്കുമ്പോൾ സൂര്യനെ പഴമാണെന്ന് കരുതി പിടിക്കാൻ ചാടിയവനാണ് നീ!"
+    },
+    {
+     "who": "hanuman",
+     "text": "ശരിയാണോ ജാംബവാനേ? ഞാൻ അതൊക്കെ മറന്നുപോയിരുന്നു."
+    },
+    {
+     "who": "jambavan",
+     "text": "നിന്റെ ശക്തി നീ മറന്നുപോയി, അത്രേയുള്ളൂ. നിനക്ക് ഈ കടൽ ഒറ്റച്ചാട്ടത്തിന് കടക്കാം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "മഹേന്ദ്രപർവ്വതത്തിൽ",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 820,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ആ വാക്കുകൾ കേട്ടപ്പോൾ ഹനുമാന്റെ ഉള്ളിൽ ധൈര്യം നിറഞ്ഞു. ഹനുമാൻ വലുതായി വലുതായി ഒരു മല പോലെയായി!"
+    },
+    {
+     "who": "hanuman",
+     "text": "രാമനാമം ചൊല്ലി ഞാൻ ലങ്കയിലേക്ക് ചാടും. സീതാദേവിയെ കണ്ടിട്ടേ ഞാൻ തിരിച്ചുവരൂ!"
+    },
+    {
+     "who": "narrator",
+     "text": "എല്ലാ വാനരന്മാരും ആർപ്പുവിളിച്ചു. ഹനുമാൻ ചാടാനായി ഉയരമുള്ള മഹേന്ദ്രപർവ്വതത്തിന്റെ മുകളിലേക്ക് കയറി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നിന്നിൽ",
+    "വിശ്വസിക്കൂ"
+   ],
+   "icon": "💪",
+   "mood": "happy",
+   "narration": "മക്കളേ, നമ്മുടെ ഉള്ളിലും വലിയ ശക്തിയുണ്ട്. നമ്മളിൽ തന്നെ വിശ്വസിച്ചാൽ എന്തും ചെയ്യാം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാൻ കടലിന് മുകളിലൂടെ പറക്കുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

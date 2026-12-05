@@ -1,0 +1,143 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-40",
+ "series": {
+  "day": 40,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Pledge",
+ "thumb_text": [
+  "Promoter holding?",
+  "എന്ത് പറയും"
+ ],
+ "title": "Promoter holding എന്താണ്? 🏢 Pledge ശ്രദ്ധിക്കൂ | Day 40 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 40! കമ്പനി തുടങ്ങിയവരും അവരുടെ കുടുംബവുമാണ് promoters. അവരുടെ കൈയിൽ എത്ര ശതമാനം shares ഉണ്ട് എന്നതാണ് promoter holding. എല്ലാ quarter-ലും കമ്പനി ഇത് NSE/BSE-ൽ shareholding pattern ആയി പ്രസിദ്ധീകരിക്കും. ഓരോ quarter-ലുമുള്ള മാറ്റവും, promoter shares pledge ചെയ്തിട്ടുണ്ടോ എന്നതും ശ്രദ്ധിക്കൂ.\n\nPromoter holding is the percentage of a company's shares owned by its founders and their group. Listed companies publish it every quarter in the shareholding pattern on NSE/BSE. Watch how it changes over time and whether promoter shares are pledged. It is one signal, never a buy or sell signal on its own.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #promoterholding #stockmarket #investing #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "promoter holding malayalam",
+  "shareholding pattern malayalam",
+  "promoter pledge malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.sebi.gov.in/legal/regulations/",
+  "https://www.nseindia.com/companies-listing/corporate-filings-shareholding-pattern"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Promoter *holding*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഉടനെ! ഡേ നാൽപ്പത്. പ്രൊമോട്ടർ ഹോൾഡിംഗ് എന്ന് കേട്ടിട്ടുണ്ടോ? അത് നമ്മളോട് എന്താണ് പറയുന്നത്?",
+   "card": {
+    "type": "title",
+    "text": "PROMOTER HOLDING",
+    "sub": "ഉടമയുടെ പങ്ക്"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "ആരാണ് *Promoters*?",
+   "say": "കമ്പനി തുടങ്ങിയവരും അവരുടെ കുടുംബവും ഗ്രൂപ്പുമാണ് പ്രൊമോട്ടർമാർ. അവരുടെ കൈയിലുള്ള ഷെയറുകളുടെ ശതമാനമാണ് പ്രൊമോട്ടർ ഹോൾഡിംഗ്.",
+   "card": {
+    "type": "pie",
+    "text": "Shareholding (ഉദാഹരണം)",
+    "parts": [
+     [
+      "Promoters",
+      55,
+      "#F26B3A"
+     ],
+     [
+      "Institutions",
+      25,
+      "#FFB38A"
+     ],
+     [
+      "Public",
+      20,
+      "#8A8A8A"
+     ]
+    ]
+   }
+  },
+  {
+   "tag": "where",
+   "text": "Quarter തോറും *പുറത്ത്*",
+   "say": "ലിസ്റ്റ് ചെയ്ത കമ്പനികൾ എല്ലാ ക്വാർട്ടറിലും ഷെയർഹോൾഡിംഗ് പാറ്റേൺ എൻ എസ് ഇ, ബി എസ് ഇ സൈറ്റുകളിൽ പ്രസിദ്ധീകരിക്കണം. ആർക്കും സൗജന്യമായി നോക്കാം.",
+   "card": {
+    "type": "list",
+    "text": "എവിടെ കാണാം?",
+    "items": [
+     "NSE / BSE site",
+     "Shareholding pattern",
+     "എല്ലാ quarter-ലും"
+    ]
+   }
+  },
+  {
+   "tag": "trend",
+   "text": "*മാറ്റം* നോക്കൂ",
+   "say": "ഒരു ക്വാർട്ടറിലെ നമ്പർ മാത്രം നോക്കരുത്. പല ക്വാർട്ടറുകളിലെ മാറ്റം നോക്കൂ. കൂടുന്നുണ്ടോ, കുറയുന്നുണ്ടോ? കുറഞ്ഞാൽ അതിന്റെ കാരണം കമ്പനി അറിയിപ്പുകളിൽ നോക്കൂ.",
+   "card": {
+    "type": "bars",
+    "text": "PROMOTER % (ഉദാഹരണം)",
+    "labels": [
+     "Q1",
+     "Q2",
+     "Q3"
+    ],
+    "values": [
+     55,
+     52,
+     48
+    ],
+    "hi": 2
+   }
+  },
+  {
+   "tag": "pledge",
+   "text": "*Pledge* ശ്രദ്ധിക്കൂ",
+   "say": "പ്രൊമോട്ടർമാർ ഷെയറുകൾ പണയം വെച്ച് ലോൺ എടുത്താൽ അതാണ് പ്ലെഡ്ജ്. അതും ഷെയർഹോൾഡിംഗ് പാറ്റേണിൽ കാണാം. ഉയർന്ന പ്ലെഡ്ജ് ഒരു റിസ്ക് സിഗ്നൽ ആകാം.",
+   "card": {
+    "type": "big",
+    "value": "Pledge %",
+    "label": "ഉയർന്നാൽ റിസ്ക് ആകാം"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരു *സിഗ്നൽ* മാത്രം",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. പ്രൊമോട്ടർ ഹോൾഡിംഗ് ഒരു സിഗ്നൽ മാത്രം. അത് മാത്രം നോക്കി വാങ്ങുകയോ വിൽക്കുകയോ ചെയ്യരുത്. ബിസിനസ്, ലാഭം, കടം ഒപ്പം നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Holding trend",
+     "Pledge",
+     "Business"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! പ്രൊമോട്ടർമാർ ഷെയർ പണയം വെച്ച് ലോൺ എടുക്കുന്നതിനെ എന്ത് പറയും? എ, ബോണസ്. ബി, പ്ലെഡ്ജ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Shares പണയം വെക്കുന്നത്?",
+    "options": [
+     "Bonus",
+     "Pledge"
+    ]
+   }
+  }
+ ]
+}

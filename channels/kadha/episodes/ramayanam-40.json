@@ -1,0 +1,165 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-40",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "കടലിന് മുകളിൽ!"
+ ],
+ "title": "രാമായണം 40 🙏 ഹനുമാന്റെ സമുദ്രലംഘനം, സുരസയുടെ പരീക്ഷ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 40: ഹനുമാൻ കടലിന് മുകളിലൂടെ പറന്നു! വിശ്രമിക്കാൻ മൈനാകപർവ്വതം ഉയർന്നുവന്നു. പിന്നെ നാഗമാതാവ് സുരസ ഒരു പരീക്ഷ വെച്ചു. ബുദ്ധി കൊണ്ട് ഹനുമാൻ ജയിച്ചു! 🐒🌊🐍\n\nRamayanam for kids in Malayalam, part 40: Hanuman leaps across the ocean. Mount Mainaka rises to offer him rest, and the serpent mother Surasa tests him. Hanuman wins with cleverness, not fighting.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman ocean leap",
+  "surasa hanuman",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "കടലിന് മുകളിൽ!",
+   "icon": "🌊",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ വലിയ കടലിന് മുകളിലൂടെ പറക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ഹനുമാന്റെ ചാട്ടം",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 780,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ മഹേന്ദ്രപർവ്വതത്തിൽ കാലുറപ്പിച്ച് ഒറ്റച്ചാട്ടം! മല കുലുങ്ങി, മരങ്ങളിലെ പൂക്കൾ ഹനുമാന്റെ പിന്നാലെ പറന്നു."
+    },
+    {
+     "who": "hanuman",
+     "text": "ജയ് ശ്രീരാം! രാമന്റെ അമ്പ് പോലെ ഞാൻ ലങ്കയിലേക്ക് പായും!"
+    },
+    {
+     "who": "narrator",
+     "text": "കടലിന് നടുവിൽ നിന്ന് മൈനാകം എന്ന പൊന്നുമല ഉയർന്നുവന്നു. ഹനുമാനേ, അൽപ്പം വിശ്രമിക്കൂ, എന്ന് മല പറഞ്ഞു."
+    },
+    {
+     "who": "hanuman",
+     "text": "നന്ദി മൈനാകമേ! പക്ഷേ രാമന്റെ ജോലി തീരും വരെ എനിക്ക് വിശ്രമമില്ല."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "സുരസയുടെ പരീക്ഷ",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "surasa",
+     "h": 720,
+     "label": "സുരസ",
+     "who": "surasa",
+     "x": 0.3,
+     "y": 0.8,
+     "enter": "fade"
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കുറച്ചുകൂടി പോയപ്പോൾ നാഗമാതാവ് സുരസ വഴി തടഞ്ഞു. ഹനുമാന്റെ ശക്തിയും ബുദ്ധിയും പരീക്ഷിക്കാൻ ദേവന്മാർ അയച്ചതാണ് സുരസയെ."
+    },
+    {
+     "who": "surasa",
+     "text": "ഹനുമാനേ, എന്റെ വായിലൂടെ കടന്നുപോകാതെ നിനക്ക് മുന്നോട്ട് പോകാനാവില്ല!"
+    },
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, ഞാൻ രാമന്റെ ദൂതനാണ്. സീതാദേവിയെ കണ്ട് മടങ്ങിവരാൻ എനിക്ക് അനുവാദം തരൂ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ബുദ്ധി ജയിച്ചു!",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "surasa",
+     "h": 720,
+     "label": "സുരസ",
+     "who": "surasa",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സുരസ വായ വലുതാക്കി. ഹനുമാനും വലുതായി. സുരസ വായ ഇനിയും വലുതാക്കി. അപ്പോൾ ഹനുമാൻ ഒരു വിരലോളം ചെറുതായി, ഞൊടിയിടയിൽ അകത്ത് കയറി പുറത്തിറങ്ങി!"
+    },
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, ഞാൻ അമ്മയുടെ വായിൽ കയറിയിറങ്ങി. ഇനി പോകാമല്ലോ?"
+    },
+    {
+     "who": "surasa",
+     "text": "മിടുക്കൻ! ശക്തിയും ബുദ്ധിയും നിനക്കുണ്ട്. പോയി വരൂ മകനേ, നിനക്ക് വിജയം ഉണ്ടാകും!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ബുദ്ധി",
+    "ശക്തിയേക്കാൾ",
+    "വലുത്"
+   ],
+   "icon": "🧠",
+   "mood": "happy",
+   "narration": "മക്കളേ, എല്ലാ പ്രശ്നവും വഴക്കിട്ട് തീർക്കേണ്ട. ബുദ്ധി ഉപയോഗിച്ചാൽ എളുപ്പത്തിൽ ജയിക്കാം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാൻ ലങ്കയിലെത്തുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

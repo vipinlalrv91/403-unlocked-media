@@ -1,0 +1,115 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-41",
+ "series": {
+  "day": 41,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Net profit",
+ "thumb_text": [
+  "Quarterly results",
+  "എന്ത് നോക്കണം?"
+ ],
+ "title": "Quarterly results-ൽ എന്ത് നോക്കണം? 📊 Revenue, Profit, YoY | Day 41 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 41! ലിസ്റ്റ് ചെയ്ത കമ്പനികൾ ഓരോ മൂന്ന് മാസം കൂടുമ്പോഴും results പ്രസിദ്ധീകരിക്കും. Revenue (വരുമാനം), net profit (ലാഭം), margin എന്നിവ നോക്കൂ. കഴിഞ്ഞ വർഷത്തെ അതേ quarter-മായി (YoY) താരതമ്യം ചെയ്യൂ. ഒരു quarter മാത്രം നോക്കി തീരുമാനിക്കരുത്.\n\nListed companies publish results every quarter. Look at revenue, net profit and margin, and compare with the same quarter last year (YoY), because many businesses are seasonal. Never judge a company on one quarter alone.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #quarterlyresults #stockmarket #investing #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "quarterly results malayalam",
+  "how to read quarterly results malayalam",
+  "revenue profit margin malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.sebi.gov.in/legal/regulations/",
+  "https://www.nseindia.com/companies-listing/corporate-filings-financial-results"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Results-ൽ *എന്ത്* നോക്കണം?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, പ്ലെഡ്ജ്! ഡേ നാൽപ്പത്തിയൊന്ന്. ക്വാർട്ടർലി റിസൾട്ട്സ് വന്നു. ഇതിൽ എന്താണ് നോക്കേണ്ടത്?",
+   "card": {
+    "type": "title",
+    "text": "QUARTERLY RESULTS",
+    "sub": "3 മാസത്തെ റിപ്പോർട്ട്"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "ഓരോ *3 മാസവും*",
+   "say": "ലിസ്റ്റ് ചെയ്ത കമ്പനികൾ ഓരോ മൂന്ന് മാസം കൂടുമ്പോഴും റിസൾട്ട്സ് പ്രസിദ്ധീകരിക്കണം. ക്വാർട്ടർ കഴിഞ്ഞ് സാധാരണ നാൽപ്പത്തിയഞ്ച് ദിവസത്തിനുള്ളിൽ. എൻ എസ് ഇ, ബി എസ് ഇ സൈറ്റുകളിൽ കാണാം.",
+   "card": {
+    "type": "big",
+    "value": "45 ദിവസം",
+    "label": "Quarter കഴിഞ്ഞ്"
+   }
+  },
+  {
+   "tag": "three",
+   "text": "3 *നമ്പറുകൾ*",
+   "say": "മൂന്ന് കാര്യങ്ങൾ ആദ്യം നോക്കൂ. റെവന്യൂ, അതായത് മൊത്തം വരുമാനം. നെറ്റ് പ്രോഫിറ്റ്, അതായത് എല്ലാ ചെലവും കഴിഞ്ഞുള്ള ലാഭം. പിന്നെ മാർജിൻ, ഓരോ നൂറ് രൂപയിലും എത്ര ലാഭം.",
+   "card": {
+    "type": "list",
+    "text": "ആദ്യം നോക്കൂ",
+    "items": [
+     "Revenue",
+     "Net profit",
+     "Margin"
+    ]
+   }
+  },
+  {
+   "tag": "yoy",
+   "text": "*YoY* താരതമ്യം",
+   "say": "പല ബിസിനസും സീസൺ അനുസരിച്ച് മാറും. ഓണക്കാലത്ത് വിൽപ്പന കൂടും പോലെ. അതുകൊണ്ട് കഴിഞ്ഞ വർഷത്തെ അതേ ക്വാർട്ടറുമായി താരതമ്യം ചെയ്യൂ. ഇതാണ് വൈ ഓ വൈ.",
+   "card": {
+    "type": "bars",
+    "text": "REVENUE (ഉദാഹരണം)",
+    "labels": [
+     "Q2 last yr",
+     "Q2 this yr"
+    ],
+    "values": [
+     100,
+     112
+    ],
+    "hi": 1
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരു quarter *മതിയാവില്ല*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ഒരു ക്വാർട്ടർ മോശമായാൽ പേടിക്കേണ്ട, നല്ലതായാൽ ഓടിക്കേറേണ്ട. പല ക്വാർട്ടറുകളിലെ ട്രെൻഡ് ശാന്തമായി നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Revenue",
+     "Profit",
+     "Trend"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! എല്ലാ ചെലവും കഴിഞ്ഞ് ബാക്കി വരുന്ന ലാഭത്തെ എന്ത് പറയും? എ, റെവന്യൂ. ബി, നെറ്റ് പ്രോഫിറ്റ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "ചെലവ് കഴിഞ്ഞുള്ള ലാഭം?",
+    "options": [
+     "Revenue",
+     "Net profit"
+    ]
+   }
+  }
+ ]
+}
