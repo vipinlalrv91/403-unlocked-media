@@ -579,9 +579,11 @@
    "Plastic, not glass or steel",
    "Not for hot oil or heating"
   ],
-  "pick": false,
+  "pick": true,
   "note": "18 containers in three sizes. ശ്രദ്ധിക്കൂ: Plastic, not glass or steel.",
-  "review": "CELLO-ന്റെ 18-pc Storage Set. പ്രധാന ഗുണങ്ങൾ: 18 containers in three sizes, Airtight lids, BPA-free plastic. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Plastic, not glass or steel."
+  "review": "CELLO-ന്റെ 18-pc Storage Set. പ്രധാന ഗുണങ്ങൾ: 18 containers in three sizes, Airtight lids, BPA-free plastic. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Plastic, not glass or steel.",
+  "reel": true,
+  "added": "2026-12-05"
  },
  {
   "n": 27,
@@ -923,9 +925,11 @@
    "Adhesive needs smooth tile or glass",
    "Avoid heavy bottles on adhesive mount"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Adhesive or screw mounting options. ശ്രദ്ധിക്കൂ: Adhesive needs smooth tile or glass.",
-  "review": "Hallstatt-ന്റെ Bathroom Shelf x2. പ്രധാന ഗുണങ്ങൾ: Adhesive or screw mounting options, Rustproof aluminium build. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Adhesive needs smooth tile or glass."
+  "review": "Hallstatt-ന്റെ Bathroom Shelf x2. പ്രധാന ഗുണങ്ങൾ: Adhesive or screw mounting options, Rustproof aluminium build. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Adhesive needs smooth tile or glass.",
+  "reel": true,
+  "added": "2026-12-05"
  },
  {
   "n": 42,
