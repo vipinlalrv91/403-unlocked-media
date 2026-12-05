@@ -17,5 +17,19 @@
  "categoryId": "27",
  "madeForKids": false,
  "privacy": "public",
- "kick": "2026-12-05T08:33:36Z"
+ "kick": "2026-12-05T08:33:36Z",
+ "result": {
+  "posted_at": "2026-12-05T08:35:35.096873+00:00",
+  "instagram": {
+   "id": "18074180813504966",
+   "url": "https://www.instagram.com/reel/Dgj3RAbMkbQ/"
+  },
+  "youtube": {
+   "id": "jwm3oqV33jc",
+   "url": "https://www.youtube.com/shorts/jwm3oqV33jc",
+   "privacy": "public",
+   "channel_id": "UCtMTEJfHGHxEeWn1rToKygA",
+   "thumbnail": "failed 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\": \"The thum"
+  }
+ }
 }
