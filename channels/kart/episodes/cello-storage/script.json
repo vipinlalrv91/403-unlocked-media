@@ -1,0 +1,61 @@
+{
+ "title": "cello-storage",
+ "language": "ml",
+ "label": "ഡബ്ബ കുഴപ്പമോ? 🫙",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "അടുക്കളയിലെ ഡബ്ബകൾ ആകെ *കുഴഞ്ഞോ*?",
+   "scene": "Odd jars tumble into a messy pile on the counter"
+  },
+  {
+   "id": "b2",
+   "say": "CELLO-ന്റെ 18 piece storage *set*.",
+   "scene": "18 containers pop in, three sizes"
+  },
+  {
+   "id": "b3",
+   "say": "മൂന്ന് size, airtight lid, BPA-free plastic. ഒന്നിന് മുകളിൽ ഒന്നായി *stack* ചെയ്യാം.",
+   "scene": "Lids click, containers stack into a neat tower; tags"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ plastic ആണ്. ചൂടുള്ള എണ്ണ ഒഴിക്കാനോ, *ചൂടാക്കാനോ* പറ്റില്ല.",
+   "scene": "Red NO HOT OIL / NO HEATING signs by a stove flame"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *26*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "Neat stack, LINKS IN BIO #26 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കുഴഞ്ഞോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "set",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ചൂടാക്കാനോ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

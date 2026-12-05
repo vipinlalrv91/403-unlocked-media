@@ -1,0 +1,61 @@
+{
+ "title": "bath-shelf",
+ "language": "ml",
+ "label": "സ്ഥലം ഇല്ലേ? 🚿",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Bathroom-ൽ സാധനം വെക്കാൻ *സ്ഥലം* ഇല്ലേ?",
+   "scene": "Bottles topple off a crowded tile ledge"
+  },
+  {
+   "id": "b2",
+   "say": "Hallstatt-ന്റെ bathroom shelf, രണ്ടെണ്ണത്തിന്റെ *pack*.",
+   "scene": "Two silver grid shelves pop onto the tiled wall"
+  },
+  {
+   "id": "b3",
+   "say": "ഒട്ടിക്കാം, അല്ലെങ്കിൽ screw ചെയ്യാം. Aluminium ആണ്, *തുരുമ്പ്* പിടിക്കില്ല.",
+   "scene": "Shelf shows ADHESIVE / SCREW and RUSTPROOF tags; water drips through grid"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ smooth tile-ലോ glass-ലോ മാത്രം ഒട്ടിക്കൂ. ഒട്ടിച്ചാൽ heavy bottle *വെക്കരുത്*.",
+   "scene": "Red SMOOTH TILE ONLY and NO HEAVY BOTTLES signs"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *41*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "Shelf with neat bottles, LINKS IN BIO #41 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "സ്ഥലം",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "pack",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "വെക്കരുത്",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
