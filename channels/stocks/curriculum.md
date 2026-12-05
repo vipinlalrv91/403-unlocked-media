@@ -42,8 +42,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 37 ROE in one minute
 - [x] 38 Where to read annual reports (exchange filings)
 - [x] 39 MYTH vs FACT: "Buy what's in the news"
-- [ ] 40 Promoter holding: what it tells you
-- [ ] 41 Quarterly results: what to look at
+- [x] 40 Promoter holding: what it tells you
+- [x] 41 Quarterly results: what to look at
 - [ ] 42 Sectors and why they move differently
 - [ ] 43 Fundamental vs technical analysis
 - [ ] 44 Building a simple watchlist (no recommendations)
