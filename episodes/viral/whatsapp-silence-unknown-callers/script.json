@@ -1,0 +1,79 @@
+{
+ "title": "WhatsApp silence unknown callers",
+ "language": "ml",
+ "label": "SPAM CALL നിർത്താം 🔕",
+ "style": {
+  "accent": "#25D366"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Unknown number-ൽ നിന്ന് *call* വരുന്നോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "WhatsApp Settings-ൽ Privacy, പിന്നെ *Calls* തുറക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Silence unknown callers *on* ചെയ്യൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Contacts-ൽ ഇല്ലാത്ത നമ്പറിൽ നിന്നുള്ള call ഇനി *ring* ചെയ്യില്ല.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ Calls tab-ൽ അത് *കാണാം*. Spam, scam call-ന്റെ ശല്യം കുറയും.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശ്രദ്ധിക്കൂ: delivery, doctor പോലുള്ള പുതിയ നമ്പറുകളും *silent* ആകും.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Settings > Privacy > Calls > Silence unknown callers; calls still appear in Calls tab",
+   "url": "https://about.fb.com/news/2023/06/new-whatsapp-privacy-features-silence-unknown-callers-and-privacy-checkup/"
+  },
+  {
+   "claim": "Step-by-step guide",
+   "url": "https://www.macrumors.com/how-to/silence-unknown-callers-whatsapp/"
+  },
+  {
+   "claim": "India guide",
+   "url": "https://www.gizbot.com/amphtml/how-to/tired-of-random-whatsapp-calls-heres-how-to-silence-unknown-callers-121245.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "call",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "on",
+   "kind": "click",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ring",
+   "kind": "swipe",
+   "db": -14
+  }
+ ]
+}

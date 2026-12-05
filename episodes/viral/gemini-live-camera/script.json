@@ -1,0 +1,79 @@
+{
+ "title": "Gemini Live camera",
+ "language": "ml",
+ "label": "CAMERA-യോട് സംസാരിക്കാം 📷",
+ "style": {
+  "accent": "#4DABF7"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Phone camera-യോട് *സംസാരിക്കാം*!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Gemini app-ൽ Live തുറന്ന്, *camera* button അമർത്തൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "എന്തിലേക്കെങ്കിലും camera കാണിച്ച് *ചോദിക്കൂ*. ഈ ചെടി ഏതാ?",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Gemini കണ്ട് ഉടനെ ശബ്ദത്തിൽ *മറുപടി* പറയും.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Android-ൽ ഇത് *free* ആണ്. Screen share-ഉം ചെയ്യാം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "AI തെറ്റാം. മരുന്ന്, പണം പോലുള്ള കാര്യങ്ങൾ *ഉറപ്പാക്കൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Gemini Live camera and screen sharing free for all Android users (Android 10+, 2GB RAM)",
+   "url": "https://www.engadget.com/ai/gemini-live-video-and-screen-sharing-is-now-free-for-android-users-140051993.html"
+  },
+  {
+   "claim": "How to use: open Gemini Live, tap camera icon",
+   "url": "https://blog.google/products/gemini/gemini-live-android-tips/"
+  },
+  {
+   "claim": "India coverage",
+   "url": "https://www.business-standard.com/technology/tech-news/google-offers-another-gemini-paid-feature-for-free-on-android-details-here-125041700428_1.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "സംസാരിക്കാം",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "camera",
+   "kind": "click",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മറുപടി",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

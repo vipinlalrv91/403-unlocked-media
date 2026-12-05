@@ -53,3 +53,5 @@
 - [x] gemini-youtube-summary | AI: summarise a YouTube video in Gemini | done 3 Dec
 - [x] android-one-handed-mode | Hidden: one-handed mode for big phones | done 3 Dec
 - [x] android-animation-speed | Hidden feature: Developer options animation scale 0.5x (feels faster) | done 4 Dec
+- [x] Gemini Live camera: talk to your phone camera (free on Android), 5 Dec
+- [x] WhatsApp: silence unknown callers, 5 Dec
