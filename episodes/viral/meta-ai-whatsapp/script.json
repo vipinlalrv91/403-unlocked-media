@@ -1,0 +1,79 @@
+{
+ "title": "Meta AI in WhatsApp",
+ "language": "ml",
+ "label": "WHATSAPP-ലെ AI 🤖",
+ "style": {
+  "accent": "#7C6CFF"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "WhatsApp-ൽ ഒരു AI *ഉണ്ട്*!",
+   "scene": "Phone drops in, chat list with a glowing violet circle"
+  },
+  {
+   "id": "b2",
+   "say": "Chats-ൽ ഒരു നീല-violet *circle* കാണാം. അതാണ് Meta AI.",
+   "scene": "Circle pulses, label Meta AI"
+  },
+  {
+   "id": "b3",
+   "say": "എന്തും *ചോദിക്കാം*. Recipe, trip plan, English letter.",
+   "scene": "Chat: question bubble, AI typing, answer lines"
+  },
+  {
+   "id": "b4",
+   "say": "Group-ൽ @Meta AI എന്ന് type ചെയ്ത് *വിളിക്കാം*.",
+   "scene": "Group chat with @Meta AI chip"
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ AI *തെറ്റാം*. OTP, bank details ഒരിക്കലും കൊടുക്കരുത്.",
+   "scene": "Yellow warning: AI can be wrong, never share OTP"
+  },
+  {
+   "id": "b6",
+   "say": "Circle കാണുന്നില്ലെങ്കിൽ WhatsApp *update* ചെയ്യൂ.",
+   "scene": "Update button, progress"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Meta AI available in WhatsApp in India; blue circle entry; @Meta AI in groups",
+   "url": "https://www.business-standard.com/technology/tech-news/whatsapp-gets-meta-ai-in-india-how-to-use-it-in-individual-and-group-chats-124070300656_1.html"
+  },
+  {
+   "claim": "How to use, update app if circle missing",
+   "url": "https://www.digit.in/news/apps/whatsapp-now-has-its-own-ai-chatbot-heres-how-to-use-meta-ai-more.html"
+  },
+  {
+   "claim": "India rollout",
+   "url": "https://beebom.com/whatsapp-users-india-getting-meta-ai"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഉണ്ട്",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "വിളിക്കാം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "തെറ്റാം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

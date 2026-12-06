@@ -55,3 +55,5 @@
 - [x] android-animation-speed | Hidden feature: Developer options animation scale 0.5x (feels faster) | done 4 Dec
 - [x] gemini-live-camera | AI: point phone camera, ask Gemini Live (free on Android) | done 5 Dec
 - [x] whatsapp-silence-unknown-callers | Privacy: WhatsApp silence unknown callers | done 5 Dec
+- [x] meta-ai-whatsapp | AI: Meta AI in WhatsApp (blue circle, @Meta AI in groups) | done 6 Dec
+- [x] play-store-archive-apps | Hidden: Play Store auto-archive apps (keeps data) | done 6 Dec

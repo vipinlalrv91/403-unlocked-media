@@ -1,0 +1,79 @@
+{
+ "title": "Play Store auto archive apps",
+ "language": "ml",
+ "label": "STORAGE FULL? 📦",
+ "style": {
+  "accent": "#FF922B"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Phone storage *full* ആണോ?",
+   "scene": "Phone shakes, red storage bar 98%"
+  },
+  {
+   "id": "b2",
+   "say": "App delete ചെയ്യണ്ട, *archive* ചെയ്യൂ.",
+   "scene": "App icon fades, cloud badge appears"
+  },
+  {
+   "id": "b3",
+   "say": "Play Store-ൽ profile photo, Settings, പിന്നെ *General* തുറക്കൂ.",
+   "scene": "Menu list highlights General"
+  },
+  {
+   "id": "b4",
+   "say": "Automatically archive apps *on* ചെയ്യൂ.",
+   "scene": "Toggle switches on"
+  },
+  {
+   "id": "b5",
+   "say": "Storage കുറയുമ്പോൾ, ഉപയോഗിക്കാത്ത app-കൾ തനിയെ archive ആകും. നിങ്ങളുടെ *data* പോകില്ല.",
+   "scene": "App grid, some icons dim with cloud badge, Data kept"
+  },
+  {
+   "id": "b6",
+   "say": "തിരികെ വേണമെങ്കിൽ icon-ൽ *tap* ചെയ്യൂ. Download-ന് internet വേണം.",
+   "scene": "Tap faded icon, progress ring, icon restored"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Archive keeps app icon and data; tap faded icon to restore; auto-archive opt-in in Play Store",
+   "url": "https://support.google.com/android/answer/15523443"
+  },
+  {
+   "claim": "Path: Play Store profile > Settings > General > Automatically archive apps; only when storage low",
+   "url": "https://9to5google.com/2023/09/18/android-auto-archive-apps/"
+  },
+  {
+   "claim": "Frees up to ~60% of an app's storage",
+   "url": "https://android-developers.googleblog.com/2023/04/reduce-uninstalls-for-your-app-with-auto-archive.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "full",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "on",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "tap",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
