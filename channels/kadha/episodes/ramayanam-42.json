@@ -1,0 +1,162 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-42",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "അശോകവനത്തിൽ"
+ ],
+ "title": "രാമായണം 42 🙏 അശോകവനത്തിൽ സീതാദേവി | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 42: ലങ്ക മുഴുവൻ തിരഞ്ഞ ഹനുമാൻ ഒടുവിൽ അശോകവനത്തിൽ ഒരു മരച്ചുവട്ടിൽ രാമനെ ഓർത്തിരിക്കുന്ന സീതാദേവിയെ കണ്ടു. രാവണൻ വന്ന് പേടിപ്പിച്ചിട്ടും സീത ധൈര്യത്തോടെ നിന്നു. 🌳🙏\n\nRamayanam for kids in Malayalam, part 42: After searching all of Lanka, Hanuman finds Sita in the Ashoka garden, sad but brave, thinking only of Rama. Ravana comes to frighten her, but Sita does not give in. Hanuman watches quietly from the tree.",
+ "tags": [
+  "ramayanam malayalam",
+  "ashokavanam sita",
+  "hanuman finds sita",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "അശോകവനത്തിൽ",
+   "icon": "🌳",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ ഒടുവിൽ സീതാദേവിയെ കണ്ടെത്തുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "എവിടെ സീത?",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 760,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ ലങ്കയിലെ എല്ലാ കൊട്ടാരങ്ങളിലും തിരഞ്ഞു. രാവണന്റെ കൊട്ടാരത്തിലും നോക്കി. പക്ഷേ സീതാദേവിയെ എവിടെയും കണ്ടില്ല."
+    },
+    {
+     "who": "hanuman",
+     "text": "ഞാൻ തോറ്റുപോകരുത്. ഇനിയും തിരയാത്ത ഒരു സ്ഥലം ഉണ്ട്, ആ വലിയ പൂന്തോട്ടം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "അശോകവനം",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.32,
+     "y": 0.8,
+     "enter": "fade"
+    },
+    {
+     "img": "hanuman",
+     "h": 560,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ചുവന്ന പൂക്കൾ നിറഞ്ഞ അശോകവനം. അവിടെ ഒരു വലിയ മരച്ചുവട്ടിൽ, ക്ഷീണിച്ച് വിഷമിച്ച് ഒരു രാജകുമാരി ഇരിക്കുന്നു."
+    },
+    {
+     "who": "sita",
+     "text": "രാമാ, എപ്പോഴാണ് അങ്ങ് എന്നെ രക്ഷിക്കാൻ വരിക?"
+    },
+    {
+     "who": "hanuman",
+     "text": "ഇതാണ് സീതാദേവി! രാമൻ പറഞ്ഞ അതേ രൂപം. ഞാൻ ഈ മരത്തിൽ ഒളിച്ചിരിക്കാം."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "സീതയുടെ ധൈര്യം",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "ravana",
+     "h": 760,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.3,
+     "y": 0.8,
+     "enter": "left"
+    },
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ രാവണൻ അങ്ങോട്ട് വന്നു."
+    },
+    {
+     "who": "ravana",
+     "text": "സീതേ, എന്റെ രാജ്ഞിയാകൂ! ഈ സ്വർണ്ണ ലങ്ക മുഴുവൻ നിനക്ക് തരാം."
+    },
+    {
+     "who": "sita",
+     "text": "എനിക്ക് നിന്റെ സ്വർണ്ണം വേണ്ട. എന്റെ മനസ്സിൽ രാമൻ മാത്രം. എന്നെ രാമന്റെ അടുത്ത് തിരികെ വിടൂ."
+    },
+    {
+     "who": "narrator",
+     "text": "ദേഷ്യം വന്ന രാവണൻ രണ്ട് മാസം സമയം കൊടുത്ത് പോയി. എന്നിട്ടും സീതാദേവി ധൈര്യം കൈവിട്ടില്ല. മരത്തിന് മുകളിലിരുന്ന് ഹനുമാൻ എല്ലാം കണ്ടു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "പേടിപ്പിച്ചാലും",
+    "സത്യം",
+    "വിടരുത്"
+   ],
+   "icon": "🌺",
+   "mood": "happy",
+   "narration": "മക്കളേ, ആരെങ്കിലും പേടിപ്പിച്ചാലും, ശരി എന്ന് അറിയുന്ന കാര്യം നമ്മൾ ധൈര്യത്തോടെ പറയണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാൻ രാമന്റെ മോതിരം സീതാദേവിക്ക് നൽകുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

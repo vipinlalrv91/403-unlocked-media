@@ -1,0 +1,169 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-41",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "ലങ്കയിൽ!"
+ ],
+ "title": "രാമായണം 41 🙏 ഹനുമാൻ ലങ്കയിൽ, ലങ്കിനിയെ കടന്ന് | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 41: കടൽ കടന്ന് ഹനുമാൻ ലങ്കയിലെത്തി! സ്വർണ്ണനഗരം കാക്കുന്ന ലങ്കിനി വഴി തടഞ്ഞു. ഹനുമാൻ ഒന്ന് തട്ടിയപ്പോൾ ലങ്കിനി ബ്രഹ്മാവിന്റെ വാക്ക് ഓർത്തു, ഹനുമാനെ അനുഗ്രഹിച്ച് അകത്തേക്ക് വിട്ടു. 🏰🐒\n\nRamayanam for kids in Malayalam, part 41: Hanuman reaches golden Lanka. Lankini, the city's guardian, stops him at the gate. One light tap from Hanuman reminds her of Brahma's old words, and she blesses him and lets him in.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman lanka",
+  "lankini hanuman",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ലങ്കയിൽ!",
+   "icon": "🏰",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ സ്വർണ്ണനഗരമായ ലങ്കയിൽ എത്തുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "സ്വർണ്ണ ലങ്ക",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 780,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കടൽ കടന്ന് ഹനുമാൻ ലങ്കയിലെ ത്രികൂടമലയുടെ മുകളിൽ ഇറങ്ങി. അവിടെ നിന്ന് നോക്കിയപ്പോൾ കണ്ടതോ, സ്വർണ്ണം കൊണ്ടുള്ള ഒരു വലിയ നഗരം!"
+    },
+    {
+     "who": "hanuman",
+     "text": "എന്തൊരു ഭംഗി! പക്ഷേ ഇത്ര വലിയ നഗരത്തിൽ സീതാദേവിയെ എവിടെ തിരയും?"
+    },
+    {
+     "who": "narrator",
+     "text": "പകൽ ആരും കാണാതിരിക്കാൻ ഹനുമാൻ രാത്രി വരെ കാത്തിരുന്നു. പിന്നെ ഒരു പൂച്ചയോളം ചെറുതായി നഗരവാതിലിലേക്ക് നടന്നു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ലങ്കിനി",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "lankini",
+     "h": 740,
+     "label": "ലങ്കിനി",
+     "who": "lankini",
+     "x": 0.3,
+     "y": 0.8,
+     "enter": "fade"
+    },
+    {
+     "img": "hanuman",
+     "h": 640,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "വാതിലിൽ ലങ്കാനഗരം കാക്കുന്ന ലങ്കിനി കുന്തവുമായി നിൽക്കുന്നുണ്ടായിരുന്നു."
+    },
+    {
+     "who": "lankini",
+     "text": "നിൽക്ക്! നീ ആരാണ്? എന്റെ അനുവാദമില്ലാതെ ആരും ലങ്കയിൽ കടക്കില്ല!"
+    },
+    {
+     "who": "hanuman",
+     "text": "ഞാൻ ഈ സുന്ദരനഗരം ഒന്ന് കാണാൻ വന്നതാണ്. എന്നെ കടത്തിവിടൂ."
+    },
+    {
+     "who": "narrator",
+     "text": "ലങ്കിനി സമ്മതിച്ചില്ല, ഹനുമാനെ തള്ളി മാറ്റി. അപ്പോൾ ഹനുമാൻ ഇടതുകൈ കൊണ്ട് പതുക്കെ ഒന്ന് തട്ടി. ലങ്കിനി താഴെ ഇരുന്നുപോയി!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ലങ്കിനിയുടെ അനുഗ്രഹം",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "lankini",
+     "h": 740,
+     "label": "ലങ്കിനി",
+     "who": "lankini",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 640,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lankini",
+     "text": "നിൽക്കൂ വാനരാ! പണ്ട് ബ്രഹ്മാവ് പറഞ്ഞു, ഒരു വാനരൻ നിന്നെ തോൽപ്പിക്കുന്ന ദിവസം, രാവണന്റെ നല്ല കാലം തീരാറായി എന്ന് അറിഞ്ഞോളൂ."
+    },
+    {
+     "who": "lankini",
+     "text": "ആ ദിവസം ഇന്നാണ്. പോകൂ, ലങ്കയിൽ കടന്ന് സീതാദേവിയെ കണ്ടെത്തൂ. നിനക്ക് നല്ലത് വരട്ടെ!"
+    },
+    {
+     "who": "hanuman",
+     "text": "നന്ദി ലങ്കിനീ! രാമനാമം ചൊല്ലി ഞാൻ അകത്ത് കടക്കട്ടെ."
+    },
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ ചെറുതായി, ഓരോ കൊട്ടാരത്തിലും വീട്ടിലും സീതാദേവിയെ തിരയാൻ തുടങ്ങി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ബലം",
+    "ഉണ്ടെങ്കിലും",
+    "വിനയം"
+   ],
+   "icon": "🙏",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഹനുമാന് വലിയ ശക്തി ഉണ്ടായിരുന്നു. എന്നിട്ടും ആദ്യം മര്യാദയോടെ ചോദിച്ചു. ശക്തിയുള്ളവർക്കും വിനയം വേണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, അശോകവനത്തിൽ സീതാദേവിയെ കാണുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
