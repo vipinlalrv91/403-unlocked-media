@@ -487,9 +487,11 @@
    "Needs flat induction-base cookware",
    "1600W; check home wiring load"
   ],
-  "pick": false,
+  "pick": true,
   "note": "8 preset Indian menu options. ശ്രദ്ധിക്കൂ: Needs flat induction-base cookware.",
-  "review": "Prestige-ന്റെ Induction Cooktop. പ്രധാന ഗുണങ്ങൾ: 8 preset Indian menu options, Surge protection up to 4KV. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs flat induction-base cookware."
+  "review": "Prestige-ന്റെ Induction Cooktop. പ്രധാന ഗുണങ്ങൾ: 8 preset Indian menu options, Surge protection up to 4KV. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs flat induction-base cookware.",
+  "reel": true,
+  "added": "2026-12-06"
  },
  {
   "n": 23,
@@ -1017,9 +1019,11 @@
    "Body weight only; no body fat",
    "Check battery type before buying"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Step-on auto power on. ശ്രദ്ധിക്കൂ: Body weight only; no body fat.",
-  "review": "HealthSense-ന്റെ Digital Weight Scale. പ്രധാന ഗുണങ്ങൾ: Step-on auto power on, Error indicator for accuracy. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Body weight only; no body fat."
+  "review": "HealthSense-ന്റെ Digital Weight Scale. പ്രധാന ഗുണങ്ങൾ: Step-on auto power on, Error indicator for accuracy. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Body weight only; no body fat.",
+  "reel": true,
+  "added": "2026-12-06"
  },
  {
   "n": 46,
