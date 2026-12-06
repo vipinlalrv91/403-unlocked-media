@@ -1,0 +1,61 @@
+{
+ "title": "weigh-scale",
+ "language": "ml",
+ "label": "WEIGHT എത്ര? ⚖️",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഊഹം വേണ്ട, ശരിക്കുള്ള weight *അറിയണോ*?",
+   "scene": "Question mark display flickers, WEIGHT? sign"
+  },
+  {
+   "id": "b2",
+   "say": "HealthSense-ന്റെ digital weighing *scale*. Bathroom-ലോ bedroom-ലോ വെക്കാം.",
+   "scene": "Glass bathroom scale pops onto floor"
+  },
+  {
+   "id": "b3",
+   "say": "കയറിയാൽ തനിയെ on ആകും. Tempered glass *top*. Accuracy-ക്ക് error indicator-ഉം ഉണ്ട്.",
+   "scene": "Weight block lands, display lights up 62.5; tags"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ body weight മാത്രം, body fat *കാണിക്കില്ല*. Battery type വാങ്ങും മുൻപ് നോക്കൂ.",
+   "scene": "Red BODY WEIGHT ONLY sign"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *45*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #45 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "അറിയണോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "scale",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "കാണിക്കില്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

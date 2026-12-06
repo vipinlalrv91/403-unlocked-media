@@ -1,0 +1,61 @@
+{
+ "title": "induction",
+ "language": "ml",
+ "label": "GAS തീർന്നോ? 🔥",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Gas cylinder *തീർന്നോ*?",
+   "scene": "Red gas cylinder wobbles, GAS OVER? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Prestige-ന്റെ 1600W induction *cooktop*. Gas ഇല്ലാതെ current-ൽ പാചകം.",
+   "scene": "Black induction cooktop pops on table, coil glows"
+  },
+  {
+   "id": "b3",
+   "say": "8 Indian menu preset, പിന്നെ built-in *timer*. 4KV വരെ surge protection-ഉം ഉണ്ട്.",
+   "scene": "Tags 8 INDIAN MENUS and TIMER, pan heats"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ flat-base induction പാത്രം *വേണം*. 1600W ആണ്, wiring load നോക്കൂ.",
+   "scene": "Red FLAT-BASE PAN ONLY and CHECK WIRING signs"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *22*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #22 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തീർന്നോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "cooktop",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "വേണം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
