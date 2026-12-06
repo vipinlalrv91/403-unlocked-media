@@ -1,0 +1,136 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-42",
+ "series": {
+  "day": 42,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: IT",
+ "thumb_text": [
+  "Sectors",
+  "എന്തുകൊണ്ട് വ്യത്യാസം?"
+ ],
+ "title": "Sectors എന്താണ്? 🏦💻 എല്ലാം ഒരുപോലെ നീങ്ങില്ല | Day 42 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 42! ഒരേ തരം business ചെയ്യുന്ന കമ്പനികളുടെ കൂട്ടമാണ് sector: banking, IT, FMCG, pharma, auto. ഓരോ sector-നെയും വ്യത്യസ്ത കാര്യങ്ങൾ ബാധിക്കും. Interest rate മാറിയാൽ banks, dollar-രൂപ നിരക്ക് മാറിയാൽ IT, മഴ കുറഞ്ഞാൽ ഗ്രാമങ്ങളിലെ വാങ്ങൽ. അതുകൊണ്ട് market ഒരു ദിവസം കയറുമ്പോഴും ചില sectors താഴാം.\n\nA sector is a group of companies in the same kind of business: banking, IT, FMCG, pharma, auto. Each reacts to different things, like interest rates for banks, the dollar-rupee rate for IT exporters, and the monsoon for rural demand. That is why some sectors fall even on days the market rises.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #sectors #stockmarket #investing #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "stock market sectors malayalam",
+  "sector analysis malayalam",
+  "nifty sectoral index malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.niftyindices.com/indices/equity/sectoral-indices",
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Sectors* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, നെറ്റ് പ്രോഫിറ്റ്! ഡേ നാൽപ്പത്തിരണ്ട്. മാർക്കറ്റ് കയറുന്ന ദിവസവും ചില ഷെയറുകൾ താഴുന്നത് എന്തുകൊണ്ട്?",
+   "card": {
+    "type": "title",
+    "text": "SECTORS",
+    "sub": "ഒരേ തരം business"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "ഒരേ *business* കൂട്ടം",
+   "say": "ഒരേ തരം ബിസിനസ് ചെയ്യുന്ന കമ്പനികളുടെ കൂട്ടമാണ് സെക്ടർ. ബാങ്കിംഗ്, ഐ ടി, എഫ് എം സി ജി, ഫാർമ, ഓട്ടോ.",
+   "card": {
+    "type": "list",
+    "text": "ചില SECTORS",
+    "items": [
+     "Banking",
+     "IT",
+     "FMCG · Pharma · Auto"
+    ]
+   }
+  },
+  {
+   "tag": "rates",
+   "text": "Banks-ന് *interest rate*",
+   "say": "ഓരോ സെക്ടറിനെയും വേറെ വേറെ കാര്യങ്ങൾ ബാധിക്കും. ഇന്ററസ്റ്റ് റേറ്റ് മാറുമ്പോൾ ബാങ്കുകളെ കൂടുതൽ ബാധിക്കും.",
+   "card": {
+    "type": "big",
+    "value": "Interest rate",
+    "label": "Banks-നെ ബാധിക്കും"
+   }
+  },
+  {
+   "tag": "dollar",
+   "text": "IT-ക്ക് *dollar*",
+   "say": "ഐ ടി കമ്പനികൾ ഒരുപാട് വരുമാനം ഡോളറിൽ ആണ് നേടുന്നത്. അതുകൊണ്ട് ഡോളർ, രൂപ നിരക്ക് അവയെ ബാധിക്കും. മഴ കുറഞ്ഞാൽ ഗ്രാമങ്ങളിലെ വാങ്ങൽ കുറയാം, അത് എഫ് എം സി ജി, ഓട്ടോ എന്നിവയെ ബാധിക്കാം.",
+   "card": {
+    "type": "compare",
+    "text": "എന്ത് ബാധിക്കും?",
+    "lt": "IT",
+    "left": [
+     "Dollar-രൂപ",
+     "നിരക്ക്"
+    ],
+    "rt": "FMCG/Auto",
+    "right": [
+     "മഴ",
+     "ഗ്രാമീണ വാങ്ങൽ"
+    ]
+   }
+  },
+  {
+   "tag": "index",
+   "text": "Sector *index*",
+   "say": "എൻ എസ് ഇ-യിൽ നിഫ്റ്റി ബാങ്ക്, നിഫ്റ്റി ഐ ടി പോലുള്ള സെക്ടർ ഇൻഡെക്സുകൾ ഉണ്ട്. ഓരോ സെക്ടറും എങ്ങനെ നീങ്ങുന്നു എന്ന് അതിൽ നോക്കാം.",
+   "card": {
+    "type": "bars",
+    "text": "ഒരു ദിവസം (ഉദാഹരണം)",
+    "labels": [
+     "Bank",
+     "IT",
+     "FMCG"
+    ],
+    "values": [
+     3,
+     1,
+     2
+    ],
+    "hi": 0
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരേ *കൂട്ടയിൽ* എല്ലാം വേണ്ട",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. എല്ലാ പണവും ഒരേ സെക്ടറിൽ ഇട്ടാൽ, ആ സെക്ടറിന് മോശം സമയം വരുമ്പോൾ മുഴുവൻ ബാധിക്കും. പല സെക്ടറുകളിൽ പരന്നാൽ റിസ്ക് കുറയും.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "ഒരു sector മാത്രം വേണ്ട",
+     "പല sectors",
+     "റിസ്ക് കുറയും"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഡോളറിൽ കൂടുതൽ വരുമാനം നേടുന്ന സെക്ടർ ഏത്? എ, ഐ ടി. ബി, എഫ് എം സി ജി. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Dollar-ൽ വരുമാനം കൂടുതൽ?",
+    "options": [
+     "IT",
+     "FMCG"
+    ]
+   }
+  }
+ ]
+}

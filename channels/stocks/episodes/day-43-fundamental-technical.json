@@ -1,0 +1,126 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-43",
+ "series": {
+  "day": 43,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Fundamental",
+ "thumb_text": [
+  "Fundamental vs",
+  "Technical"
+ ],
+ "title": "Fundamental vs Technical analysis 📊 എന്താണ് വ്യത്യാസം? | Day 43 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 43! Fundamental analysis കമ്പനിയുടെ business, വരുമാനം, ലാഭം, കടം എന്നിവ നോക്കുന്നു. Technical analysis share വിലയുടെ chart, trend, volume എന്നിവ നോക്കുന്നു. രണ്ടും ലാഭം ഉറപ്പ് തരില്ല. 'Chart നോക്കി ഉറപ്പ് ലാഭം' എന്ന് പറയുന്ന tips സൂക്ഷിക്കൂ.\n\nFundamental analysis studies the business: revenue, profit, debt and management. Technical analysis studies price charts, trends and volume. Neither guarantees profit, so be careful with anyone promising sure gains from charts.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #fundamentalanalysis #technicalanalysis #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "fundamental analysis malayalam",
+  "technical analysis malayalam",
+  "fundamental vs technical analysis",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Fundamental *vs* Technical",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഐ ടി! ഡേ നാൽപ്പത്തിമൂന്ന്. ഫണ്ടമെന്റൽ അനാലിസിസും ടെക്നിക്കൽ അനാലിസിസും, എന്താണ് വ്യത്യാസം?",
+   "card": {
+    "type": "title",
+    "text": "2 ANALYSIS",
+    "sub": "Fundamental vs Technical"
+   }
+  },
+  {
+   "tag": "fundamental",
+   "text": "*Business* നോക്കുന്നു",
+   "say": "ഫണ്ടമെന്റൽ അനാലിസിസ് കമ്പനിയുടെ ബിസിനസ് നോക്കുന്നു. വരുമാനം, ലാഭം, കടം, നടത്തുന്നവർ. കമ്പനി നല്ലതാണോ എന്നതാണ് ചോദ്യം.",
+   "card": {
+    "type": "list",
+    "text": "FUNDAMENTAL",
+    "items": [
+     "Revenue · Profit",
+     "കടം",
+     "Management"
+    ]
+   }
+  },
+  {
+   "tag": "technical",
+   "text": "*Chart* നോക്കുന്നു",
+   "say": "ടെക്നിക്കൽ അനാലിസിസ് ഷെയർ വിലയുടെ ചാർട്ട് നോക്കുന്നു. ട്രെൻഡ്, വോളിയം, പഴയ വില നീക്കങ്ങൾ.",
+   "card": {
+    "type": "chart_up",
+    "text": "Price chart",
+    "note": "Illustration only"
+   }
+  },
+  {
+   "tag": "compare",
+   "text": "രണ്ടും *വ്യത്യസ്തം*",
+   "say": "ഫണ്ടമെന്റൽ കമ്പനിയെ നോക്കുന്നു, ടെക്നിക്കൽ വിലയെ നോക്കുന്നു. പലരും ദീർഘകാലത്തേക്ക് ഫണ്ടമെന്റൽ, ചെറിയ കാലത്തേക്ക് ടെക്നിക്കൽ ഉപയോഗിക്കുന്നു.",
+   "card": {
+    "type": "compare",
+    "text": "വ്യത്യാസം",
+    "lt": "Fundamental",
+    "left": [
+     "Business",
+     "ദീർഘകാലം"
+    ],
+    "rt": "Technical",
+    "right": [
+     "Chart",
+     "ചെറിയ കാലം"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*ഉറപ്പ്* ഇല്ല",
+   "say": "ഓർക്കൂ, രണ്ട് രീതിയും ലാഭം ഉറപ്പ് തരില്ല. ചാർട്ട് നോക്കി ഉറപ്പ് ലാഭം എന്ന് പറയുന്ന ടിപ്പുകൾ സൂക്ഷിക്കൂ.",
+   "card": {
+    "type": "big",
+    "value": "NO GUARANTEE",
+    "label": "ഒരു രീതിക്കും ലാഭം ഉറപ്പില്ല"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ആദ്യം *business*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. തുടക്കക്കാർ ആദ്യം ബിസിനസ് മനസ്സിലാക്കൂ. വില ദിവസവും മാറും, പക്ഷേ നല്ല ബിസിനസ് പതിയെ വളരും.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Business പഠിക്കൂ",
+     "ശാന്തമായിരിക്കൂ",
+     "Tips സൂക്ഷിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! കമ്പനിയുടെ ലാഭവും കടവും നോക്കുന്നത് ഏത് അനാലിസിസ്? എ, ഫണ്ടമെന്റൽ. ബി, ടെക്നിക്കൽ. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "ലാഭവും കടവും നോക്കുന്നത്?",
+    "options": [
+     "Fundamental",
+     "Technical"
+    ]
+   }
+  }
+ ]
+}

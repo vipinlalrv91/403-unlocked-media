@@ -44,8 +44,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 39 MYTH vs FACT: "Buy what's in the news"
 - [x] 40 Promoter holding: what it tells you
 - [x] 41 Quarterly results: what to look at
-- [ ] 42 Sectors and why they move differently
-- [ ] 43 Fundamental vs technical analysis
+- [x] 42 Sectors and why they move differently
+- [x] 43 Fundamental vs technical analysis
 - [ ] 44 Building a simple watchlist (no recommendations)
 - [ ] 45 What is a candlestick?
 - [ ] 46 MYTH vs FACT: "Charts can predict the future"
