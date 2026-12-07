@@ -1,0 +1,61 @@
+{
+ "title": "immersion",
+ "language": "ml",
+ "label": "തണുത്ത വെള്ളമോ? 🥶",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "കുളിക്കാൻ ചൂടുവെള്ളം *വേണോ*?",
+   "scene": "Bucket of cold water, blue shiver, HOT WATER? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Bajaj-ന്റെ 1500W immersion water heater *rod*. Install ചെയ്യേണ്ട, bucket-ൽ ഇട്ട് plug ചെയ്താൽ മതി.",
+   "scene": "Rod drops into bucket, element glows, steam"
+  },
+  {
+   "id": "b3",
+   "say": "ISI certified, nickel-plated element. 2 വർഷം *warranty*-യും ഉണ്ട്.",
+   "scene": "Tags ISI CERTIFIED, 2-YR WARRANTY"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ plastic bucket-ൽ മാത്രം, metal bucket *അരുത്*. വെള്ളം തൊടും മുൻപ് switch off ചെയ്യൂ.",
+   "scene": "Red PLASTIC BUCKET ONLY and SWITCH OFF FIRST signs"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *20*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #20 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വേണോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "rod",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "അരുത്",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

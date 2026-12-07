@@ -7,7 +7,7 @@ Regenerate with the prompts in regen_photos.py, CHECK ports/plugs/no text, copy 
 - B002RL8X9U (FIXED 1 Dec: 3D still from reel)
 - B07C5Y29D5 (FIXED 2 Dec: 3D still from reel)
 - B07JKXSJMX
-- B00ABMASXG
+- B00ABMASXG (FIXED 7 Dec: 3D still from reel, heating coil + hook visible)
 - B01F0WCN20 (FIXED 4 Dec: 3D still from reel, B22 pins visible)
 - B0CHJ4BK2C FIXED 6 Dec (3D still from reel)
 - FIXED 2 Dec: kitchen-rack-3tier (img/kitchen-rack-3tier.jpg): 3-tier stainless steel wall-mounted kitchen rack with spice boxes; ask owner for the product's main photo details if unsure

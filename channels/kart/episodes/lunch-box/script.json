@@ -1,0 +1,61 @@
+{
+ "title": "lunch-box",
+ "language": "ml",
+ "label": "LUNCH തണുത്തോ? 🍱",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Office-ൽ ചോറ് *തണുത്തോ*?",
+   "scene": "Cold lunch box, blue frost, COLD LUNCH? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Milton Executive *lunch box*. മൂന്ന് container, insulated bag-ഉം.",
+   "scene": "Bag pops on table, three containers rise out"
+  },
+  {
+   "id": "b3",
+   "say": "രണ്ട് 280ml steel container, ഒരു microwave-safe *oval* box. Spoon-ഉം fork-ഉം ഉണ്ട്.",
+   "scene": "Tags 2 STEEL + 1 OVAL, CUTLERY INCLUDED"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ steel container microwave-ൽ *വെക്കരുത്*. നന്നായി കഴിക്കുന്നവർക്ക് portion ചെറുതാകാം.",
+   "scene": "Red NO STEEL IN MICROWAVE and SMALL PORTIONS signs"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *30*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #30 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തണുത്തോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "lunch",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "വെക്കരുത്",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
