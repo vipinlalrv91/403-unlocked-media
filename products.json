@@ -443,9 +443,11 @@
    "Use only in plastic bucket, never metal",
    "Switch off before touching water"
   ],
-  "pick": false,
+  "pick": true,
   "note": "No installation required. ശ്രദ്ധിക്കൂ: Use only in plastic bucket, never metal.",
-  "review": "Bajaj-ന്റെ 1500W Immersion Rod. പ്രധാന ഗുണങ്ങൾ: No installation required, ISI certified, nickel-plated element. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Use only in plastic bucket, never metal."
+  "review": "Bajaj-ന്റെ 1500W Immersion Rod. പ്രധാന ഗുണങ്ങൾ: No installation required, ISI certified, nickel-plated element. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Use only in plastic bucket, never metal.",
+  "reel": true,
+  "added": "2026-12-07"
  },
  {
   "n": 21,
@@ -675,9 +677,11 @@
    "Steel containers not microwave safe",
    "Small portions for big eaters"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Two 280ml steel round containers. ശ്രദ്ധിക്കൂ: Steel containers not microwave safe.",
-  "review": "Milton-ന്റെ Insulated Lunch Box. പ്രധാന ഗുണങ്ങൾ: Two 280ml steel round containers, One microwave-safe oval container. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Steel containers not microwave safe."
+  "review": "Milton-ന്റെ Insulated Lunch Box. പ്രധാന ഗുണങ്ങൾ: Two 280ml steel round containers, One microwave-safe oval container. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Steel containers not microwave safe.",
+  "reel": true,
+  "added": "2026-12-07"
  },
  {
   "n": 31,
