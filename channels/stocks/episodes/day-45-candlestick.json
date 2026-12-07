@@ -1,0 +1,126 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-45",
+ "series": {
+  "day": 45,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Close > Open",
+ "thumb_text": [
+  "Candlestick",
+  "എന്താണ്?"
+ ],
+ "title": "Candlestick chart എന്താണ്? 🕯️ ഒരു candle-ൽ 4 വില | Day 45 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 45! ഒരു candlestick ഒരു സമയത്തെ നാല് വില കാണിക്കുന്നു: Open, High, Low, Close. Close, open-നെക്കാൾ കൂടുതലാണെങ്കിൽ സാധാരണ പച്ച candle, കുറവാണെങ്കിൽ ചുവപ്പ്. മുകളിലെയും താഴെയുമുള്ള വര (wick) ആ സമയത്തെ ഏറ്റവും കൂടിയതും കുറഞ്ഞതുമായ വില. ഒരു candle നോക്കി ഭാവി പറയാനാവില്ല.\n\nA candlestick shows four prices for one period: open, high, low and close. Usually green when the close is above the open and red when it is below. The thin lines (wicks) mark the high and low. One candle cannot predict the future.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #candlestick #candlestickchart #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "candlestick chart malayalam",
+  "what is candlestick",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Candlestick* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, പഠിക്കാനുള്ള ലിസ്റ്റ്! ഡേ നാൽപ്പത്തിയഞ്ച്. ചാർട്ടിലെ ഈ മെഴുകുതിരികൾ എന്താണ്?",
+   "card": {
+    "type": "title",
+    "text": "CANDLESTICK",
+    "sub": "ഒരു candle-ൽ 4 വില"
+   }
+  },
+  {
+   "tag": "4 prices",
+   "text": "*4* വിലകൾ",
+   "say": "ഒരു കാൻഡിൽ ഒരു സമയത്തെ നാല് വില കാണിക്കുന്നു. ഓപ്പൺ, ഹൈ, ലോ, ക്ലോസ്. ഒരു ദിവസത്തെ കാൻഡിൽ ആണെങ്കിൽ ആ ദിവസത്തെ വില.",
+   "card": {
+    "type": "list",
+    "text": "O H L C",
+    "items": [
+     "Open · തുടക്കം",
+     "High · Low",
+     "Close · അവസാനം"
+    ]
+   }
+  },
+  {
+   "tag": "colour",
+   "text": "*പച്ച*, ചുവപ്പ്",
+   "say": "ക്ലോസ് ഓപ്പണിനെക്കാൾ കൂടുതലാണെങ്കിൽ സാധാരണ പച്ച കാൻഡിൽ. കുറവാണെങ്കിൽ ചുവപ്പ്. ചില ആപ്പുകളിൽ നിറം മാറാം.",
+   "card": {
+    "type": "candles",
+    "text": "Green · Red",
+    "note": "Illustration only"
+   }
+  },
+  {
+   "tag": "wick",
+   "text": "*Wick* എന്നാൽ",
+   "say": "മുകളിലും താഴെയുമുള്ള നേർത്ത വര വിക്ക്. ആ സമയത്തെ ഏറ്റവും കൂടിയ വിലയും കുറഞ്ഞ വിലയും അത് കാണിക്കുന്നു.",
+   "card": {
+    "type": "compare",
+    "text": "Candle",
+    "lt": "Body",
+    "left": [
+     "Open",
+     "Close"
+    ],
+    "rt": "Wick",
+    "right": [
+     "High",
+     "Low"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*ഭാവി* പറയില്ല",
+   "say": "ഓർക്കൂ, കാൻഡിൽ കഴിഞ്ഞ വിലയുടെ ചിത്രം മാത്രം. ഒരു കാൻഡിൽ നോക്കി നാളെ എന്ത് സംഭവിക്കും എന്ന് ഉറപ്പിച്ച് പറയാനാവില്ല.",
+   "card": {
+    "type": "big",
+    "value": "PAST ONLY",
+    "label": "Candle ഭാവി പ്രവചിക്കില്ല"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*വായിക്കാൻ* പഠിക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. കാൻഡിൽ വായിക്കാൻ പഠിക്കുന്നത് നല്ലതാണ്. പക്ഷേ അത് കൊണ്ട് മാത്രം തീരുമാനം എടുക്കരുത്. ബിസിനസ് കൂടി നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Candle വായിക്കൂ",
+     "Business നോക്കൂ",
+     "ശാന്തമായിരിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! പച്ച കാൻഡിൽ സാധാരണ എന്ത് കാണിക്കുന്നു? എ, ക്ലോസ് ഓപ്പണിനെക്കാൾ കൂടുതൽ. ബി, ക്ലോസ് ഓപ്പണിനെക്കാൾ കുറവ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "പച്ച candle എന്നാൽ?",
+    "options": [
+     "Close > Open",
+     "Close < Open"
+    ]
+   }
+  }
+ ]
+}

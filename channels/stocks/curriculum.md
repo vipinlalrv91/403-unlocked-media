@@ -46,8 +46,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 41 Quarterly results: what to look at
 - [x] 42 Sectors and why they move differently
 - [x] 43 Fundamental vs technical analysis
-- [ ] 44 Building a simple watchlist (no recommendations)
-- [ ] 45 What is a candlestick?
+- [x] 44 Building a simple watchlist (no recommendations)
+- [x] 45 What is a candlestick?
 - [ ] 46 MYTH vs FACT: "Charts can predict the future"
 - [ ] 47 Support and resistance
 - [ ] 48 Trend: higher highs, higher lows

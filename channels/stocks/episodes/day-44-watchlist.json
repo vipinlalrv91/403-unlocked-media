@@ -1,0 +1,136 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-44",
+ "series": {
+  "day": 44,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Study list",
+ "thumb_text": [
+  "Watchlist",
+  "എങ്ങനെ?"
+ ],
+ "title": "Watchlist എങ്ങനെ ഉണ്ടാക്കാം? 👀 വാങ്ങാനുള്ള list അല്ല | Day 44 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 44! Watchlist എന്നാൽ പഠിക്കാനും ശ്രദ്ധിക്കാനുമുള്ള കമ്പനികളുടെ list ആണ്, വാങ്ങാനുള്ള list അല്ല. നിങ്ങൾക്ക് മനസ്സിലാകുന്ന business തിരഞ്ഞെടുക്കൂ, എന്തിന് ചേർത്തു എന്ന് എഴുതൂ, ദിവസവും വിലയല്ല, results-ഉം വാർത്തകളും നോക്കൂ. ഇവിടെ ഒരു കമ്പനിയും recommend ചെയ്യുന്നില്ല.\n\nA watchlist is a list of companies to study and follow, not a buy list. Pick businesses you understand, write down why you added each one, and track results and news rather than daily prices. No stocks are recommended here.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #watchlist #stockmarket #investorawareness #stockmarketforbeginners #malayalam #thestoicbull",
+ "tags": [
+  "watchlist malayalam",
+  "how to make stock watchlist",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Watchlist* എങ്ങനെ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഫണ്ടമെന്റൽ! ഡേ നാൽപ്പത്തിനാല്. ഒരു വാച്ച്‌ലിസ്റ്റ് എങ്ങനെ ഉണ്ടാക്കാം?",
+   "card": {
+    "type": "title",
+    "text": "WATCHLIST",
+    "sub": "Simple, no tips"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "പഠിക്കാനുള്ള *list*",
+   "say": "വാച്ച്‌ലിസ്റ്റ് എന്നാൽ നിങ്ങൾ പഠിക്കാനും ശ്രദ്ധിക്കാനും ആഗ്രഹിക്കുന്ന കമ്പനികളുടെ ലിസ്റ്റ്. ഇത് വാങ്ങാനുള്ള ലിസ്റ്റ് അല്ല.",
+   "card": {
+    "type": "compare",
+    "text": "Watchlist",
+    "lt": "ആണ്",
+    "left": [
+     "Study list",
+     "ശ്രദ്ധിക്കാൻ"
+    ],
+    "rt": "അല്ല",
+    "right": [
+     "Buy list",
+     "Tips list"
+    ]
+   }
+  },
+  {
+   "tag": "step 1",
+   "text": "*മനസ്സിലാകുന്ന* business",
+   "say": "ഒന്ന്. നിങ്ങൾക്ക് മനസ്സിലാകുന്ന ബിസിനസ് തിരഞ്ഞെടുക്കൂ. ദിവസവും ഉപയോഗിക്കുന്ന സാധനങ്ങളും സേവനങ്ങളും ഉണ്ടാക്കുന്ന കമ്പനികൾ ഒരു തുടക്കമാണ്.",
+   "card": {
+    "type": "list",
+    "text": "STEP 1",
+    "items": [
+     "അറിയുന്ന business",
+     "ദിവസവും കാണുന്നത്",
+     "5-10 കമ്പനി മതി"
+    ]
+   }
+  },
+  {
+   "tag": "step 2",
+   "text": "*എന്തിന്* എന്ന് എഴുതൂ",
+   "say": "രണ്ട്. ഓരോ കമ്പനിയും എന്തിന് ചേർത്തു എന്ന് ഒരു വരിയിൽ എഴുതൂ. മറ്റൊരാൾ പറഞ്ഞതുകൊണ്ട് എന്നത് കാരണമല്ല.",
+   "card": {
+    "type": "steps",
+    "text": "STEP 2",
+    "items": [
+     "കമ്പനി",
+     "എന്തിന് ചേർത്തു?",
+     "എന്ത് നോക്കും?"
+    ]
+   }
+  },
+  {
+   "tag": "step 3",
+   "text": "*Results* നോക്കൂ",
+   "say": "മൂന്ന്. ദിവസവും വില നോക്കേണ്ട. ക്വാർട്ടർലി റിസൾട്ടും പ്രധാന വാർത്തകളും നോക്കൂ. ബ്രോക്കർ ആപ്പുകളിലും എൻ എസ് ഇ സൈറ്റിലും വാച്ച്‌ലിസ്റ്റ് ഉണ്ടാക്കാം.",
+   "card": {
+    "type": "bars",
+    "text": "ശ്രദ്ധിക്കേണ്ടത്",
+    "labels": [
+     "Results",
+     "News",
+     "Daily price"
+    ],
+    "values": [
+     3,
+     2,
+     1
+    ],
+    "hi": 0
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*ക്ഷമ* വേണം",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. വാച്ച്‌ലിസ്റ്റിൽ ചേർത്തു എന്നത് കൊണ്ട് വാങ്ങണം എന്നില്ല. പഠിക്കൂ, കാത്തിരിക്കൂ, തിരക്ക് വേണ്ട.",
+   "card": {
+    "type": "big",
+    "value": "NO HURRY",
+    "label": "ചേർത്താൽ വാങ്ങണം എന്നില്ല"
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! വാച്ച്‌ലിസ്റ്റ് എന്നാൽ എന്ത്? എ, ഉടനെ വാങ്ങാനുള്ള ലിസ്റ്റ്. ബി, പഠിക്കാനുള്ള ലിസ്റ്റ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Watchlist എന്നാൽ?",
+    "options": [
+     "Buy now list",
+     "Study list"
+    ]
+   }
+  }
+ ]
+}
