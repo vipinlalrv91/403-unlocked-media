@@ -2,6 +2,7 @@
 Sources: ONLY public-domain fables/folk tales (Aesop, Panchatantra, Jataka, Hitopadesha, Tenali Raman/Akbar-Birbal folk tales,
 Kerala folk tales) retold in our own words, or original stories. Never copy a modern book, cartoon, film or another channel's script.
 No violence/scary content, no brand names, no real people. One clear moral per story. Mark done with [x].
+FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel style; first five in order 003, 008, 009, 010, 015 (see DAILY_RUN.md).
 
 - [x] 001 Muyalum Aamayum (Tortoise and the Hare, Aesop) | slow and steady, no pride
 - [x] 002 Daahicha Kaakka (The Thirsty Crow, Aesop) | think, don't give up

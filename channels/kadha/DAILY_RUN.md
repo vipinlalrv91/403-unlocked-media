@@ -100,3 +100,14 @@ two-tone hard-edged light, old-cartoon finish, yellow rounded captions), with th
 - 60-90 s, made for kids, captions in Malayalam (Baloo Chettan 2 font in pipeline/inkcel/fonts).
 - Render memory: one inkcel render at a time (~10 min per 10 s at 1080x1920).
 Before starting the first one, pitch the owner 5 story ideas and wait for a pick.
+
+## SCHEDULE AFTER RAMAYANAM (owner, 7 Dec 2026, latest; overrides the "pitch 5 ideas" line above)
+- 8-15 Dec: 2 Ramayanam episodes a day as now (45-60), 17:00 and 19:30 IST.
+- 16 Dec: Ramayanam 61 (finale) at 17:00; FIRST MORAL STORY at 19:30.
+- From 17 Dec: ONE moral story a day at 19:30 IST. Leave the 17:00 slot empty (no re-uploads of old episodes).
+- Style: inkcel (section above). One inkcel render at a time, never alongside a Kadha or 3D render.
+- Stories: classic public-domain fables from stories.md, retold in our own words with Kerala touches, in this order first:
+  003 Lion and the Mouse, 008 Monkey and the Crocodile, 009 Lion and the clever Rabbit, 010 Talkative Tortoise,
+  015 Woodcutter and the golden axe; then the rest of stories.md in order.
+- Voice: Google voices only (narrator Kore muthashi, each animal its own Google voice); never ElevenLabs.
+- Videos go to channels/kadha/videos/story-NNN-<slug>.mp4 + _thumb.jpg; outbox channel "KADHA", madeForKids true, categoryId 1.
