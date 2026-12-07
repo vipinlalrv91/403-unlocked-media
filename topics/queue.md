@@ -57,3 +57,5 @@
 - [x] whatsapp-silence-unknown-callers | Privacy: WhatsApp silence unknown callers | done 5 Dec
 - [x] meta-ai-whatsapp | AI: Meta AI in WhatsApp (blue circle, @Meta AI in groups) | done 6 Dec
 - [x] play-store-archive-apps | Hidden: Play Store auto-archive apps (keeps data) | done 6 Dec
+- [x] google-ai-mode-malayalam | AI: Google Search AI Mode in Malayalam (Oct 2025) | done 7 Dec
+- [x] android-notification-history | Hidden: Notification history (see dismissed notifications, 24 h) | done 7 Dec

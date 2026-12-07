@@ -1,0 +1,79 @@
+{
+ "title": "Google AI Mode in Malayalam",
+ "language": "ml",
+ "label": "GOOGLE AI MODE 🔍",
+ "style": {
+  "accent": "#4C8DF6"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Google-നോട് ഇനി *മലയാളത്തിൽ* ചോദിക്കാം!",
+   "scene": "Phone spins in, Google search page with Malayalam text"
+  },
+  {
+   "id": "b2",
+   "say": "Search-ൽ *AI Mode* എന്ന ഒരു option ഉണ്ട്.",
+   "scene": "AI Mode chip glows next to search bar"
+  },
+  {
+   "id": "b3",
+   "say": "നീണ്ട ചോദ്യം മലയാളത്തിൽ type ചെയ്യൂ, AI *ഉത്തരം* തരും.",
+   "scene": "Malayalam question typed, answer lines appear"
+  },
+  {
+   "id": "b4",
+   "say": "താഴെ website *links*-ഉം കാണാം, തുറന്ന് ഉറപ്പിക്കാം.",
+   "scene": "Source link cards slide in"
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ AI *തെറ്റാം*. Health, പണം കാര്യങ്ങൾ വേറെ ഉറപ്പാക്കൂ.",
+   "scene": "Warning banner"
+  },
+  {
+   "id": "b6",
+   "say": "Option കാണുന്നില്ലെങ്കിൽ Google app *update* ചെയ്യൂ.",
+   "scene": "Update button fills"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "AI Mode in Malayalam and 6 other Indian languages (Oct 2025)",
+   "url": "https://blog.google/intl/en-in/products/supercharging-search-for-india-new-languages-in-ai-mode-search-live-debuts/"
+  },
+  {
+   "claim": "Search Live in India, AI Mode more languages",
+   "url": "https://techcrunch.com/2025/10/08/googles-search-live-comes-to-india-ai-mode-gets-more-languages/"
+  },
+  {
+   "claim": "AI Mode launched in India",
+   "url": "https://blog.google/intl/en-in/products/google-search-introducing-ai-mode-in-india/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "മലയാളത്തിൽ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "AI",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "തെറ്റാം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

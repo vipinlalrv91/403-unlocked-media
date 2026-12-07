@@ -1,0 +1,79 @@
+{
+ "title": "Android notification history",
+ "language": "ml",
+ "label": "HIDDEN SETTING 🔔",
+ "style": {
+  "accent": "#20C997"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Swipe ചെയ്ത notification *തിരികെ* കിട്ടും!",
+   "scene": "Notification swiped away, then flies back"
+  },
+  {
+   "id": "b2",
+   "say": "Settings തുറക്കൂ, Notifications, പിന്നെ Notification *history*.",
+   "scene": "Settings list, row highlights"
+  },
+  {
+   "id": "b3",
+   "say": "Use notification history *on* ചെയ്യൂ.",
+   "scene": "Toggle flips green"
+  },
+  {
+   "id": "b4",
+   "say": "ഇനി swipe ചെയ്ത് കളഞ്ഞ notification-ഉം ഇവിടെ *കാണാം*.",
+   "scene": "History list fills"
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ on ചെയ്ത *ശേഷം* വന്നവ മാത്രം, അതും 24 മണിക്കൂർ വരെ.",
+   "scene": "Warning: only after on, 24 hours"
+  },
+  {
+   "id": "b6",
+   "say": "Samsung-ൽ ഇത് Advanced settings-ന് *ഉള്ളിൽ* ആണ്.",
+   "scene": "Advanced settings row"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Notification history keeps dismissed notifications, last 24 hours",
+   "url": "https://source.android.com/docs/core/display/notification-history"
+  },
+  {
+   "claim": "Samsung path via Advanced settings",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/how-to-enable-notification-history"
+  },
+  {
+   "claim": "Only logs after enabling",
+   "url": "https://www.tomsguide.com/how-to/how-to-enable-and-see-android-notification-history"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തിരികെ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "on",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ശേഷം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
