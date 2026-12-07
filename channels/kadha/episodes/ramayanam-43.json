@@ -1,0 +1,169 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-43",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "രാമന്റെ മോതിരം"
+ ],
+ "title": "രാമായണം 43 🙏 ഹനുമാൻ രാമന്റെ മോതിരം സീതയ്ക്ക് നൽകുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 43: മരത്തിലിരുന്ന് ഹനുമാൻ മെല്ലെ രാമകഥ പാടി. സീതാദേവി കേട്ടു. ഹനുമാൻ താഴെ ഇറങ്ങി, താൻ രാമന്റെ ദൂതനാണെന്ന് പറഞ്ഞ് രാമന്റെ മോതിരം നൽകി. 💍🙏\n\nRamayanam for kids in Malayalam, part 43: From the tree, Hanuman softly sings the story of Rama. Sita hears him. Hanuman comes down, tells her he is Rama's messenger, and gives her Rama's ring. Sita is filled with hope.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman ring sita",
+  "hanuman meets sita",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "രാമന്റെ മോതിരം",
+   "icon": "💍",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ സീതാദേവിയോട് ആദ്യമായി സംസാരിക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "രാമകഥ പാടുന്നു",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 560,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണൻ പോയപ്പോൾ ഹനുമാൻ ആലോചിച്ചു. പെട്ടെന്ന് മുന്നിൽ ചാടിയാൽ സീതാദേവി പേടിക്കും. അതുകൊണ്ട് ഹനുമാൻ മരത്തിലിരുന്ന് മെല്ലെ രാമന്റെ കഥ പാടി."
+    },
+    {
+     "who": "hanuman",
+     "text": "അയോധ്യയിലെ രാമൻ, ധർമ്മത്തിന്റെ രാജകുമാരൻ. സീതയെ തേടി വാനരന്മാർ നാല് ദിക്കിലും പോയി."
+    },
+    {
+     "who": "sita",
+     "text": "ആരാണ് രാമന്റെ കഥ പാടുന്നത്? ഇത് സത്യമാണോ, അതോ സ്വപ്നമോ?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "ഞാൻ രാമദൂതൻ",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8,
+     "enter": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ മെല്ലെ താഴെ ഇറങ്ങി, കൈകൂപ്പി വണങ്ങി."
+    },
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, പേടിക്കേണ്ട. ഞാൻ ഹനുമാൻ, ശ്രീരാമന്റെ ദൂതൻ. രാമനും ലക്ഷ്മണനും സുഖമായിരിക്കുന്നു. അവർ അമ്മയെ ഓർത്ത് വിഷമിക്കുന്നു."
+    },
+    {
+     "who": "sita",
+     "text": "രാമന്റെ ദൂതനാണെന്ന് ഞാൻ എങ്ങനെ വിശ്വസിക്കും?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "രാമന്റെ മോതിരം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ രാമൻ കൊടുത്തയച്ച മോതിരം സീതാദേവിക്ക് നൽകി. അതിൽ രാമന്റെ പേര് എഴുതിയിരുന്നു."
+    },
+    {
+     "who": "sita",
+     "text": "ഇത് എന്റെ രാമന്റെ മോതിരം തന്നെ! മോനേ ഹനുമാനേ, നീ എനിക്ക് വലിയ സന്തോഷം തന്നു."
+    },
+    {
+     "who": "narrator",
+     "text": "മോതിരം നെഞ്ചോട് ചേർത്ത് സീതാദേവി കരഞ്ഞു. സങ്കടം കൊണ്ടല്ല, സന്തോഷം കൊണ്ട്. ഒരുപാട് നാളുകൾക്ക് ശേഷം സീതയുടെ മനസ്സിൽ പ്രതീക്ഷ വന്നു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ഒരു നല്ല വാക്ക്",
+    "മനസ്സിന്",
+    "വെളിച്ചം"
+   ],
+   "icon": "💍",
+   "mood": "happy",
+   "narration": "മക്കളേ, വിഷമിച്ചിരിക്കുന്നവരോട് സ്നേഹത്തോടെ ഒരു നല്ല വാക്ക് പറഞ്ഞാൽ അവരുടെ മനസ്സിൽ പ്രതീക്ഷയുടെ വെളിച്ചം വരും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, സീതാദേവി ഹനുമാന് ചൂഡാമണി നൽകുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

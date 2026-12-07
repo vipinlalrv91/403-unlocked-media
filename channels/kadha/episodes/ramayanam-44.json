@@ -1,0 +1,165 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-44",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "ചൂഡാമണി"
+ ],
+ "title": "രാമായണം 44 🙏 സീതയുടെ ചൂഡാമണി, ഹനുമാന്റെ വാക്ക് | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 44: ഹനുമാൻ സീതയെ തോളിൽ കയറ്റി കൊണ്ടുപോകാം എന്ന് പറഞ്ഞു. പക്ഷേ രാമൻ തന്നെ വന്ന് രക്ഷിക്കണം എന്ന് സീത പറഞ്ഞു. രാമന് അടയാളമായി സീത തന്റെ ചൂഡാമണി നൽകി. 💎🙏\n\nRamayanam for kids in Malayalam, part 44: Hanuman offers to carry Sita back on his shoulders, growing huge to show he can. Sita says Rama himself must come. She gives Hanuman her hair jewel, the chudamani, as a sign for Rama, and Hanuman promises Rama will come soon.",
+ "tags": [
+  "ramayanam malayalam",
+  "sita chudamani",
+  "hanuman sita message",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ചൂഡാമണി",
+   "icon": "💎",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് സീതാദേവി രാമന് ഒരു അടയാളം കൊടുത്തയക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "എന്റെ കൂടെ വരൂ",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, എന്റെ തോളിൽ ഇരിക്കൂ. ഞാൻ കടൽ കടന്ന് അമ്മയെ ഇപ്പോൾ തന്നെ രാമന്റെ അടുത്ത് എത്തിക്കാം."
+    },
+    {
+     "who": "sita",
+     "text": "മോനേ, നീ ഇത്ര ചെറുതല്ലേ? എങ്ങനെ എന്നെ ചുമക്കും?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "ഹനുമാന്റെ ശക്തി",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.26,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 900,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.7,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ ഹനുമാൻ ഒരു വലിയ മലപോലെ വളർന്നു! സീതാദേവി അത്ഭുതപ്പെട്ടു."
+    },
+    {
+     "who": "sita",
+     "text": "നിന്റെ ശക്തി ഞാൻ കണ്ടു, മോനേ. പക്ഷേ ഞാൻ വരില്ല. രാമൻ തന്നെ വന്ന് രാവണനെ തോൽപ്പിച്ച് എന്നെ കൊണ്ടുപോകണം. അതാണ് ശരി."
+    },
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ വീണ്ടും ചെറുതായി, സീതയുടെ വാക്ക് സമ്മതിച്ചു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "ചൂഡാമണി",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സീതാദേവി മുടിയിൽ നിന്ന് തിളങ്ങുന്ന ചൂഡാമണി എടുത്ത് ഹനുമാന്റെ കയ്യിൽ കൊടുത്തു."
+    },
+    {
+     "who": "sita",
+     "text": "ഇത് രാമന് കൊടുക്കൂ. ഇത് കണ്ടാൽ രാമന് മനസ്സിലാകും. വേഗം വരണം എന്ന് പറയൂ."
+    },
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, വിഷമിക്കേണ്ട. രാമൻ വലിയ വാനരസേനയുമായി ഉടൻ വരും. ഇത് ഹനുമാന്റെ വാക്കാണ്!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ശരിയായ വഴി",
+    "തിരഞ്ഞെടുക്കാൻ",
+    "ധൈര്യം"
+   ],
+   "icon": "💎",
+   "mood": "happy",
+   "narration": "മക്കളേ, എളുപ്പ വഴിയെക്കാൾ ശരിയായ വഴി തിരഞ്ഞെടുക്കാൻ ധൈര്യം വേണം. സീതാദേവി അത് കാണിച്ചു തന്നു."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാനെ രാവണന്റെ സഭയിൽ കൊണ്ടുവരുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
