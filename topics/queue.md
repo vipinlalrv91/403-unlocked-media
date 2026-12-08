@@ -59,3 +59,5 @@
 - [x] play-store-archive-apps | Hidden: Play Store auto-archive apps (keeps data) | done 6 Dec
 - [x] google-ai-mode-malayalam | AI: Google Search AI Mode in Malayalam (Oct 2025) | done 7 Dec
 - [x] android-notification-history | Hidden: Notification history (see dismissed notifications, 24 h) | done 7 Dec
+- [x] google-lens-copy-text | AI: Google Lens copy / listen to text from paper | done 8 Dec
+- [x] android-emergency-medical-info | Hidden: Emergency medical info + contacts on lock screen | done 8 Dec

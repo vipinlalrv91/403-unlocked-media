@@ -1,0 +1,75 @@
+{
+ "title": "Android emergency medical info on lock screen",
+ "language": "ml",
+ "label": "HIDDEN SETTING 🆘",
+ "style": {
+  "accent": "#e5484d"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Accident പറ്റിയാൽ ഈ setting *സഹായിക്കും*!",
+   "scene": "Locked phone, red Emergency button glows"
+  },
+  {
+   "id": "b2",
+   "say": "Settings തുറക്കൂ, *Safety and emergency*.",
+   "scene": "Settings list, row highlights"
+  },
+  {
+   "id": "b3",
+   "say": "Medical information-ൽ blood group, *allergy*, മരുന്നുകൾ ചേർക്കൂ.",
+   "scene": "Form fills"
+  },
+  {
+   "id": "b4",
+   "say": "Emergency contacts-ൽ വീട്ടുകാരുടെ *നമ്പർ* ചേർക്കൂ.",
+   "scene": "Contacts list fills"
+  },
+  {
+   "id": "b5",
+   "say": "Lock screen-ൽ *കാണിക്കാനുള്ള* option on ചെയ്യൂ.",
+   "scene": "Toggle flips"
+  },
+  {
+   "id": "b6",
+   "say": "Lock ആണെങ്കിലും ആർക്കും *കാണാം*, അതുകൊണ്ട് വേണ്ടത് മാത്രം ചേർക്കൂ.",
+   "scene": "Lock screen -> Emergency info card, warning"
+  },
+  {
+   "id": "b7",
+   "say": "വീട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Lock screen emergency info visible to anyone; turn off in Safety app",
+   "url": "https://support.google.com/android/answer/9319337"
+  },
+  {
+   "claim": "Settings > Safety & emergency > Medical info, Show when locked",
+   "url": "https://www.androidcentral.com/how-add-emergency-information-your-android-phone"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "സഹായിക്കും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കാണിക്കാനുള്ള",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "കാണാം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

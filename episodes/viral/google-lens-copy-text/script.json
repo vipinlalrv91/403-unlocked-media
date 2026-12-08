@@ -1,0 +1,24 @@
+{
+ "title": "Google Lens copy and listen text",
+ "language": "ml",
+ "label": "AI TOOL ✨",
+ "style": {"accent": "#4C8DF6"},
+ "beats": [
+  {"id": "b1", "say": "പേപ്പറിലെ എഴുത്ത് phone-ൽ *copy* ചെയ്യാം!", "scene": "Paper note, highlight sweeps over text"},
+  {"id": "b2", "say": "Google app-ൽ camera icon, അതായത് *Lens* തുറക്കൂ.", "scene": "Search bar, Lens icon pulses"},
+  {"id": "b3", "say": "എഴുത്തിന് നേരെ പിടിച്ച് *Text* തിരഞ്ഞെടുക്കൂ.", "scene": "Camera view of paper, Text chip selected"},
+  {"id": "b4", "say": "Select ചെയ്ത് *Copy* അമർത്തൂ, എവിടെയും paste ചെയ്യാം.", "scene": "Text selected, Copy button"},
+  {"id": "b5", "say": "*Listen* അമർത്തിയാൽ ഉറക്കെ വായിച്ചും തരും.", "scene": "Speaker waves"},
+  {"id": "b6", "say": "കൈയക്ഷരം ചിലപ്പോൾ *തെറ്റാം*, paste ചെയ്ത ശേഷം ഒന്ന് നോക്കൂ.", "scene": "Warning card"},
+  {"id": "b7", "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "scene": "Checkmark pops"}
+ ],
+ "sources": [
+  {"claim": "Select text in Lens: Copy, Listen, Translate, Search", "url": "https://support.google.com/websearch/answer/14516623"},
+  {"claim": "Listen and Copy to computer", "url": "https://blog.google/products/google-lens/new-google-lens-features-help-you-be-more-productive-home/"}
+ ],
+ "sfx": [
+  {"beat": "b1", "word": "copy", "kind": "pop", "db": -12},
+  {"beat": "b4", "word": "Copy", "kind": "pop", "db": -12},
+  {"beat": "b6", "word": "തെറ്റാം", "kind": "tick", "db": -12}
+ ]
+}
