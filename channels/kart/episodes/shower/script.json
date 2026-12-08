@@ -1,0 +1,61 @@
+{
+ "title": "shower",
+ "language": "ml",
+ "label": "Shower-ൽ വെള്ളം നൂല് പോലെയോ? 🚿",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Shower-ൽ വെള്ളം നൂല് പോലെ *വീഴുന്നുണ്ടോ*?",
+   "scene": "Old shower thin trickle, BORING SHOWER? sign"
+  },
+  {
+   "id": "b2",
+   "say": "ALTON-ന്റെ 4-inch rain shower. മഴ പോലെ *വെള്ളം* വീഴും.",
+   "scene": "Chrome rain head, many drops fall"
+  },
+  {
+   "id": "b3",
+   "say": "Multi-layer chrome finish, ഭാരം കുറഞ്ഞ ABS *body*.",
+   "scene": "Tags CHROME FINISH, LIGHT ABS BODY"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ shower head മാത്രം, arm ഉണ്ടോ എന്ന് *നോക്കൂ*. 4 ഇഞ്ച് ആയതിനാൽ വെള്ളം വീഴുന്ന വട്ടവും ചെറുതാണ്.",
+   "scene": "Red HEAD ONLY, CHECK ARM signs"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *40*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #40 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വീഴുന്നുണ്ടോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "വെള്ളം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "നോക്കൂ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

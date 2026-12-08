@@ -1,0 +1,61 @@
+{
+ "title": "mixer",
+ "language": "ml",
+ "label": "ചമ്മന്തി അരയ്ക്കാൻ മടിയോ? 🥥",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ചമ്മന്തി അരയ്ക്കാൻ *മടിയോ*?",
+   "scene": "Coconut pieces and chillies, GRINDING? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Bajaj-ന്റെ Rex 500W mixer grinder. മൂന്ന് steel *jar*-ഉം കൂടെ.",
+   "scene": "Mixer base drops, jar spins, two more jars pop"
+  },
+  {
+   "id": "b3",
+   "say": "1.2, 0.8, 0.3 ലിറ്റർ jar-കൾ. Motor-ന് ഒരു വർഷം *warranty*.",
+   "scene": "Tags 3 JAR SIZES, 1-YR MOTOR WARRANTY"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ 500W ആണ്, കട്ടിയുള്ളത് അരയ്ക്കാൻ കൂടുതൽ *സമയം* എടുക്കാം.",
+   "scene": "Red 500W sign, TAKES LONGER"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *16*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #16 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "മടിയോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "jar",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "സമയം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
