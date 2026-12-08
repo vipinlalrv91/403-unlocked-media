@@ -48,7 +48,7 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 43 Fundamental vs technical analysis
 - [x] 44 Building a simple watchlist (no recommendations)
 - [x] 45 What is a candlestick?
-- [ ] 46 MYTH vs FACT: "Charts can predict the future"
+- [x] 46 MYTH vs FACT: "Charts can predict the future"
 - [ ] 47 Support and resistance
 - [ ] 48 Trend: higher highs, higher lows
 - [ ] 49 Volume: why it matters

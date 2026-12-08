@@ -1,0 +1,122 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-47",
+ "series": {
+  "day": 47,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Support",
+ "thumb_text": [
+  "Support",
+  "Resistance"
+ ],
+ "title": "Support & Resistance എന്താണ്? 📊 തറയും മേൽക്കൂരയും | Day 47 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 47! Support: വില പലതവണ താഴേക്ക് വന്ന് നിന്ന് തിരിച്ചു കയറിയ നില, ഒരു തറ പോലെ. Resistance: വില പലതവണ മുകളിലേക്ക് പോയി തിരിച്ചു വന്ന നില, ഒരു മേൽക്കൂര പോലെ. ഇവ കൃത്യമായ വരകളല്ല, ഒരു ഏരിയ ആണ്. ഇവ എപ്പോൾ വേണമെങ്കിലും തകരാം.\n\nSupport is a price area where a falling price has stopped and bounced several times, like a floor. Resistance is an area where a rising price has stopped and turned back, like a ceiling. They are zones, not exact lines, and they can break at any time.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #supportandresistance #technicalanalysis #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "support and resistance malayalam",
+  "what is support resistance",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Support* & Resistance",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, തെറ്റ്! ഡേ നാൽപ്പത്തിയേഴ്. ചാർട്ടിലെ തറയും മേൽക്കൂരയും എന്താണ്?",
+   "card": {
+    "type": "title",
+    "text": "SUPPORT & RESISTANCE",
+    "sub": "തറയും മേൽക്കൂരയും"
+   }
+  },
+  {
+   "tag": "support",
+   "text": "*Support* = തറ",
+   "say": "വില പലതവണ താഴേക്ക് വന്ന്, ഒരേ നിലയിൽ നിന്ന് തിരിച്ചു കയറിയാൽ, ആ നിലയെ സപ്പോർട്ട് എന്ന് പറയും. ഒരു തറ പോലെ.",
+   "card": {
+    "type": "big",
+    "value": "SUPPORT",
+    "label": "വില നിന്ന തറ"
+   }
+  },
+  {
+   "tag": "resistance",
+   "text": "*Resistance* = മേൽക്കൂര",
+   "say": "വില പലതവണ മുകളിലേക്ക് പോയി, ഒരേ നിലയിൽ തട്ടി തിരിച്ചു വന്നാൽ, അത് റെസിസ്റ്റൻസ്. ഒരു മേൽക്കൂര പോലെ.",
+   "card": {
+    "type": "big",
+    "value": "RESISTANCE",
+    "label": "വില തട്ടിയ മേൽക്കൂര"
+   }
+  },
+  {
+   "tag": "compare",
+   "text": "രണ്ടും *ഒരുമിച്ച്*",
+   "say": "ചുരുക്കത്തിൽ, സപ്പോർട്ട് താഴെ, വാങ്ങുന്നവർ കൂടുന്ന ഇടം. റെസിസ്റ്റൻസ് മുകളിൽ, വിൽക്കുന്നവർ കൂടുന്ന ഇടം.",
+   "card": {
+    "type": "compare",
+    "text": "S & R",
+    "lt": "Support",
+    "left": [
+     "താഴെ",
+     "വാങ്ങൽ കൂടും"
+    ],
+    "rt": "Resistance",
+    "right": [
+     "മുകളിൽ",
+     "വിൽപ്പന കൂടും"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*തകരാം*",
+   "say": "പക്ഷേ ഓർക്കൂ, ഇവ കൃത്യമായ വരകളല്ല, ഒരു ഏരിയ ആണ്. വാർത്ത വന്നാൽ ഏത് സപ്പോർട്ടും തകരാം.",
+   "card": {
+    "type": "big",
+    "value": "ZONE",
+    "label": "വരയല്ല, ഏരിയ · തകരാം"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*ഉറപ്പല്ല*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. സപ്പോർട്ട് കണ്ടു എന്ന് കരുതി ഉറപ്പായി വാങ്ങരുത്. നഷ്ടം എത്ര വരെ സഹിക്കാം എന്ന് ആദ്യം തീരുമാനിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "S&R ഒരു സൂചന",
+     "Risk ആദ്യം",
+     "ശാന്തമായിരിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! വില പലതവണ താഴേക്ക് വന്ന് നിന്ന നിലയ്ക്ക് എന്ത് പറയും? എ, സപ്പോർട്ട്. ബി, റെസിസ്റ്റൻസ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "താഴെ വില നിന്ന നില?",
+    "options": [
+     "Support",
+     "Resistance"
+    ]
+   }
+  }
+ ]
+}

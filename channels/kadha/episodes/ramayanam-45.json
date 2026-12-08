@@ -1,0 +1,160 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-45",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "രാവണസഭയിൽ"
+ ],
+ "title": "രാമായണം 45 🙏 ഹനുമാൻ രാവണന്റെ സഭയിൽ! | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 45: രാവണനെ കാണാൻ ഹനുമാൻ സ്വയം പിടികൊടുത്തു. രാവണന്റെ സഭയിൽ ഹനുമാൻ ധൈര്യത്തോടെ രാമന്റെ സന്ദേശം പറഞ്ഞു. ദൂതനെ കൊല്ലരുത് എന്ന് വിഭീഷണൻ പറഞ്ഞു. 🐒👑\n\nRamayanam for kids in Malayalam, part 45: Hanuman lets himself be captured so he can meet Ravana. In Ravana's court he bravely gives Rama's message: return Sita. Ravana is furious, but his good brother Vibhishana says a messenger must never be killed, so Ravana orders Hanuman's tail to be set on fire instead.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman ravana court",
+  "hanuman ravana sabha",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "രാവണസഭയിൽ",
+   "icon": "👑",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ രാവണന്റെ മുന്നിൽ നിൽക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "സ്വയം പിടികൊടുത്തു",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സീതയോട് യാത്ര പറഞ്ഞ ഹനുമാൻ ചിന്തിച്ചു: രാവണനെ ഒന്ന് നേരിട്ട് കാണണം."
+    },
+    {
+     "who": "narrator",
+     "text": "രാവണന്റെ മകൻ ഇന്ദ്രജിത്ത് വന്ന് ഹനുമാനെ കെട്ടി. ഹനുമാൻ ചിരിച്ചു, സ്വയം പിടികൊടുത്തു!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "രാവണന്റെ സഭ",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "ravana",
+     "h": 760,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "ravana",
+     "text": "ആരാണ് നീ? എന്തിനാണ് എന്റെ ലങ്കയിൽ വന്നത്?"
+    },
+    {
+     "who": "hanuman",
+     "text": "ഞാൻ ശ്രീരാമന്റെ ദൂതനായ ഹനുമാൻ. സീതാദേവിയെ ഉടനെ തിരിച്ചു കൊടുക്കൂ. അതാണ് അങ്ങേക്ക് നല്ലത്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "ദൂതനെ കൊല്ലരുത്",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "ravana",
+     "h": 760,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.22,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 680,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.52,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.8,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "ravana",
+     "text": "എന്നോട് ഇങ്ങനെ പറയാൻ ധൈര്യമോ? ഈ കുരങ്ങനെ ശിക്ഷിക്കൂ!"
+    },
+    {
+     "who": "vibhishana",
+     "text": "ജ്യേഷ്ഠാ, അരുത്! ദൂതനെ കൊല്ലുന്നത് ധർമ്മമല്ല."
+    },
+    {
+     "who": "ravana",
+     "text": "ശരി. എന്നാൽ ഇവന്റെ വാലിൽ തീ കൊളുത്തൂ!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ഭയമില്ലാതെ",
+    "സത്യം",
+    "പറയൂ"
+   ],
+   "icon": "👑",
+   "mood": "happy",
+   "narration": "മക്കളേ, വലിയവരുടെ മുന്നിലും ഭയമില്ലാതെ സത്യം പറയാൻ ധൈര്യം വേണം. ഹനുമാൻ അത് കാണിച്ചു തന്നു."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാന്റെ വാലിലെ തീ എന്ത് ചെയ്യും? കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

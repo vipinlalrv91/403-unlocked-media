@@ -1,0 +1,159 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-46",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "ലങ്കാദഹനം"
+ ],
+ "title": "രാമായണം 46 🔥 ലങ്കാദഹനം! ഹനുമാന്റെ വാലിലെ തീ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 46: ഹനുമാന്റെ വാലിൽ തീ കൊളുത്തി. സീതാദേവി അഗ്നിദേവനോട് പ്രാർത്ഥിച്ചു, തീ ഹനുമാനെ പൊള്ളിച്ചില്ല! ഹനുമാൻ ലങ്കയിലെ മേൽക്കൂരകളിലൂടെ ചാടി. പിന്നെ കടലിൽ വാൽ കെടുത്തി, സീത സുരക്ഷിതയാണെന്ന് ഉറപ്പാക്കി. 🔥🐒\n\nRamayanam for kids in Malayalam, part 46: Ravana's guards set Hanuman's tail on fire. Sita prays to Agni, the fire god, so the flames do not hurt Hanuman. Hanuman leaps across the rooftops of Lanka, the fire spreads to the golden city, then he cools his tail in the ocean and checks that Sita is safe.",
+ "tags": [
+  "ramayanam malayalam",
+  "lanka dahanam",
+  "hanuman burns lanka",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ലങ്കാദഹനം",
+   "icon": "🔥",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാന്റെ വാലിലെ തീയുടെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "വാലിൽ തീ",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണന്റെ ഭടന്മാർ ഹനുമാന്റെ വാലിൽ തുണി ചുറ്റി, എണ്ണ ഒഴിച്ച്, തീ കൊളുത്തി."
+    },
+    {
+     "who": "hanuman",
+     "text": "ഹഹ! ഈ തീ എനിക്ക് ഒരു വിളക്കാണ്!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "സീതയുടെ പ്രാർത്ഥന",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഇത് അറിഞ്ഞ സീതാദേവി കൈ കൂപ്പി പ്രാർത്ഥിച്ചു."
+    },
+    {
+     "who": "sita",
+     "text": "അഗ്നിദേവാ, ഹനുമാനെ പൊള്ളിക്കരുതേ. അവനോട് തണുപ്പായിരിക്കണേ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ലങ്കാദഹനം",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അത്ഭുതം! തീ ഹനുമാനെ പൊള്ളിച്ചില്ല. ഹനുമാൻ ചെറുതായി കെട്ടഴിച്ച് മേൽക്കൂരകളിലൂടെ ചാടി."
+    },
+    {
+     "who": "narrator",
+     "text": "വാലിലെ തീ പടർന്ന് രാവണന്റെ സ്വർണ്ണ ലങ്ക മുഴുവൻ കത്തി. രാവണന്റെ അഹങ്കാരത്തിനുള്ള മുന്നറിയിപ്പ്!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "സീത സുരക്ഷിത",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 680,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ കടലിൽ മുക്കി വാലിലെ തീ കെടുത്തി."
+    },
+    {
+     "who": "hanuman",
+     "text": "അയ്യോ, സീതാമ്മ! ഞാൻ ഓടിപ്പോയി നോക്കട്ടെ. ഹാവൂ, അമ്മ സുരക്ഷിതയാണ്!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നന്മയെ",
+    "ഒരു തീയും",
+    "തൊടില്ല"
+   ],
+   "icon": "🔥",
+   "mood": "happy",
+   "narration": "മക്കളേ, നല്ല മനസ്സോടെ പ്രവർത്തിക്കുന്നവരെ ദൈവം കാക്കും. സീതയുടെ പ്രാർത്ഥന ഹനുമാനെ കാത്തു."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാൻ രാമന്റെ അടുത്ത് മടങ്ങിയെത്തുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

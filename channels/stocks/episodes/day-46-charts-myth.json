@@ -1,0 +1,126 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-46",
+ "series": {
+  "day": 46,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: തെറ്റ്",
+ "thumb_text": [
+  "Chart ഭാവി",
+  "പറയുമോ?"
+ ],
+ "title": "Chart നോക്കി ഭാവി പറയാമോ? 📉 MYTH vs FACT | Day 46 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 46! MYTH: chart നോക്കിയാൽ നാളത്തെ വില ഉറപ്പായി അറിയാം. FACT: chart കഴിഞ്ഞ വിലയുടെ ചിത്രം മാത്രം. Pattern-കൾ സാധ്യത മാത്രം കാണിക്കും, ഉറപ്പ് ഇല്ല. വാർത്ത, result, market മൂഡ് എല്ലാം വില മാറ്റും. \"100% ഉറപ്പ്\" എന്ന് പറയുന്ന chart tip-കൾ സൂക്ഷിക്കൂ.\n\nMYTH: charts can predict tomorrow's price. FACT: a chart is a picture of past prices. Patterns show possibilities, never certainty; news, results and market mood can change prices any time. Be careful with anyone promising \"sure-shot\" chart tips.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #mythvsfact #technicalanalysis #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "charts predict future malayalam",
+  "technical analysis myth",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Chart *ഭാവി* പറയുമോ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ക്ലോസ് ഓപ്പണിനെക്കാൾ കൂടുതൽ! ഡേ നാൽപ്പത്തിയാറ്. ചാർട്ട് നോക്കിയാൽ നാളത്തെ വില അറിയാമോ?",
+   "card": {
+    "type": "title",
+    "text": "MYTH vs FACT",
+    "sub": "Chart ഭാവി പറയുമോ?"
+   }
+  },
+  {
+   "tag": "myth",
+   "text": "*MYTH*",
+   "say": "പലരും പറയും, ചാർട്ട് പഠിച്ചാൽ നാളെ വില കൂടുമോ കുറയുമോ എന്ന് ഉറപ്പായി അറിയാം എന്ന്.",
+   "card": {
+    "type": "big",
+    "value": "MYTH",
+    "label": "Chart = ഉറപ്പുള്ള ഭാവി"
+   }
+  },
+  {
+   "tag": "fact",
+   "text": "*FACT*",
+   "say": "സത്യം ഇതാണ്. ചാർട്ട് കഴിഞ്ഞ വിലയുടെ ചിത്രം മാത്രം. പാറ്റേണുകൾ സാധ്യത കാണിക്കും, ഉറപ്പ് തരില്ല.",
+   "card": {
+    "type": "compare",
+    "text": "Chart",
+    "lt": "കാണിക്കും",
+    "left": [
+     "കഴിഞ്ഞ വില",
+     "സാധ്യത"
+    ],
+    "rt": "കാണിക്കില്ല",
+    "right": [
+     "ഉറപ്പ്",
+     "നാളത്തെ വില"
+    ]
+   }
+  },
+  {
+   "tag": "why",
+   "text": "എന്തുകൊണ്ട്?",
+   "say": "കാരണം, വാർത്ത, കമ്പനിയുടെ റിസൾട്ട്, മാർക്കറ്റിന്റെ മൂഡ്, ഇവയെല്ലാം ഏത് നിമിഷവും വില മാറ്റാം.",
+   "card": {
+    "type": "list",
+    "text": "വില മാറ്റുന്നവ",
+    "items": [
+     "വാർത്ത",
+     "Company result",
+     "Market മൂഡ്"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*100%* ഉറപ്പ്?",
+   "say": "അതുകൊണ്ട്, നൂറ് ശതമാനം ഉറപ്പ് എന്ന് പറയുന്ന ചാർട്ട് ടിപ്പുകൾ സൂക്ഷിക്കൂ. അങ്ങനെ ഒരു ഉറപ്പ് ആർക്കും തരാനാവില്ല.",
+   "card": {
+    "type": "big",
+    "value": "NO 100%",
+    "label": "ഉറപ്പ് ടിപ്പുകൾ സൂക്ഷിക്കൂ"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*ഉപകരണം* മാത്രം",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ചാർട്ട് ഒരു ഉപകരണം മാത്രം, മാന്ത്രിക പന്തല്ല. റിസ്ക് എത്ര എന്ന് ആദ്യം തീരുമാനിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Chart ഒരു tool",
+     "Risk ആദ്യം",
+     "ശാന്തമായിരിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ചാർട്ട് നോക്കിയാൽ നാളത്തെ വില ഉറപ്പായി അറിയാം. എ, ശരി. ബി, തെറ്റ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Chart നാളത്തെ വില ഉറപ്പ് പറയുമോ?",
+    "options": [
+     "ശരി",
+     "തെറ്റ്"
+    ]
+   }
+  }
+ ]
+}
