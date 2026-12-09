@@ -555,10 +555,33 @@ def el_remaining():
 def _to44(src, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", out], check=True)
 
+# owner, 9 Dec 2026: ElevenLabs free plan cannot use library voices via API -> map each to a free premade voice.
+# Set EL_LIBRARY=1 after upgrading to a paid plan to use the original library voices again.
+FREE_EL = {
+    "n4fEDQwxuAjplyp0aJy4": "XrExE9yKIg1WjnnlVkGX",  # Kadha narrator -> Matilda
+    "r5NKPDP5GRBdMttFWA9M": "cjVigY5qzO86Huf0OWal",  # Rama -> Eric
+    "TyWXr0PTH6rgkJ5wKSZe": "IKne3meq5aSn9XLyUdCD",  # Lakshmana -> Charlie
+    "fpXGADUIVjOYytG3VbqW": "bIHbv24MWmeRgasZH58o",  # Bharata / Sugriva / Angada -> Will
+    "AA6iXlJYcLQWoTQnJw8E": "cgSgspJ2msm6clMCkdW9",  # Sita -> Jessica
+    "OVkoEbwxsYHiSRMFV9t3": "pFZP5JQG7iQjIQuC4Bku",  # Kausalya / Anasuya -> Lily
+    "896Jb7AxcYyesi7deFZe": "FGY2WhTYpPnrIDTdsKH5",  # Kaikeyi -> Laura
+    "QddF6FE7j4ZjMcrHQ2BK": "Xb7hH8MSUJpSbSDYk0k2",  # Sumitra -> Alice
+    "Eclv6jJwMbGUhEki9Bro": "JBFqnCBsd6RMkjVDRZzb",  # Dasharatha / Janaka -> George
+    "F6apuaOciIF8axVr21FB": "pqHfZKP75CvOlQylNhV4",  # sages / Jambavan -> Bill
+    "Mz4GsCKSPU4BZl2sMASU": "SOYHLrjzK2X1ezoPC6cr",  # Hanuman / Guha -> Harry
+    "Unkn6jPAqw7ltVslVduh": "pNInz6obpgDQGcFmaJgB",  # Ravana -> Adam
+    "mfYIRn19ZObJ2p1vIQ4U": "nPczCjzI2devNBz1zQrb",  # Vibhishana -> Brian
+    "ZDJM0nlhLoAeknyir3H0": "CwhRBWXzGAHq8TQ4Fs17",  # Jatayu -> Roger
+    "OPggdAvz9vtogYnK5Ge4": "EXAVITQu4vr4xnSDxMaL",  # Ahalya -> Sarah
+    "8VTILyp3oibFrXwPpZJQ": "hpp4J3VqNfWAUOO0d1Us",  # Manthara -> Bella
+}
+
 def tts_eleven(textline, out, voice=None):
+    voice = voice or VOICE
+    if os.environ.get("EL_LIBRARY") != "1": voice = FREE_EL.get(voice, voice)
     body = {"text": textline, "model_id": MODEL, "language_code": "ml",
             "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}
-    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice or VOICE}?output_format=mp3_44100_128",
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
                                  data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"})
     import time
