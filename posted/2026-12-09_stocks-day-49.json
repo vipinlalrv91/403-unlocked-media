@@ -17,5 +17,19 @@
  "categoryId": "27",
  "madeForKids": false,
  "privacy": "public",
- "kick": "2026-12-09T12:33:37Z"
+ "kick": "2026-12-09T12:33:37Z",
+ "result": {
+  "posted_at": "2026-12-09T12:36:23.789184+00:00",
+  "instagram": {
+   "id": "18125123521955169",
+   "url": "https://www.instagram.com/reel/DgumAUXM-VE/"
+  },
+  "youtube": {
+   "id": "932g1FEoAzg",
+   "url": "https://www.youtube.com/shorts/932g1FEoAzg",
+   "privacy": "public",
+   "channel_id": "UCtMTEJfHGHxEeWn1rToKygA",
+   "thumbnail": "set"
+  }
+ }
 }
