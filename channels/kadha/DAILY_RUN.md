@@ -111,3 +111,9 @@ Before starting the first one, pitch the owner 5 story ideas and wait for a pick
   015 Woodcutter and the golden axe; then the rest of stories.md in order.
 - Voice: Google voices only (narrator Kore muthashi, each animal its own Google voice); never ElevenLabs.
 - Videos go to channels/kadha/videos/story-NNN-<slug>.mp4 + _thumb.jpg; outbox channel "KADHA", madeForKids true, categoryId 1.
+
+## VOICE (owner, 9 Dec 2026)
+Kadha now uses ElevenLabs (TTS_ENGINE=elevenlabs). The account is on the FREE plan, which cannot use library voices
+through the API, so pipeline/make_short.py maps every voices.json id to a free premade voice (FREE_EL; narrator = Matilda).
+After an upgrade to a paid plan, run with EL_LIBRARY=1 to use the original library voices (narrator Solly Rajan).
+Free plan: add "🎙️ Voices: ElevenLabs (elevenlabs.io)" to every caption.

@@ -16,7 +16,7 @@ Every day:
    "Link bio-യിൽ, product number <n>. Malayalikart follow ചെയ്യൂ!" Last scene: LINKS IN BIO #<n> + "#ad · Amazon affiliate".
    Build the product from simple shapes in the right colours (see its "look"); no logos, no fake text on it.
    Check stills (signs fully inside the frame, nothing under the caption), voice:
-   TTS_ENGINE=google VOICE_CHANNEL=kart python3 pipeline/beat_voice.py <proj> none ; viral-voice voice.py --engine file ;
+   VOICE_CHANNEL=kart python3 pipeline/beat_voice.py <proj> iP95p4xoKVk53GoZ742B   (owner 9 Dec 2026: ElevenLabs free premade voice "Chris"; falls back to Google Achird, then Edge) ; viral-voice voice.py --engine file ;
    finish.py ; viral-check must pass. Render the two reels ONE AFTER ANOTHER (memory) and not while Kadha renders.
 4. Save channels/kart/videos/<date>_<slug>.mp4 + _thumb.jpg and channels/kart/episodes/<slug>/ (script.json, scenes.js).
 5. Outbox: outbox/<date>_kart-<slug>.json, channel "MALAYALI", only ["instagram"] (until YT_REFRESH_MALAYALI exists),
