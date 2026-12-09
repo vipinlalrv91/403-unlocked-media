@@ -1,0 +1,154 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-48",
+ "series": {
+  "day": 48,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Uptrend",
+ "thumb_text": [
+  "Trend",
+  "എങ്ങനെ കാണാം?"
+ ],
+ "title": "Uptrend എങ്ങനെ തിരിച്ചറിയാം? 📈 Higher highs, higher lows | Day 48 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 48! Uptrend: ഓരോ ഉയർന്ന പോയിന്റും (high) മുൻപത്തേതിനെക്കാൾ മുകളിൽ, ഓരോ താഴ്ന്ന പോയിന്റും (low) മുൻപത്തേതിനെക്കാൾ മുകളിൽ. Higher highs, higher lows. Downtrend നേരെ തിരിച്ച്: lower highs, lower lows. രണ്ടും ഇല്ലെങ്കിൽ sideways. Trend ഏത് സമയത്തും മാറാം.\n\nAn uptrend makes higher highs and higher lows; a downtrend makes lower highs and lower lows; otherwise the price is moving sideways. Trends describe the past and can change at any time.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #trend #higherhighs #technicalanalysis #stockmarket #malayalam #thestoicbull",
+ "tags": [
+  "uptrend downtrend malayalam",
+  "higher highs higher lows",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Trend* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, സപ്പോർട്ട്! ഡേ നാൽപ്പത്തിയെട്ട്. വില കയറുകയാണോ ഇറങ്ങുകയാണോ എന്ന് ചാർട്ടിൽ എങ്ങനെ കാണാം?",
+   "card": {
+    "type": "title",
+    "text": "TREND",
+    "sub": "Higher highs, higher lows"
+   }
+  },
+  {
+   "tag": "uptrend",
+   "text": "*Uptrend*",
+   "say": "ഓരോ ഉയർന്ന പോയിന്റും മുൻപത്തേതിനെക്കാൾ മുകളിൽ. ഓരോ താഴ്ന്ന പോയിന്റും മുൻപത്തേതിനെക്കാൾ മുകളിൽ. ഇതാണ് അപ്ട്രെൻഡ്.",
+   "card": {
+    "type": "bars",
+    "text": "Uptrend · Illustration",
+    "labels": [
+     "L1",
+     "H1",
+     "L2",
+     "H2",
+     "L3",
+     "H3"
+    ],
+    "values": [
+     40,
+     60,
+     50,
+     72,
+     62,
+     85
+    ],
+    "hi": 5
+   }
+  },
+  {
+   "tag": "downtrend",
+   "text": "*Downtrend*",
+   "say": "ഡൗൺട്രെൻഡ് നേരെ തിരിച്ച്. ഉയർന്ന പോയിന്റുകളും താഴ്ന്ന പോയിന്റുകളും ഓരോ തവണയും കുറഞ്ഞു വരും.",
+   "card": {
+    "type": "bars",
+    "text": "Downtrend · Illustration",
+    "labels": [
+     "H1",
+     "L1",
+     "H2",
+     "L2",
+     "H3",
+     "L3"
+    ],
+    "values": [
+     85,
+     62,
+     72,
+     50,
+     60,
+     38
+    ],
+    "hi": 5
+   }
+  },
+  {
+   "tag": "sideways",
+   "text": "*Sideways*",
+   "say": "രണ്ടും ഇല്ലെങ്കിൽ, വില ഒരേ ഏരിയയിൽ മുകളിലേക്കും താഴേക്കും പോകും. അതിനെ സൈഡ് വേയ്സ് എന്ന് പറയും.",
+   "card": {
+    "type": "compare",
+    "text": "3 Trends",
+    "lt": "Up",
+    "left": [
+     "HH",
+     "HL"
+    ],
+    "rt": "Down",
+    "right": [
+     "LH",
+     "LL"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "Trend *മാറാം*",
+   "say": "പക്ഷേ ഓർക്കൂ, ട്രെൻഡ് കഴിഞ്ഞ വിലയുടെ കഥ മാത്രം. നാളെ അത് തുടരും എന്ന് ഉറപ്പില്ല.",
+   "card": {
+    "type": "big",
+    "value": "NO GUARANTEE",
+    "label": "Trend ഏത് സമയത്തും മാറാം"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*ശാന്തമായി* നോക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ഒരു ദിവസത്തെ ചാട്ടം കണ്ട് ട്രെൻഡ് മാറി എന്ന് കരുതരുത്. വലിയ ചിത്രം നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "വലിയ ചിത്രം",
+     "ഒരു ദിവസം അല്ല",
+     "Risk ആദ്യം"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഹയർ ഹൈസ്, ഹയർ ലോസ് എന്നാൽ? എ, അപ്ട്രെൻഡ്. ബി, ഡൗൺട്രെൻഡ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Higher highs + higher lows?",
+    "options": [
+     "Uptrend",
+     "Downtrend"
+    ]
+   }
+  }
+ ]
+}

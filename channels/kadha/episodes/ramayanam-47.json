@@ -1,0 +1,161 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-47",
+ "source_note": "Retold from Valmiki Ramayana, Sundara Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "സീതയെ കണ്ടു!"
+ ],
+ "title": "രാമായണം 47 🙏 \"സീതയെ കണ്ടു!\" ഹനുമാൻ മടങ്ങിയെത്തുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 47: ഹനുമാൻ കടൽ കടന്ന് മടങ്ങിയെത്തി. കൂട്ടുകാർ സന്തോഷിച്ചു. രാമന്റെ അടുത്തെത്തി ഹനുമാൻ പറഞ്ഞു: \"സീതയെ കണ്ടു!\" സീതയുടെ ചൂഡാമണി കണ്ട് രാമന്റെ കണ്ണ് നിറഞ്ഞു, രാമൻ ഹനുമാനെ കെട്ടിപ്പിടിച്ചു. 🐒💎\n\nRamayanam for kids in Malayalam, part 47: Hanuman leaps back across the ocean to his waiting friends. They hurry to Rama, and Hanuman gives the happy news: \"I have seen Sita!\" He hands Rama her chudamani, and Rama, moved to tears, embraces Hanuman.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman returns to rama",
+  "hanuman chudamani rama",
+  "sundara kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സീതയെ കണ്ടു!",
+   "icon": "🙏",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ ഒരു സന്തോഷവാർത്തയുമായി മടങ്ങിയെത്തുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "കടൽ കടന്ന്",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ലങ്കയിൽ നിന്ന് ഹനുമാൻ ഒറ്റച്ചാട്ടത്തിന് കടൽ കടന്നു, കൂട്ടുകാർ കാത്തിരിക്കുന്ന തീരത്ത് എത്തി."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "കൂട്ടുകാരുടെ സന്തോഷം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 620,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.22,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.52,
+     "y": 0.8
+    },
+    {
+     "img": "jambavan",
+     "h": 640,
+     "label": "ജാംബവാൻ",
+     "who": "jambavan",
+     "x": 0.8,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "angada",
+     "text": "ഹനുമാൻ ചേട്ടാ! സീതാദേവിയെ കണ്ടോ?"
+    },
+    {
+     "who": "hanuman",
+     "text": "കണ്ടു! അമ്മ സുരക്ഷിതയാണ്. വരൂ, വേഗം രാമന്റെ അടുത്ത് പോകാം!"
+    },
+    {
+     "who": "jambavan",
+     "text": "നീ ചെയ്തത് വലിയ കാര്യമാണ് മോനേ. ഞങ്ങൾക്ക് അഭിമാനമുണ്ട്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "rishyamukha",
+   "caption": "ചൂഡാമണി",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 620,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "പ്രഭോ, ഞാൻ സീതാദേവിയെ കണ്ടു! അമ്മ അങ്ങയെ കാത്തിരിക്കുന്നു. ഇതാ, അമ്മ തന്ന ചൂഡാമണി."
+    },
+    {
+     "who": "narrator",
+     "text": "ചൂഡാമണി കണ്ടപ്പോൾ രാമന്റെ കണ്ണ് നിറഞ്ഞു."
+    },
+    {
+     "who": "rama",
+     "text": "ഹനുമാൻ, നീ എനിക്ക് തന്നത് ജീവനാണ്. ഇതിന് പകരം തരാൻ എന്റെ ഈ ആലിംഗനം മാത്രം!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ഏൽപ്പിച്ച ജോലി",
+    "നന്നായി",
+    "ചെയ്യൂ"
+   ],
+   "icon": "💎",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഏൽപ്പിച്ച ജോലി മുഴുവൻ മനസ്സോടെ ചെയ്താൽ എല്ലാവർക്കും സന്തോഷം. ഹനുമാൻ അത് കാണിച്ചു തന്നു."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാവണന്റെ അനിയൻ വിഭീഷണൻ രാമന്റെ അടുത്ത് വരുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-48",
+ "source_note": "Retold from Valmiki Ramayana, Sundara and Yuddha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "വിഭീഷണൻ"
+ ],
+ "title": "രാമായണം 48 🙏 വിഭീഷണൻ രാമന്റെ ശരണത്തിൽ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 48: \"സീതയെ തിരിച്ചു കൊടുക്കൂ\" എന്ന് വിഭീഷണൻ രാവണനോട് പറഞ്ഞു. ദേഷ്യം വന്ന രാവണൻ അനിയനെ ലങ്കയിൽ നിന്ന് പുറത്താക്കി. വിഭീഷണൻ രാമന്റെ അടുത്തെത്തി ശരണം ചോദിച്ചു. ശരണം ചോദിക്കുന്നവരെ കൈവിടില്ല എന്ന് പറഞ്ഞ് രാമൻ അവനെ സ്വീകരിച്ചു. 🙏\n\nRamayanam for kids in Malayalam, part 48: Vibhishana advises his brother Ravana to return Sita. Ravana angrily sends him away. Vibhishana crosses to Rama and asks for shelter. Sugriva is doubtful, but Rama says he never turns away anyone who comes to him for refuge, and welcomes Vibhishana as a friend.",
+ "tags": [
+  "ramayanam malayalam",
+  "vibhishana sharanagati",
+  "vibhishana meets rama",
+  "yuddha kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "വിഭീഷണൻ",
+   "icon": "🙏",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് നല്ല മനസ്സുള്ള വിഭീഷണന്റെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "നല്ല ഉപദേശം",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "ravana",
+     "h": 760,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 680,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "vibhishana",
+     "text": "ജ്യേഷ്ഠാ, സീതാദേവിയെ രാമന് തിരിച്ചു കൊടുക്കൂ. അതാണ് ധർമ്മം. ലങ്ക രക്ഷപ്പെടും."
+    },
+    {
+     "who": "ravana",
+     "text": "നീ എന്റെ ശത്രുവിനെ പുകഴ്ത്തുന്നോ? ഈ നിമിഷം ലങ്ക വിട്ട് പോ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "ശരണം",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "sugriva",
+     "h": 660,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.25,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 680,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.72,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "വിഭീഷണൻ കടൽ കടന്ന് രാമന്റെ പാളയത്തിൽ എത്തി."
+    },
+    {
+     "who": "vibhishana",
+     "text": "ഞാൻ രാവണന്റെ അനിയൻ വിഭീഷണൻ. ശ്രീരാമന്റെ ശരണം തേടി വന്നതാണ്."
+    },
+    {
+     "who": "sugriva",
+     "text": "പ്രഭോ, ഇവൻ ശത്രുവിന്റെ അനിയനല്ലേ? വിശ്വസിക്കാമോ?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "രാമന്റെ വാക്ക്",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 680,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama",
+     "text": "ശരണം ചോദിച്ചു വരുന്ന ആരെയും ഞാൻ കൈവിടില്ല. വരൂ വിഭീഷണാ, ഇനി നീ എന്റെ സുഹൃത്താണ്."
+    },
+    {
+     "who": "vibhishana",
+     "text": "പ്രഭോ, എന്റെ ജീവിതം ഇനി ധർമ്മത്തിന് വേണ്ടി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ശരണം ചോദിക്കുന്നവരെ",
+    "കൈവിടരുത്"
+   ],
+   "icon": "🙏",
+   "mood": "happy",
+   "narration": "മക്കളേ, സഹായം ചോദിച്ചു വരുന്നവരെ കൈവിടരുത്. ശരിയായ കാര്യം പറയാൻ ധൈര്യവും വേണം. വിഭീഷണനും രാമനും അത് കാണിച്ചു തന്നു."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമൻ കടൽ കടക്കാൻ വഴി ചോദിക്കുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

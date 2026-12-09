@@ -50,8 +50,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 45 What is a candlestick?
 - [x] 46 MYTH vs FACT: "Charts can predict the future"
 - [x] 47 Support and resistance
-- [ ] 48 Trend: higher highs, higher lows
-- [ ] 49 Volume: why it matters
+- [x] 48 Trend: higher highs, higher lows
+- [x] 49 Volume: why it matters
 - [ ] 50 Moving averages
 - [ ] 51 Market order vs limit order
 - [ ] 52 Stop-loss explained
