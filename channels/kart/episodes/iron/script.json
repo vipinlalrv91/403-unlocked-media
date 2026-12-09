@@ -1,0 +1,61 @@
+{
+ "title": "iron",
+ "language": "ml",
+ "label": "Shirt ചുളിഞ്ഞോ? 👔",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഓഫീസിൽ പോകാൻ shirt *ചുളിഞ്ഞോ*?",
+   "scene": "Wrinkled shirt, WRINKLES? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Bajaj-ന്റെ DX-7 1000W dry *iron*. Non-stick golden soleplate.",
+   "scene": "Iron drops and glides, wrinkles vanish"
+  },
+  {
+   "id": "b3",
+   "say": "Cool-touch body, 360 ഡിഗ്രി തിരിയുന്ന *cord*.",
+   "scene": "Tags COOL-TOUCH BODY, 360° SWIVEL CORD"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് dry iron ആണ്, *steam* ഇല്ല. അടുത്ത് socket-ഉം വേണം.",
+   "scene": "Red NO STEAM, NEEDS A SOCKET"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *17*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #17 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചുളിഞ്ഞോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "iron",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "steam",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

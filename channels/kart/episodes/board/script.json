@@ -1,0 +1,61 @@
+{
+ "title": "board",
+ "language": "ml",
+ "label": "പലകയിൽ കറ പിടിച്ചോ? 🥒",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പച്ചക്കറി അരിയുന്ന പലകയിൽ *കറ* പിടിച്ചോ?",
+   "scene": "Stained wooden board, STAINED? sign"
+  },
+  {
+   "id": "b2",
+   "say": "Herrlich Homes-ന്റെ 304 stainless steel chopping *board*. 42 x 32 സെന്റിമീറ്റർ.",
+   "scene": "Steel board drops, vegetables land"
+  },
+  {
+   "id": "b3",
+   "say": "തെന്നാതിരിക്കാൻ *lip* edge, കൂടെ ഒരു rolling pin-ഉം.",
+   "scene": "Tags LIP EDGE, FREE ROLLING PIN"
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ steel-ൽ അരിഞ്ഞാൽ കത്തിയുടെ *മൂർച്ച* വേഗം കുറയാം.",
+   "scene": "Red KNIVES DULL FASTER"
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *31*. Malayalikart follow ചെയ്യൂ!",
+   "scene": "LINKS IN BIO #31 sign"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കറ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "board",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മൂർച്ച",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
