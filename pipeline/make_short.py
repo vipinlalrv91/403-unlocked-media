@@ -556,7 +556,7 @@ def _to44(src, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", out], check=True)
 
 # owner, 9 Dec 2026: ElevenLabs free plan cannot use library voices via API -> map each to a free premade voice.
-# Set EL_LIBRARY=1 after upgrading to a paid plan to use the original library voices again.
+# Only used while the account is on the free plan (checked automatically via el_tier()).
 FREE_EL = {
     "n4fEDQwxuAjplyp0aJy4": "XrExE9yKIg1WjnnlVkGX",  # Kadha narrator -> Matilda
     "r5NKPDP5GRBdMttFWA9M": "cjVigY5qzO86Huf0OWal",  # Rama -> Eric
@@ -576,9 +576,20 @@ FREE_EL = {
     "8VTILyp3oibFrXwPpZJQ": "hpp4J3VqNfWAUOO0d1Us",  # Manthara -> Bella
 }
 
+_TIER = []
+def el_tier():  # paid plan (owner upgraded to Starter, 9 Dec 2026) -> original library voices; free plan -> FREE_EL
+    if os.environ.get("EL_LIBRARY") == "1": return "paid"
+    if not _TIER:
+        try:
+            req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": "proxy-injected"})
+            _TIER.append(json.load(urllib.request.urlopen(req, timeout=30)).get("tier", "free"))
+        except Exception:
+            _TIER.append("free")
+    return _TIER[0]
+
 def tts_eleven(textline, out, voice=None):
     voice = voice or VOICE
-    if os.environ.get("EL_LIBRARY") != "1": voice = FREE_EL.get(voice, voice)
+    if el_tier() == "free": voice = FREE_EL.get(voice, voice)
     body = {"text": textline, "model_id": MODEL, "language_code": "ml",
             "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",

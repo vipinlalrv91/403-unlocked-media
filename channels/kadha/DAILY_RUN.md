@@ -117,3 +117,6 @@ Kadha now uses ElevenLabs (TTS_ENGINE=elevenlabs). The account is on the FREE pl
 through the API, so pipeline/make_short.py maps every voices.json id to a free premade voice (FREE_EL; narrator = Matilda).
 After an upgrade to a paid plan, run with EL_LIBRARY=1 to use the original library voices (narrator Solly Rajan).
 Free plan: add "🎙️ Voices: ElevenLabs (elevenlabs.io)" to every caption.
+Update (9 Dec 2026, later): owner upgraded to ElevenLabs Starter. make_short.py checks the plan (el_tier()) and uses the
+ORIGINAL library voices from voices.json (narrator Solly Rajan) on a paid plan; FREE_EL only applies on the free plan.
+No ElevenLabs credit line needed in captions on a paid plan.
