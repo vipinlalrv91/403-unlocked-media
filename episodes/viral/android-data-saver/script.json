@@ -1,0 +1,70 @@
+{
+ "title": "Android Data Saver",
+ "language": "ml",
+ "label": "HIDDEN SETTING 📶",
+ "style": {
+  "accent": "#ff922b"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Mobile data പെട്ടെന്ന് *തീരുന്നോ*?",
+   "scene": "Data meter drains fast"
+  },
+  {
+   "id": "b2",
+   "say": "Settings, Network and internet, പിന്നെ *Data Saver*.",
+   "scene": "Settings list, row highlights"
+  },
+  {
+   "id": "b3",
+   "say": "Data Saver *on* ചെയ്യൂ. Background-ൽ apps mobile data എടുക്കില്ല.",
+   "scene": "Toggle on, background apps blocked"
+  },
+  {
+   "id": "b4",
+   "say": "WhatsApp പോലെ വേണ്ട apps-ന് *Unrestricted* data on ചെയ്യൂ.",
+   "scene": "App list with toggles"
+  },
+  {
+   "id": "b5",
+   "say": "Samsung-ൽ Connections, Data usage-ന് *ഉള്ളിൽ* ആണ്.",
+   "scene": "Samsung path"
+  },
+  {
+   "id": "b6",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Settings > Network & internet > Data Saver > Unrestricted data",
+   "url": "https://support.google.com/pixelphone/answer/7055392"
+  },
+  {
+   "claim": "Data Saver blocks background data on metered networks, allowlist",
+   "url": "https://developer.android.com/training/basics/network-ops/data-saver"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തീരുന്നോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "on",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ഉള്ളിൽ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

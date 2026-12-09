@@ -1,0 +1,75 @@
+{
+ "title": "ChatGPT Study mode",
+ "language": "ml",
+ "label": "AI TOOL ✨",
+ "style": {
+  "accent": "#10A37F"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഉത്തരം അല്ല, *പഠിപ്പിച്ച്* തരുന്ന AI!",
+   "scene": "Answer card flips into a question"
+  },
+  {
+   "id": "b2",
+   "say": "ChatGPT-ൽ plus അമർത്തി *Study* തിരഞ്ഞെടുക്കൂ.",
+   "scene": "Tools menu, Study highlighted"
+  },
+  {
+   "id": "b3",
+   "say": "ഇനി ഉത്തരം നേരെ തരില്ല, *ചോദ്യങ്ങൾ* ചോദിച്ച് പഠിപ്പിക്കും.",
+   "scene": "Chat: hint instead of answer"
+  },
+  {
+   "id": "b4",
+   "say": "Step by step, ഇടയ്ക്ക് ചെറിയ *quiz*-ഉം ഉണ്ട്.",
+   "scene": "Quiz options"
+  },
+  {
+   "id": "b5",
+   "say": "Free account-ലും ഇത് *കിട്ടും*.",
+   "scene": "FREE badge"
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ AI തെറ്റാം, പാഠപുസ്തകം കൂടി *നോക്കൂ*.",
+   "scene": "Warning card"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Study mode: + tools, select Study; free users included",
+   "url": "https://help.openai.com/en/articles/11780217-study-mode-in-chatgpt"
+  },
+  {
+   "claim": "Launch July 2025, Free/Plus/Pro/Team",
+   "url": "https://openai.com/index/chatgpt-study-mode/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പഠിപ്പിച്ച്",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "Study",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "നോക്കൂ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

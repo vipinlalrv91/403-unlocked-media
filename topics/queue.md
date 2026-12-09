@@ -61,3 +61,5 @@
 - [x] android-notification-history | Hidden: Notification history (see dismissed notifications, 24 h) | done 7 Dec
 - [x] google-lens-copy-text | AI: Google Lens copy / listen to text from paper | done 8 Dec
 - [x] android-emergency-medical-info | Hidden: Emergency medical info + contacts on lock screen | done 8 Dec
+- [x] 2026-12-09 AI tool: ChatGPT Study mode (10:00)
+- [x] 2026-12-09 Hidden feature: Android Data Saver (16:00)
