@@ -52,8 +52,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 47 Support and resistance
 - [x] 48 Trend: higher highs, higher lows
 - [x] 49 Volume: why it matters
-- [ ] 50 Moving averages
-- [ ] 51 Market order vs limit order
+- [x] 50 Moving averages
+- [x] 51 Market order vs limit order
 - [ ] 52 Stop-loss explained
 - [ ] 53 MYTH vs FACT: "Intraday is easy money" (cite SEBI study on F&O losses)
 - [ ] 54 Delivery vs intraday
