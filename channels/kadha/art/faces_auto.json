@@ -1,4 +1,23 @@
 {
- "jambavan": null,
- "surasa": null
+ "samudra": null,
+ "squirrel": null,
+ "nala": {
+  "eyes": [
+   [
+    227,
+    237
+   ],
+   [
+    343,
+    225
+   ]
+  ],
+  "eye_w": 62,
+  "eye_h": 43,
+  "mouth": [
+   284,
+   344
+  ],
+  "mouth_w": 48
+ }
 }

@@ -1,0 +1,160 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-49",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "കടലിനോട് വഴി"
+ ],
+ "title": "രാമായണം 49 🌊 രാമൻ സമുദ്രരാജനോട് വഴി ചോദിക്കുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 49: ലങ്കയിലേക്ക് പോകാൻ വലിയ കടൽ കടക്കണം. രാമൻ മൂന്ന് ദിവസം സമുദ്രരാജനോട് പ്രാർത്ഥിച്ചു. മറുപടി കിട്ടാതെ വന്നപ്പോൾ രാമൻ വില്ലെടുത്തു. അപ്പോൾ സമുദ്രരാജൻ വന്ന് വഴി പറഞ്ഞു: നളൻ പാലം പണിയട്ടെ, ഞാൻ കല്ലുകൾ താങ്ങി നിർത്താം. 🌊\n\nRamayanam for kids in Malayalam, part 49: To reach Lanka, Rama must cross the ocean. He prays to the Ocean King for three days. When no answer comes, Rama lifts his bow. The Ocean King appears, asks for patience, and suggests that Nala build a bridge that the ocean will hold up.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama and the ocean",
+  "samudra raja",
+  "yuddha kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "കടലിനോട് വഴി",
+   "icon": "🌊",
+   "mood": "devotional",
+   "narration": "മക്കളേ, ഇന്ന് രാമൻ വലിയ കടലിനോട് വഴി ചോദിക്കുന്ന കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "കടൽത്തീരത്ത്",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 680,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ലങ്കയിലേക്ക് പോകാൻ വലിയ കടൽ കടക്കണം. രാമൻ മൂന്ന് ദിവസം കടൽത്തീരത്ത് ഇരുന്ന് സമുദ്രരാജനോട് പ്രാർത്ഥിച്ചു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ജ്യേഷ്ഠാ, മൂന്ന് ദിവസമായി. കടൽ ഒന്നും മിണ്ടുന്നില്ലല്ലോ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "രാമന്റെ വില്ല്",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 680,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama",
+     "text": "എങ്കിൽ എന്റെ അമ്പ് കൊണ്ട് ഈ കടൽ വറ്റിച്ച് വഴി ഉണ്ടാക്കാം!"
+    },
+    {
+     "who": "narrator",
+     "text": "രാമൻ വില്ല് കുലച്ചപ്പോൾ തിരമാലകൾ ഇളകി മറിഞ്ഞു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ocean",
+   "caption": "സമുദ്രരാജൻ",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "samudra",
+     "h": 700,
+     "label": "സമുദ്രരാജൻ",
+     "who": "samudra",
+     "x": 0.72,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "samudra",
+     "text": "ശ്രീരാമാ, ക്ഷമിക്കണേ! ആഴമുള്ളതാകുന്നത് എന്റെ സ്വഭാവമാണ്. പക്ഷേ ഒരു വഴി പറയാം."
+    },
+    {
+     "who": "samudra",
+     "text": "അങ്ങയുടെ സൈന്യത്തിലെ നളൻ ഒരു പാലം പണിയട്ടെ. ഞാൻ കല്ലുകൾ താങ്ങി നിർത്താം."
+    },
+    {
+     "who": "rama",
+     "text": "നന്ദി, സമുദ്രരാജാ."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ആദ്യം ക്ഷമയോടെ",
+    "ചോദിക്കൂ"
+   ],
+   "icon": "🌊",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഒരു പ്രശ്നം വന്നാൽ ആദ്യം ക്ഷമയോടെ ചോദിക്കണം. ദേഷ്യം വന്നാലും ഒന്ന് നിന്ന് ആലോചിക്കണം. അപ്പോൾ നല്ല വഴി തെളിയും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമസേതു പണിയാൻ ഒരു കുഞ്ഞ് അണ്ണാനും സഹായിക്കുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

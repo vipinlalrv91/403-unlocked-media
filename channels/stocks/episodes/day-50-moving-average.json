@@ -1,0 +1,140 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-50",
+ "series": {
+  "day": 50,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: പതുക്കെ",
+ "thumb_text": [
+  "Moving Avg",
+  "ശരാശരി വര"
+ ],
+ "title": "Moving Average എന്താണ്? 📈 ചാർട്ടിലെ ശരാശരി വര | Day 50 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 50! Moving average = കഴിഞ്ഞ കുറച്ച് ദിവസത്തെ വിലയുടെ ശരാശരി. ഉദാഹരണം: 5 ദിവസത്തെ closing വില കൂട്ടി 5 കൊണ്ട് ഹരിക്കുക. ഓരോ ദിവസവും പുതിയ ദിവസം ചേരും, പഴയത് പോകും, അതുകൊണ്ട് \"moving\". 20-day വേഗം മാറും, 200-day പതുക്കെ മാറും. പഴയ വിലയിൽ നിന്നായതുകൊണ്ട് ഇത് എപ്പോഴും വൈകിയേ മാറൂ, ഭാവി പ്രവചിക്കില്ല.\n\nA moving average is the average price over the last N days, recalculated each day. Short averages (20-day) react quickly; long ones (200-day) move slowly and show the bigger trend. Because it is built from past prices, it always lags and does not predict the future.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #movingaverage #technicalanalysis #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "moving average malayalam",
+  "what is moving average",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Moving Average* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, കുറഞ്ഞ ഉറപ്പ്! ഡേ അൻപത്. ചാർട്ടിലെ ആ മിനുസമുള്ള വര എന്താണെന്ന് അറിയാമോ?",
+   "card": {
+    "type": "title",
+    "text": "MOVING AVERAGE",
+    "sub": "ശരാശരി വില വര"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "*ശരാശരി* വില",
+   "say": "കഴിഞ്ഞ കുറച്ച് ദിവസങ്ങളിലെ വിലയുടെ ശരാശരിയാണ് മൂവിംഗ് ആവറേജ്. ഉദാഹരണത്തിന്, അഞ്ച് ദിവസത്തെ ക്ലോസിംഗ് വില കൂട്ടി, അഞ്ച് കൊണ്ട് ഹരിക്കുക.",
+   "card": {
+    "type": "bars",
+    "text": "5-day avg = 102 · Illustration",
+    "labels": [
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5"
+    ],
+    "values": [
+     100,
+     104,
+     98,
+     106,
+     102
+    ],
+    "hi": 4
+   }
+  },
+  {
+   "tag": "moving",
+   "text": "എന്തുകൊണ്ട് *Moving*?",
+   "say": "ഓരോ ദിവസവും പുതിയ ദിവസം ചേരും, ഏറ്റവും പഴയ ദിവസം പോകും. അതുകൊണ്ട് ശരാശരി നീങ്ങിക്കൊണ്ടിരിക്കും. അതാണ് ചാർട്ടിലെ വര.",
+   "card": {
+    "type": "steps",
+    "text": "HOW IT MOVES",
+    "items": [
+     "പുതിയ ദിവസം ചേരും",
+     "പഴയ ദിവസം പോകും",
+     "ശരാശരി നീങ്ങും"
+    ]
+   }
+  },
+  {
+   "tag": "short long",
+   "text": "*20* vs *200*",
+   "say": "ഇരുപത് ദിവസത്തെ ശരാശരി വേഗം മാറും. ഇരുനൂറ് ദിവസത്തെ ശരാശരി പതുക്കെ മാറും, അത് വലിയ ട്രെൻഡ് കാണിക്കും.",
+   "card": {
+    "type": "compare",
+    "text": "Short vs Long",
+    "lt": "20-day",
+    "left": [
+     "വേഗം മാറും",
+     "ചെറിയ ട്രെൻഡ്"
+    ],
+    "rt": "200-day",
+    "right": [
+     "പതുക്കെ മാറും",
+     "വലിയ ട്രെൻഡ്"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "വൈകിയേ *മാറൂ*",
+   "say": "പക്ഷേ ശ്രദ്ധിക്കൂ, മൂവിംഗ് ആവറേജ് പഴയ വിലയിൽ നിന്നാണ് ഉണ്ടാക്കുന്നത്. അത് എപ്പോഴും വൈകിയേ മാറൂ. ഭാവി പ്രവചിക്കില്ല.",
+   "card": {
+    "type": "big",
+    "value": "LAGGING",
+    "label": "പഴയ വിലയുടെ ശരാശരി"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ഒരു വര *പോരാ*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ഒരു വര മാത്രം കണ്ട് തീരുമാനം എടുക്കരുത്. കമ്പനിയെ പഠിക്കൂ, സ്വന്തം പ്ലാനും റിസ്കും നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "ഒരു വര മാത്രം പോരാ",
+     "കമ്പനിയെ പഠിക്കൂ",
+     "സ്വന്തം plan"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഇരുനൂറ് ദിവസത്തെ മൂവിംഗ് ആവറേജ് എങ്ങനെയാണ് മാറുന്നത്? എ, വേഗം. ബി, പതുക്കെ. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "200-day average moves...?",
+    "options": [
+     "വേഗം",
+     "പതുക്കെ"
+    ]
+   }
+  }
+ ]
+}

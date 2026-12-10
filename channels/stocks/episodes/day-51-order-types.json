@@ -1,0 +1,122 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-51",
+ "series": {
+  "day": 51,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Market order",
+ "thumb_text": [
+  "Market vs",
+  "Limit Order"
+ ],
+ "title": "Market order vs Limit order 🛒 ഏത് എപ്പോൾ? | Day 51 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 51! Market order: ഇപ്പോൾ കിട്ടുന്ന വിലയ്ക്ക് ഉടൻ വാങ്ങുകയോ വിൽക്കുകയോ ചെയ്യും; വില നമ്മൾ തീരുമാനിക്കുന്നില്ല. Limit order: നമ്മൾ ഒരു വില പറയും; ആ വിലയിലോ അതിലും നല്ല വിലയിലോ മാത്രമേ നടക്കൂ, പക്ഷേ നടക്കാതെയും പോകാം. വേഗത്തിൽ മാറുന്ന സമയത്ത് market order-ൽ വിചാരിച്ചതിലും വ്യത്യസ്തമായ വില കിട്ടാം.\n\nA market order executes immediately at the best available price, but the price is not guaranteed. A limit order executes only at your price or better, but it may not execute at all. In fast-moving markets a market order can fill at a different price than you expected.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #marketorder #limitorder #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "market order vs limit order malayalam",
+  "limit order malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Market *vs* Limit",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, പതുക്കെ! ഡേ അമ്പത്തിയൊന്ന്. ഷെയർ വാങ്ങാൻ ബട്ടൺ അമർത്തുമ്പോൾ രണ്ട് ഓപ്ഷൻ കാണാം. മാർക്കറ്റ്, ലിമിറ്റ്. ഏതാണ് എപ്പോൾ?",
+   "card": {
+    "type": "title",
+    "text": "ORDER TYPES",
+    "sub": "Market vs Limit"
+   }
+  },
+  {
+   "tag": "market",
+   "text": "*Market* order",
+   "say": "മാർക്കറ്റ് ഓർഡർ എന്നാൽ, ഇപ്പോൾ കിട്ടുന്ന വിലയ്ക്ക് ഉടൻ വാങ്ങുക. വേഗം നടക്കും, പക്ഷേ വില നമ്മൾ തീരുമാനിക്കുന്നില്ല.",
+   "card": {
+    "type": "big",
+    "value": "NOW",
+    "label": "ഇപ്പോഴത്തെ വിലയ്ക്ക്"
+   }
+  },
+  {
+   "tag": "limit",
+   "text": "*Limit* order",
+   "say": "ലിമിറ്റ് ഓർഡറിൽ നമ്മൾ ഒരു വില പറയും. ആ വിലയിലോ അതിലും നല്ല വിലയിലോ മാത്രമേ നടക്കൂ. പക്ഷേ നടക്കാതെയും പോകാം.",
+   "card": {
+    "type": "big",
+    "value": "MY PRICE",
+    "label": "നമ്മൾ പറയുന്ന വില"
+   }
+  },
+  {
+   "tag": "compare",
+   "text": "ഏതാണ് *എപ്പോൾ*?",
+   "say": "ചുരുക്കത്തിൽ, മാർക്കറ്റ് ഓർഡറിന് വേഗം ഉറപ്പ്, വില ഉറപ്പില്ല. ലിമിറ്റ് ഓർഡറിന് വില ഉറപ്പ്, നടക്കും എന്ന് ഉറപ്പില്ല.",
+   "card": {
+    "type": "compare",
+    "text": "Market vs Limit",
+    "lt": "Market",
+    "left": [
+     "വേഗം ✓",
+     "വില ✗"
+    ],
+    "rt": "Limit",
+    "right": [
+     "വില ✓",
+     "നടക്കും ✗"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*ശ്രദ്ധിക്കൂ*",
+   "say": "വില വേഗം മാറുന്ന സമയത്ത്, മാർക്കറ്റ് ഓർഡറിൽ വിചാരിച്ചതിലും വ്യത്യസ്തമായ വില കിട്ടാം. ഓർഡർ കൊടുക്കും മുൻപ് ഒന്നുകൂടി നോക്കൂ.",
+   "card": {
+    "type": "big",
+    "value": "CHECK",
+    "label": "ഓർഡർ കൊടുക്കും മുൻപ്"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*ശാന്തമായി*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. തിരക്കിട്ട് ബട്ടൺ അമർത്തരുത്. എത്ര വാങ്ങണം, ഏത് വിലയ്ക്ക് എന്ന് ആദ്യം തീരുമാനിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "തിരക്ക് വേണ്ട",
+     "എണ്ണം തീരുമാനിക്കൂ",
+     "വില തീരുമാനിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഉടൻ നടക്കും, പക്ഷേ വില ഉറപ്പില്ല. ഏത് ഓർഡർ? എ, മാർക്കറ്റ്. ബി, ലിമിറ്റ്. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Fast, price not fixed = ?",
+    "options": [
+     "Market",
+     "Limit"
+    ]
+   }
+  }
+ ]
+}

@@ -56,8 +56,12 @@ CHARS = {
  "atri": "Sage Atri, kind very old rishi, long flowing white beard, white hair in a top bun, light saffron robes, rudraksha beads, holding a wooden staff, gentle smile, full body head to toe visible with feet, ",
  "anasuya": "Anasuya Devi, kind elderly hermit mother, gentle wrinkled smiling face, white and light orange cotton saree, grey hair in a bun with flowers, rudraksha bracelet, hands together in blessing, full body head to toe visible with feet, ",
  "shatrughna_child": "Little child prince Shatrughna, about 5 years old, fair skin, small golden crown, purple dhoti, gold jewellery, cute smile, ",
+ "samudra": "Samudra Raja, the kind god-king of the ocean for a children's storybook, blue-green skin, long flowing wavy hair like sea waves, pearl and coral crown, pearl necklaces, sea-green silk robes, rising from gentle waves at his feet, hands folded in greeting, calm kind face, full body visible, ",
+ "squirrel": "a tiny cute Indian palm squirrel (three dark stripes on its back) for a children's storybook, brown-grey fur, big shiny eyes, fluffy tail, holding a small pebble, standing on hind legs, sweet face, full body visible, ",
+ "nala": "Nala, a clever young vanara engineer for a children's storybook, light brown fur face, small golden headband, yellow dhoti, carrying a big flat stone on his shoulder, cheerful smile, full body head to toe visible with feet, ",
 }
 BGS = {
+ "setu": "a long stone bridge being built across a calm blue sea from a rocky Indian seashore, floating stones in a line toward a distant island, sunrise, no people, no letters, no watermark, ",
  "ayodhya": "the golden city of Ayodhya with a grand ancient Indian palace, temple towers, flags, river Sarayu in front, sunny blue sky, ",
  "palace_hall": "inside a grand ancient Indian royal palace hall, golden pillars, red carpets, lamps, throne, ",
  "forest": "peaceful green Indian forest with tall trees, flowers, deer in distance, sunlight, ",

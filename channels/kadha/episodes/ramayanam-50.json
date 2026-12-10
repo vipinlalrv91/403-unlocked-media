@@ -1,0 +1,164 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-50",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda, and the traditional squirrel story told across India (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "അണ്ണാന്റെ സഹായം"
+ ],
+ "title": "രാമായണം 50 🐿️ രാമസേതു: കുഞ്ഞ് അണ്ണാന്റെ സഹായം | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 50: നളന്റെ നേതൃത്വത്തിൽ വാനരന്മാർ കടലിന് കുറുകെ പാലം പണിതു. ഒരു കുഞ്ഞ് അണ്ണാൻ മണൽത്തരികൾ കൊണ്ടുവന്ന് സഹായിച്ചു. ചെറിയ സഹായവും വലുതാണെന്ന് രാമൻ പറഞ്ഞു. 🐿️\n\nRamayanam for kids in Malayalam, part 50: Led by Nala, the vanaras build a bridge of stones across the sea. A tiny squirrel helps by carrying grains of sand. Rama says every bit of help given with love matters. (The squirrel story is a much-loved traditional telling.)",
+ "tags": [
+  "ramayanam malayalam",
+  "rama setu",
+  "ramayana squirrel story",
+  "yuddha kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "അണ്ണാന്റെ സഹായം",
+   "icon": "🐿️",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഇന്ന് ഒരു കുഞ്ഞ് അണ്ണാന്റെ വലിയ മനസ്സിന്റെ കഥയാണ്."
+  },
+  {
+   "type": "story",
+   "bgimg": "setu",
+   "caption": "പാലം പണി",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "nala",
+     "h": 680,
+     "label": "നളൻ",
+     "who": "nala",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 680,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "നളന്റെ നേതൃത്വത്തിൽ വാനരന്മാർ വലിയ പാറകൾ കടലിൽ ഇട്ടു. കല്ലുകൾ വെള്ളത്തിൽ പൊങ്ങിക്കിടന്നു!"
+    },
+    {
+     "who": "nala",
+     "text": "കൂട്ടുകാരേ, ഒരുമിച്ച് പണിയൂ! പാലം വേഗം തീരും!"
+    },
+    {
+     "who": "hanuman",
+     "text": "ജയ് ശ്രീരാം! അടുത്ത പാറ ഇതാ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "setu",
+   "caption": "കുഞ്ഞ് അണ്ണാൻ",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "nala",
+     "h": 680,
+     "label": "നളൻ",
+     "who": "nala",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "squirrel",
+     "h": 420,
+     "label": "അണ്ണാൻ",
+     "who": "squirrel",
+     "x": 0.72,
+     "y": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ ഒരു കുഞ്ഞ് അണ്ണാൻ വെള്ളത്തിൽ മുങ്ങി, മണലിൽ ഉരുണ്ട്, ആ മണൽ പാലത്തിൽ കുടഞ്ഞിട്ടു."
+    },
+    {
+     "who": "nala",
+     "text": "ഹ ഹ, കുഞ്ഞേ, ഈ മണൽത്തരി കൊണ്ട് എന്ത് ആകാനാ?"
+    },
+    {
+     "who": "squirrel",
+     "text": "എനിക്ക് വലിയ പാറ എടുക്കാൻ പറ്റില്ല. പക്ഷേ ഞാനും രാമനെ സഹായിക്കും!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "setu",
+   "caption": "രാമന്റെ സ്നേഹം",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "squirrel",
+     "h": 420,
+     "label": "അണ്ണാൻ",
+     "who": "squirrel",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama",
+     "text": "ഓരോ സഹായവും വിലപ്പെട്ടതാണ്. ഈ കുഞ്ഞിന്റെ സ്നേഹം വളരെ വലുതാണ്."
+    },
+    {
+     "who": "narrator",
+     "text": "രാമൻ സ്നേഹത്തോടെ അണ്ണാന്റെ പുറത്ത് തലോടി. അങ്ങനെയാണ് അണ്ണാന്റെ പുറത്ത് വരകൾ വന്നതെന്ന് മുത്തശ്ശിമാർ പറയും."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ചെറിയ സഹായവും",
+    "വലുതാണ്"
+   ],
+   "icon": "🐿️",
+   "mood": "happy",
+   "narration": "മക്കളേ, നമ്മുടെ സഹായം ചെറുതാണെന്ന് കരുതരുത്. സ്നേഹത്തോടെ ചെയ്യുന്ന ഓരോ ചെറിയ കാര്യവും വലുതാണ്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, അംഗദൻ ദൂതനായി രാവണന്റെ സഭയിലേക്ക്! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
