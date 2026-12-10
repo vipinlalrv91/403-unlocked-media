@@ -1,0 +1,61 @@
+{
+ "title": "powerbank",
+ "language": "ml",
+ "label": "Charge തീർന്നോ? 🔋",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "യാത്രയിൽ phone *ചാർജ്* തീർന്നോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Xiaomi-യുടെ 20000mAh *power bank*. ഒരു ചാർജിൽ phone പല തവണ ചാർജ് ചെയ്യാം.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Type-C വഴി 33W *fast* charging, 12-layer *protection*-ഉം ഉണ്ട്.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് pocket-ൽ ഒതുങ്ങില്ല, *ഭാരം* listing-ൽ നോക്കൂ. Box-ൽ ഏത് cable ഉണ്ടെന്നും നോക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *4*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചാർജ്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "power",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഭാരം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

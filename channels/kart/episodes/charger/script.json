@@ -1,0 +1,61 @@
+{
+ "title": "charger",
+ "language": "ml",
+ "label": "ഒരു charger, 2 phone 🔌",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു charger-ൽ *രണ്ട്* phone ഒന്നിച്ച്!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Noise-ന്റെ 20W dual port *charger*. ഒരു Type-C, ഒരു USB-A.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ചെറിയ body, BIS certified, overcharge *protection*-ഉം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ആകെ 20W മാത്രം, laptop-ന് പതുക്കെ. Cable box-ൽ ഉണ്ടോ എന്ന് *നോക്കൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *5*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "രണ്ട്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "charger",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "നോക്കൂ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
