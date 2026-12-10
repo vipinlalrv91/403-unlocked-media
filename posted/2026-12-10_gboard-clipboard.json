@@ -16,5 +16,19 @@
  ],
  "categoryId": "28",
  "privacy": "public",
- "kick": "2026-12-10T10:33:46Z"
+ "kick": "2026-12-10T10:33:46Z",
+ "result": {
+  "posted_at": "2026-12-10T10:36:12.262650+00:00",
+  "instagram": {
+   "id": "18049152902834434",
+   "url": "https://www.instagram.com/reel/Dgw9HaXI0oH/"
+  },
+  "youtube": {
+   "id": "AZwmhbp0S8I",
+   "url": "https://www.youtube.com/shorts/AZwmhbp0S8I",
+   "privacy": "public",
+   "channel_id": "UCeS13InBe6Upz3qgMcAwgDA",
+   "thumbnail": "set"
+  }
+ }
 }
