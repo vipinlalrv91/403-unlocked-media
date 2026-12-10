@@ -63,3 +63,5 @@
 - [x] android-emergency-medical-info | Hidden: Emergency medical info + contacts on lock screen | done 8 Dec
 - [x] 2026-12-09 AI tool: ChatGPT Study mode (10:00)
 - [x] 2026-12-09 Hidden feature: Android Data Saver (16:00)
+- [x] 2026-12-10 AI tool: Gemini Canvas (10:00)
+- [x] 2026-12-10 Hidden feature: Gboard Clipboard (16:00)

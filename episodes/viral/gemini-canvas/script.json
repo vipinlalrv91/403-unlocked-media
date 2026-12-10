@@ -1,0 +1,75 @@
+{
+ "title": "Gemini Canvas",
+ "language": "ml",
+ "label": "AI TOOL ✨",
+ "style": {
+  "accent": "#4C8DF6"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒറ്റ prompt-ൽ *quiz* റെഡി!",
+   "scene": "Prompt turns into quiz card"
+  },
+  {
+   "id": "b2",
+   "say": "Gemini app തുറന്ന്, prompt box-ലെ *Canvas* on ചെയ്യൂ.",
+   "scene": "Canvas chip lights up"
+  },
+  {
+   "id": "b3",
+   "say": "Topic പറഞ്ഞാൽ, notes പോലെ ഒരു *document* തയ്യാറാക്കി തരും.",
+   "scene": "Document builds line by line"
+  },
+  {
+   "id": "b4",
+   "say": "പിന്നെ Create അമർത്തി, അതിനെ ഒരു *quiz* ആക്കി മാറ്റാം.",
+   "scene": "Create menu, Quiz"
+  },
+  {
+   "id": "b5",
+   "say": "Free Google account-ലും Canvas *കിട്ടും*, പണം വേണ്ട.",
+   "scene": "FREE badge"
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ AI ചിലപ്പോൾ തെറ്റാം, ഉത്തരങ്ങൾ ഒന്ന് *നോക്കൂ*.",
+   "scene": "Warning card"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Canvas creates docs, apps, slides, code; quiz from Create menu",
+   "url": "https://support.google.com/gemini/answer/16047321"
+  },
+  {
+   "claim": "Canvas available for all Gemini users",
+   "url": "https://gemini.google/overview/canvas/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "quiz",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "Canvas",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "നോക്കൂ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

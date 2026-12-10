@@ -1,0 +1,75 @@
+{
+ "title": "Gboard clipboard",
+ "language": "ml",
+ "label": "HIDDEN FEATURE 📋",
+ "style": {
+  "accent": "#22B8CF"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Copy ചെയ്തത് *പോയോ*?",
+   "scene": "Copied text vanishes"
+  },
+  {
+   "id": "b2",
+   "say": "Gboard keyboard-ൽ, മുകളിലെ *clipboard* icon അമർത്തൂ.",
+   "scene": "Keyboard toolbar, clipboard icon"
+  },
+  {
+   "id": "b3",
+   "say": "അവസാനം copy ചെയ്ത എല്ലാ കാര്യങ്ങളും ഇവിടെ *ഉണ്ട്*.",
+   "scene": "Clipboard tiles"
+  },
+  {
+   "id": "b4",
+   "say": "ഒന്നിൽ അമർത്തിപ്പിടിച്ച് *Pin* ചെയ്താൽ, അത് മായില്ല.",
+   "scene": "Pin on a tile"
+  },
+  {
+   "id": "b5",
+   "say": "Pin ചെയ്യാത്തവ ഒരു മണിക്കൂർ കഴിഞ്ഞാൽ തനിയെ *മായും*.",
+   "scene": "1 hour timer"
+  },
+  {
+   "id": "b6",
+   "say": "Password copy ചെയ്താൽ, അത് ഉടൻ തന്നെ *delete* ചെയ്യൂ.",
+   "scene": "Password tile deleted"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Unpinned items cleared after 1 hour; tap and hold to pin",
+   "url": "https://www.androidauthority.com/manage-clipboard-on-android-3255552"
+  },
+  {
+   "claim": "Turn on Clipboard in Gboard; pinned items kept",
+   "url": "https://www.popsci.com/diy/clipboard-android-phone"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പോയോ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "Pin",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "delete",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
