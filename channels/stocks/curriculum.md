@@ -54,8 +54,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 49 Volume: why it matters
 - [x] 50 Moving averages
 - [x] 51 Market order vs limit order
-- [ ] 52 Stop-loss explained
-- [ ] 53 MYTH vs FACT: "Intraday is easy money" (cite SEBI study on F&O losses)
+- [x] 52 Stop-loss explained
+- [x] 53 MYTH vs FACT: "Intraday is easy money" (cite SEBI study on F&O losses)
 - [ ] 54 Delivery vs intraday
 - [ ] 55 What are F&O? (high risk warning)
 - [ ] 56 Position sizing: never risk too much on one trade
