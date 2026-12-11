@@ -68,3 +68,4 @@
 - [x] 2026-12-11 AI tool: Gemini Deep Research (10:00)
 - [x] 2026-12-11 Hidden feature: Gboard Translate (16:00)
 - [ ] android-lockdown-mode | DEFERRED 11 Dec: behaviour differs by phone (Samsung One UI 9 changed it) | Hidden: Lockdown mode in power menu | verify per-brand
+- [x] 2026-12-11 iphone-usbc-cable (user request, posted on demand)

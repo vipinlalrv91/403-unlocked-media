@@ -1,0 +1,87 @@
+{
+ "title": "iPhone USB-C cable tricks",
+ "language": "ml",
+ "label": "HIDDEN FEATURE 🔌",
+ "style": {
+  "accent": "#5AC8FA"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "iPhone-ന്റെ ഒരു cable, പല *ജോലി*!",
+   "scene": "Cable grows from phone"
+  },
+  {
+   "id": "b2",
+   "say": "iPhone 15 മുതൽ USB-C ആണ്. ഈ cable കൊണ്ട് AirPods-ഉം Watch-ഉം *charge* ചെയ്യാം.",
+   "scene": "Phone charges AirPods and watch"
+  },
+  {
+   "id": "b3",
+   "say": "പുതിയ iPhone വാങ്ങിയോ? രണ്ടും cable കൊണ്ട് ചേർത്ത്, data *wired* ആയി മാറ്റാം.",
+   "scene": "Two phones, transfer bar"
+  },
+  {
+   "id": "b4",
+   "say": "USB-C to HDMI adapter വെച്ചാൽ, phone screen *TV*-യിൽ കാണാം.",
+   "scene": "TV mirrors phone"
+  },
+  {
+   "id": "b5",
+   "say": "Pro model-ൽ USB 3 cable ഉപയോഗിച്ചാൽ, വലിയ videos വളരെ *വേഗം* copy ചെയ്യാം.",
+   "scene": "SSD fast copy"
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ box-ലെ cable, charging-നും slow data-ക്കും *മാത്രം*.",
+   "scene": "Warning signs"
+  },
+  {
+   "id": "b7",
+   "say": "iPhone ഉള്ള കൂട്ടുകാരന് ഇന്നുതന്നെ *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "All devices, checkmark"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "iPhone 15+ USB-C: charge AirPods/Apple Watch, external displays via USB-C to HDMI, USB 3 10Gb/s on Pro with USB 3 cable, included cable is USB 2",
+   "url": "https://support.apple.com/en-us/105099"
+  },
+  {
+   "claim": "Wired migration between two USB-C iPhones with a USB-C charge cable",
+   "url": "https://support.apple.com/117383"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ജോലി",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "charge",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "TV",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "മാത്രം",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
