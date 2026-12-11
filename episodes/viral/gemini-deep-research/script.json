@@ -1,0 +1,81 @@
+{
+ "title": "Gemini Deep Research",
+ "language": "ml",
+ "label": "AI TOOL ✨",
+ "style": {
+  "accent": "#4C8DF6"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ചോദ്യം, മുഴുവൻ *report* റെഡി!",
+   "scene": "Card flips to REPORT READY"
+  },
+  {
+   "id": "b2",
+   "say": "Gemini app-ലെ prompt box-ൽ, *Deep Research* തിരഞ്ഞെടുക്കൂ.",
+   "scene": "Deep Research chip lights"
+  },
+  {
+   "id": "b3",
+   "say": "ചോദ്യം ചോദിച്ചാൽ, ആദ്യം ഒരു research *plan* കാണിക്കും.",
+   "scene": "Plan list with Start button"
+  },
+  {
+   "id": "b4",
+   "say": "Start അമർത്തിയാൽ, പല websites വായിച്ച്, ഒരു വലിയ *report* തയ്യാറാക്കും.",
+   "scene": "Sites counter then report"
+  },
+  {
+   "id": "b5",
+   "say": "കുറച്ച് സമയം എടുക്കും, തീർന്നാൽ *notification* വരും.",
+   "scene": "Notification banner"
+  },
+  {
+   "id": "b6",
+   "say": "Free account-ൽ മാസം കുറച്ച് തവണ മാത്രം. *Sources* ഒന്ന് നോക്കൂ.",
+   "scene": "Limit + check sources card"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Select Deep Research in prompt bar; plan shown; notification when done",
+   "url": "https://support.google.com/gemini/answer/15719111"
+  },
+  {
+   "claim": "Free users can try Deep Research a few times per month",
+   "url": "https://blog.google/products/gemini/tips-how-to-use-deep-research/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "report",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "Deep",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "notification",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

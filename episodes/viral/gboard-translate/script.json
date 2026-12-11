@@ -1,0 +1,81 @@
+{
+ "title": "Gboard Translate",
+ "language": "ml",
+ "label": "HIDDEN FEATURE ⌨️",
+ "style": {
+  "accent": "#F4A62A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "മലയാളം type ചെയ്യൂ, *English* ആയി വരും!",
+   "scene": "Malayalam turns into English"
+  },
+  {
+   "id": "b2",
+   "say": "Gboard keyboard-ന്റെ മുകളിലെ menu-വിൽ, *Translate* അമർത്തൂ.",
+   "scene": "Translate icon lights"
+  },
+  {
+   "id": "b3",
+   "say": "ഭാഷ തിരഞ്ഞെടുക്കൂ, മലയാളത്തിൽ നിന്ന് *ഇംഗ്ലീഷിലേക്ക്*.",
+   "scene": "Language bar"
+  },
+  {
+   "id": "b4",
+   "say": "ഇനി മലയാളത്തിൽ type ചെയ്താൽ, message തനിയെ *മാറും*.",
+   "scene": "Typed Malayalam becomes English"
+  },
+  {
+   "id": "b5",
+   "say": "WhatsApp, Gmail, type ചെയ്യുന്ന ഏത് *app*-ലും ഇത് കിട്ടും.",
+   "scene": "App chips"
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ password-ഉം OTP-യും, translate box-ൽ type *ചെയ്യരുത്*.",
+   "scene": "Warning card"
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": "Checkmark pops"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Gboard Translate as you type: tap menu, Translate, pick languages; not on Android Go",
+   "url": "https://support.google.com/gboard/answer/7421372"
+  },
+  {
+   "claim": "How to use Gboard translate as you type",
+   "url": "https://www.androidcentral.com/apps-software/how-to-use-gboard-to-automatically-translate-as-you-type"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "English",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "Translate",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മാറും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
