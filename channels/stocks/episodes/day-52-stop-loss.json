@@ -1,0 +1,106 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-52",
+ "series": {
+  "day": 52,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: നഷ്ടം",
+ "thumb_text": [
+  "Stop-loss",
+  "എന്താണ്?"
+ ],
+ "title": "Stop-loss എന്താണ്? 🛑 നഷ്ടത്തിന് ഒരു വര | Day 52 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 52! Stop-loss എന്നാൽ, വില ഒരു നിശ്ചിത നിലയിലേക്ക് (trigger price) താഴ്ന്നാൽ തനിയെ വിൽക്കാനുള്ള ഒരു ഓർഡർ. നഷ്ടം എത്ര വരെ സഹിക്കാം എന്ന് മുൻകൂട്ടി തീരുമാനിക്കാനുള്ള വഴി. പക്ഷേ വില പെട്ടെന്ന് താഴേക്ക് ചാടിയാൽ (gap), വിചാരിച്ചതിലും താഴ്ന്ന വിലയ്ക്ക് വിൽക്കപ്പെടാം, അല്ലെങ്കിൽ നടക്കാതെയും പോകാം.\n\nA stop-loss order sells automatically when the price reaches your trigger price, so you decide in advance how much loss you can accept. It does not guarantee the exit price: in a sudden gap the order can fill lower than expected, or a stop-loss limit order may not fill at all.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #stoploss #riskmanagement #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "stop loss malayalam",
+  "what is stop loss",
+  "risk management malayalam",
+  "share market malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.nseindia.com/learn"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Stop-loss* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, മാർക്കറ്റ്! ഡേ അമ്പത്തിരണ്ട്. ഷെയർ വാങ്ങിയ ശേഷം വില താഴേക്ക് പോയാലോ? അതിനാണ് സ്റ്റോപ്പ് ലോസ്.",
+   "card": {
+    "type": "title",
+    "text": "STOP-LOSS",
+    "sub": "നഷ്ടത്തിന് ഒരു വര"
+   }
+  },
+  {
+   "tag": "what",
+   "text": "ഒരു *വര* വരയ്ക്കൂ",
+   "say": "സ്റ്റോപ്പ് ലോസ് എന്നാൽ, വില ഒരു നിശ്ചിത നിലയിലേക്ക് താഴ്ന്നാൽ തനിയെ വിൽക്കാനുള്ള ഓർഡർ. ആ വിലയെ ട്രിഗർ പ്രൈസ് എന്ന് പറയും.",
+   "card": {
+    "type": "big",
+    "value": "TRIGGER",
+    "label": "ഈ വിലയിൽ തനിയെ വിൽക്കും"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "ഒരു *ഉദാഹരണം*",
+   "say": "ഉദാഹരണത്തിന്, നൂറ് രൂപയ്ക്ക് വാങ്ങി, തൊണ്ണൂറ്റിയഞ്ചിൽ സ്റ്റോപ്പ് ലോസ് വെച്ചു. വില തൊണ്ണൂറ്റിയഞ്ചിൽ എത്തിയാൽ ഓർഡർ പോകും. ഇത് ഒരു ഇല്ലസ്ട്രേഷൻ മാത്രം.",
+   "card": {
+    "type": "steps",
+    "text": "Illustration",
+    "items": [
+     "വാങ്ങിയത് ₹100",
+     "Stop-loss ₹95",
+     "₹95 എത്തിയാൽ വിൽക്കും"
+    ]
+   }
+  },
+  {
+   "tag": "why",
+   "text": "എന്തിന് *വേണം*?",
+   "say": "എത്ര നഷ്ടം വരെ സഹിക്കാം എന്ന് മുൻകൂട്ടി തീരുമാനിക്കാം. പേടിച്ചോ ആശിച്ചോ തീരുമാനം എടുക്കുന്നത് കുറയും.",
+   "card": {
+    "type": "list",
+    "text": "Why stop-loss",
+    "items": [
+     "നഷ്ടം മുൻകൂട്ടി തീരുമാനിക്കാം",
+     "പേടി കുറയും"
+    ]
+   }
+  },
+  {
+   "tag": "warn",
+   "text": "*ഉറപ്പല്ല*",
+   "say": "പക്ഷേ ഓർക്കുക, വില പെട്ടെന്ന് താഴേക്ക് ചാടിയാൽ, വിചാരിച്ചതിലും താഴ്ന്ന വിലയ്ക്ക് വിൽക്കപ്പെടാം. ചിലപ്പോൾ നടക്കാതെയും പോകാം.",
+   "card": {
+    "type": "big",
+    "value": "GAP",
+    "label": "വില ഉറപ്പില്ല"
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! സ്റ്റോപ്പ് ലോസ് എന്തിനെയാണ് നിയന്ത്രിക്കുന്നത്? എ, നഷ്ടം. ബി, ലാഭം. കമന്റ് ചെയ്യൂ! സീറോ ടു ഹീറോ സീരീസിനായി ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Stop-loss limits your...?",
+    "options": [
+     "നഷ്ടം",
+     "ലാഭം"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-52",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ധൈര്യത്തിന്റെ ദിവസം"
+ ],
+ "title": "രാമായണം 52 🏹 ലങ്കയിൽ യുദ്ധം തുടങ്ങുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 52: രാവണൻ സമാധാനം നിരസിച്ചതോടെ യുദ്ധം തുടങ്ങി. രാമനും ലക്ഷ്മണനും സുഗ്രീവനും ഹനുമാനും ജാംബവാനും ധൈര്യത്തോടെ, ഒരുമയോടെ നിന്നു. 🏹\n\nRamayanam for kids in Malayalam, part 52: Ravana refuses peace and the battle of Lanka begins. Rama, Lakshmana, Sugriva, Hanuman and Jambavan stand together with courage. Told gently for children, without violence.",
+ "tags": [
+  "ramayanam malayalam",
+  "lanka yudham kids",
+  "yuddha kandam kids",
+  "rama lakshmana",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ധൈര്യത്തിന്റെ ദിവസം",
+   "icon": "🏹",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ലങ്കയിൽ ധൈര്യത്തിന്റെ ഒരു വലിയ ദിവസം തുടങ്ങുന്നു!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "സേന ഒരുങ്ങുന്നു",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "sugriva",
+     "h": 680,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "jambavan",
+     "h": 680,
+     "label": "ജാംബവാൻ",
+     "who": "jambavan",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണൻ സമാധാനം വേണ്ടെന്ന് പറഞ്ഞു. അതോടെ വാനരസേന ലങ്കയുടെ കവാടങ്ങൾക്ക് മുന്നിൽ നിരന്നു."
+    },
+    {
+     "who": "sugriva",
+     "text": "കൂട്ടുകാരേ, ഒരുമിച്ച് നിൽക്കണം! ആരും ഒറ്റയ്ക്കല്ല!"
+    },
+    {
+     "who": "jambavan",
+     "text": "പേടിക്കേണ്ട കുട്ടികളേ, ധർമ്മം നമ്മുടെ കൂടെയുണ്ട്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "രാമനും ലക്ഷ്മണനും",
+   "mood": "devotional",
+   "chars": [
+    {
+     "img": "rama_forest_bow",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 680,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lakshmana",
+     "text": "ജ്യേഷ്ഠാ, ഞാൻ എപ്പോഴും അങ്ങയുടെ കൂടെയുണ്ട്."
+    },
+    {
+     "who": "rama",
+     "text": "നമ്മൾ യുദ്ധം ചെയ്യുന്നത് ദേഷ്യം കൊണ്ടല്ല, സീതയെ രക്ഷിക്കാനും ധർമ്മം കാക്കാനുമാണ്."
+    },
+    {
+     "who": "narrator",
+     "text": "രാമന്റെ വാക്കുകൾ കേട്ട് എല്ലാവരുടെയും മനസ്സിൽ ധൈര്യം നിറഞ്ഞു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ഹനുമാന്റെ ആവേശം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 680,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "angada",
+     "h": 680,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "ജയ് ശ്രീരാം! ഞങ്ങൾ തയ്യാർ!"
+    },
+    {
+     "who": "angada",
+     "text": "ഒരുമിച്ച് മുന്നോട്ട്!"
+    },
+    {
+     "who": "narrator",
+     "text": "അങ്ങനെ രാവിലെ മുതൽ വൈകുന്നേരം വരെ വാനരസേന ധൈര്യത്തോടെ പോരാടി. ആദ്യ ദിവസം അവർ ഉറച്ചു നിന്നു."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ഒരുമയാണ്",
+    "ധൈര്യം"
+   ],
+   "icon": "🏹",
+   "mood": "happy",
+   "narration": "മക്കളേ, കൂട്ടുകാർ ഒരുമിച്ച് നിന്നാൽ, ഏത് വലിയ പ്രയാസവും നേരിടാൻ ധൈര്യം കിട്ടും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, നാഗപാശവും ഗരുഡന്റെ വരവും! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

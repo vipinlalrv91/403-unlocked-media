@@ -1,0 +1,163 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-51",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain)",
+ "thumb_text": [
+  "രാമായണം",
+  "അംഗദന്റെ ദൂത്"
+ ],
+ "title": "രാമായണം 51 🦶 അംഗദൻ രാവണന്റെ സഭയിൽ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 51: യുദ്ധം ഒഴിവാക്കാൻ രാമൻ അംഗദനെ ദൂതനായി രാവണന്റെ സഭയിലേക്ക് അയച്ചു. സീതയെ തിരികെ നൽകാൻ അംഗദൻ ധൈര്യത്തോടെ പറഞ്ഞു. അംഗദന്റെ ഉറച്ച കാൽ ആർക്കും അനക്കാൻ കഴിഞ്ഞില്ല. 🦶\n\nRamayanam for kids in Malayalam, part 51: Rama sends Angada as a peace messenger to Ravana's court to ask him to return Sita. Angada speaks bravely, and no one in the court can move his firmly planted foot. (The foot story is a much-loved traditional telling.)",
+ "tags": [
+  "ramayanam malayalam",
+  "angada doothu",
+  "angada ravana sabha",
+  "yuddha kandam kids",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "അംഗദന്റെ ദൂത്",
+   "icon": "🦶",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ധൈര്യശാലിയായ അംഗദൻ രാവണന്റെ സഭയിലേക്ക് പോകുന്നു!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "സമാധാനത്തിന്റെ ദൂത്",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "angada",
+     "h": 680,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "പാലം കടന്ന് വാനരസേന ലങ്കയിൽ എത്തി. പക്ഷേ യുദ്ധം ഒഴിവാക്കാൻ രാമൻ ഒരിക്കൽ കൂടി ശ്രമിച്ചു."
+    },
+    {
+     "who": "rama",
+     "text": "അംഗദാ, രാവണന്റെ അടുത്ത് പോകൂ. സീതയെ തിരികെ തന്നാൽ യുദ്ധം വേണ്ട എന്ന് പറയൂ."
+    },
+    {
+     "who": "angada",
+     "text": "ശരി പ്രഭോ, ഞാൻ പോകാം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "രാവണന്റെ സഭ",
+   "mood": "tense",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 680,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "ravana",
+     "h": 720,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "angada",
+     "text": "രാവണാ, സീതാദേവിയെ രാമന് തിരികെ നൽകൂ. അതാണ് ധർമ്മം."
+    },
+    {
+     "who": "ravana",
+     "text": "ഹും! ഒരു കുരങ്ങൻ എന്നെ ഉപദേശിക്കുന്നോ? ഇല്ല, ഞാൻ തരില്ല!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "ഉറച്ച കാൽ",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "angada",
+     "h": 680,
+     "label": "അംഗദൻ",
+     "who": "angada",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "ravana",
+     "h": 720,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "angada",
+     "text": "എന്റെ ഈ കാൽ നിലത്തുനിന്ന് ആരെങ്കിലും അനക്കിയാൽ, രാമൻ തോറ്റതായി കരുതാം!"
+    },
+    {
+     "who": "narrator",
+     "text": "രാക്ഷസന്മാർ ഓരോരുത്തരും ശ്രമിച്ചു. പക്ഷേ ആർക്കും ആ കാൽ ഒരു ഇഞ്ച് പോലും അനക്കാൻ കഴിഞ്ഞില്ല!"
+    },
+    {
+     "who": "narrator",
+     "text": "അംഗദൻ ധൈര്യത്തോടെ രാമന്റെ അടുത്തേക്ക് മടങ്ങി."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ശരിയുടെ കൂടെ",
+    "ഉറച്ചു നിൽക്കൂ"
+   ],
+   "icon": "🦶",
+   "mood": "happy",
+   "narration": "മക്കളേ, ശരി എന്താണെന്ന് അറിഞ്ഞാൽ, ആര് പേടിപ്പിച്ചാലും അതിൽ ഉറച്ചു നിൽക്കണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ലങ്കയിൽ യുദ്ധം തുടങ്ങുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
