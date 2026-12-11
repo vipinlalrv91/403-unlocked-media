@@ -1,0 +1,61 @@
+{
+ "title": "neckband",
+ "language": "ml",
+ "label": "Gym-ലും ഓട്ടത്തിലും 🏃",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Earbuds *കളഞ്ഞുപോകുമോ* എന്ന് പേടിയുണ്ടോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "boAt Rockerz 255 Pro+ *neckband*. 60 മണിക്കൂർ വരെ battery.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "10 മിനിറ്റ് ചാർജിൽ 20 മണിക്കൂർ, *IPX7* വെള്ളവും വിയർപ്പും പ്രതിരോധിക്കും.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് neckband ആണ്, true wireless *അല്ല*. Audiophile കേൾവിക്ക് ഉള്ളതല്ല.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *7*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കളഞ്ഞുപോകുമോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "neckband",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "അല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

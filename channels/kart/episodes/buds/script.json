@@ -1,0 +1,61 @@
+{
+ "title": "buds",
+ "language": "ml",
+ "label": "പാട്ട് കേൾക്കണോ? 🎧",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Bus-ലും train-ലും *പാട്ട്* കേൾക്കണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "OnePlus Nord Buds 3r. Case-ഉം കൂടി 54 മണിക്കൂർ വരെ *playback*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "12.4mm *drivers*, call-ന് 2 mic *noise* cancellation-ഉം ഉണ്ട്.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ Active Noise Cancellation listing-ൽ *ഇല്ല*. AI translation-ന് OnePlus phone വേണം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *6*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Features and cautions from the Amazon.in listing (store products.json)",
+   "url": "https://links.malayalikart.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പാട്ട്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "playback",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
