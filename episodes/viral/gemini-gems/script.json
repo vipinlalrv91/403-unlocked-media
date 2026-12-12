@@ -1,0 +1,81 @@
+{
+ "title": "Gemini Gems",
+ "language": "ml",
+ "label": "AI TOOL 💎",
+ "style": {
+  "accent": "#9B7BFF"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ സ്വന്തം AI *assistant*!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Gemini-യിലെ Gems ഇപ്പോൾ എല്ലാവർക്കും *free* ആണ്.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Gemini website-ൽ, Gems തുറന്ന്, *New Gem* അമർത്തൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പേര് കൊടുക്കൂ, എന്ത് ചെയ്യണം എന്ന് ഒരിക്കൽ മാത്രം *എഴുതൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഉദാഹരണം, Maths teacher. ഓരോ കണക്കും step by step *പഠിപ്പിക്കും*.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Save ചെയ്താൽ, phone-ലെ Gemini app-ലും ഈ Gem *കിട്ടും*.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ഇത് ആവശ്യമുള്ള ഒരാൾക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Gems available to free users; create via Gem manager > New Gem with name, instructions, files",
+   "url": "https://support.google.com/gemini/answer/15235603"
+  },
+  {
+   "claim": "Gems free for all users (March 2025)",
+   "url": "https://www.tomsguide.com/ai/google-gemini-gems-now-available-to-all-users-without-a-subscription"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "assistant",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "Gem",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "കിട്ടും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

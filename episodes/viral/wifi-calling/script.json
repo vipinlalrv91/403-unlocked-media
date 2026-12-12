@@ -1,0 +1,81 @@
+{
+ "title": "Wi-Fi Calling",
+ "language": "ml",
+ "label": "HIDDEN FEATURE 📶",
+ "style": {
+  "accent": "#2EC4B6"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Signal ഇല്ലേ? എന്നിട്ടും *call* ചെയ്യാം!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "വീട്ടിൽ network കുറവാണോ? Wi-Fi ഉണ്ടെങ്കിൽ *മതി*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Settings-ൽ, SIM അല്ലെങ്കിൽ *Mobile network* തുറക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അവിടെ *Wi-Fi Calling*, on ആക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഇനി signal കുറഞ്ഞാലും, call Wi-Fi വഴി *പോകും*.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Normal call പോലെ തന്നെ, പക്ഷേ phone-ഉം operator-ഉം *support* ചെയ്യണം.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Signal ഇല്ലാത്ത കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Enable Wi-Fi calling in phone settings (Connections / SIM); Jio Wi-Fi calling at no extra cost on existing plan; calls billed like normal calls",
+   "url": "https://www.indiatvnews.com/technology/news-airtel-jio-vowi-fi-how-to-enable-wi-fi-calling-on-android-ios-smartphone-easy-steps-567475"
+  },
+  {
+   "claim": "Samsung: Settings > Connections > Wi-Fi Calling",
+   "url": "https://www.reliancedigital.in/solutionbox/?p=28197"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "call",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "Calling",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "പോകും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
