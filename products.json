@@ -185,9 +185,11 @@
    "Needs 3.5mm port; many phones lack it",
    "Wired, no Bluetooth"
   ],
-  "pick": false,
+  "pick": true,
   "note": "3.5mm jack with in-line mic. ശ്രദ്ധിക്കൂ: Needs 3.5mm port; many phones lack it.",
-  "review": "JBL-ന്റെ Wired Earphones. പ്രധാന ഗുണങ്ങൾ: 3.5mm jack with in-line mic, Three ear tip sizes included. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs 3.5mm port; many phones lack it."
+  "review": "JBL-ന്റെ Wired Earphones. പ്രധാന ഗുണങ്ങൾ: 3.5mm jack with in-line mic, Three ear tip sizes included. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Needs 3.5mm port; many phones lack it.",
+  "reel": true,
+  "added": "2026-12-12"
  },
  {
   "n": 9,
@@ -207,9 +209,11 @@
    "Type-C on both ends; no USB-A",
    "1 metre length only"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Up to 60W PD fast charging. ശ്രദ്ധിക്കൂ: Type-C on both ends; no USB-A.",
-  "review": "Portronics-ന്റെ 60W C-to-C Cable. പ്രധാന ഗുണങ്ങൾ: Up to 60W PD fast charging, Nylon braided, tangle-free jacket. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Type-C on both ends; no USB-A."
+  "review": "Portronics-ന്റെ 60W C-to-C Cable. പ്രധാന ഗുണങ്ങൾ: Up to 60W PD fast charging, Nylon braided, tangle-free jacket. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Type-C on both ends; no USB-A.",
+  "reel": true,
+  "added": "2026-12-12"
  },
  {
   "n": 10,
