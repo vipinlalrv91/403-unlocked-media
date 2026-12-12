@@ -1,0 +1,81 @@
+{
+ "title": "What is Kali Linux",
+ "language": "ml",
+ "label": "OPERATING SYSTEM 🐧",
+ "style": {
+  "accent": "#3DDC84"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Hackers-ന്റെ OS ആണോ *Kali*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Kali Linux, Debian അടിസ്ഥാനമാക്കിയ ഒരു free operating *system* ആണ്.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Security professionals, അനുവാദമുള്ള systems-ലെ *പഴുതുകൾ* കണ്ടെത്താൻ ഇത് ഉപയോഗിക്കുന്നു.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ദിവസവും ഉപയോഗിക്കാനുള്ള സാധാരണ desktop OS *അല്ല* ഇത്.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അനുവാദമില്ലാതെ മറ്റൊരാളുടെ phone-ലോ network-ലോ കയറിയാൽ, IT Act പ്രകാരം *ജയിൽ* വരെ കിട്ടാം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പഠിക്കാൻ, സ്വന്തം computer-ൽ ഒരു virtual machine-ൽ, legal *lab* മാത്രം.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Cybersecurity ഇഷ്ടമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kali Linux: Debian-based distribution for penetration testing and security auditing; not meant as a general-purpose desktop",
+   "url": "https://www.kali.org/docs/introduction/should-i-use-kali-linux/"
+  },
+  {
+   "claim": "What is Kali Linux",
+   "url": "https://www.kali.org/docs/introduction/what-is-kali-linux/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Kali",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "അല്ല",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ജയിൽ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

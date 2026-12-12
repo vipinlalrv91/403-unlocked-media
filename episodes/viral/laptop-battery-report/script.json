@@ -1,0 +1,81 @@
+{
+ "title": "Laptop battery report",
+ "language": "ml",
+ "label": "WINDOWS TIP 🔋",
+ "style": {
+  "accent": "#4FC3F7"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Laptop battery-യുടെ *ആരോഗ്യം* അറിയണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Windows-ൽ ഒരു command മാത്രം *മതി*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Command Prompt admin ആയി തുറന്ന്, powercfg slash batteryreport എന്ന് *type* ചെയ്യൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഒരു battery report *file* ഉണ്ടാകും. അത് browser-ൽ തുറക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Design capacity-യും full charge capacity-യും *നോക്കൂ*. വ്യത്യാസം കൂടിയാൽ battery പഴകി.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ചില laptops-ൽ cycle count-ഉം കാണാം. Settings-ൽ ഇത് *കിട്ടില്ല*.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Laptop ഉള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Run Command Prompt as administrator, type powercfg /batteryreport; report saved as battery-report.html; compare design vs full charge capacity",
+   "url": "https://support.microsoft.com/windows/caring-for-your-battery-in-windows-2db3e37f-5e7d-488e-9086-ed15320519e4"
+  },
+  {
+   "claim": "Battery report shows cycle count and capacity history",
+   "url": "https://www.tomshardware.com/how-to/battery-health-report-windows"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ആരോഗ്യം",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "type",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "നോക്കൂ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

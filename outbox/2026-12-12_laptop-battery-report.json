@@ -1,0 +1,20 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-12T22:11:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-12_laptop-battery-report.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-12_laptop-battery-report_thumb.jpg",
+ "title": "Laptop battery health ഒറ്റ command-ൽ അറിയാം 🔋 #shorts",
+ "description": "Laptop battery health ഒറ്റ command-ൽ അറിയാം 🔋\n\n1️⃣ Start-ൽ cmd എന്ന് type ചെയ്ത് Command Prompt → Run as administrator.\n2️⃣ powercfg /batteryreport എന്ന് type ചെയ്ത് Enter.\n3️⃣ battery-report.html എന്ന file ഉണ്ടാകും. അത് browser-ൽ തുറക്കൂ.\n4️⃣ Design capacity-യും Full charge capacity-യും താരതമ്യം ചെയ്യൂ. Full charge capacity കുറവാണെങ്കിൽ battery തേഞ്ഞു എന്നർത്ഥം.\n🔁 ചില laptops-ൽ Cycle count-ഉം കാണാം.\n\nℹ️ Windows laptops-ന് മാത്രം. Report-ലെ figures laptop-ന് അനുസരിച്ച് മാറും.\n\nCheck your laptop battery health on Windows: open Command Prompt as administrator, run powercfg /batteryreport, then open the battery-report.html file it creates. Compare Design Capacity with Full Charge Capacity; a lower full charge capacity means the battery has worn. Some laptops also show a cycle count.\n\nSources: Microsoft Support (Caring for your battery in Windows; powercfg); Tom's Hardware\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #windows #laptop #battery #windowstips #techmalayalam #403unlocked",
+ "caption": "Laptop battery health ഒറ്റ command-ൽ അറിയാം 🔋\n\n1️⃣ Start-ൽ cmd എന്ന് type ചെയ്ത് Command Prompt → Run as administrator.\n2️⃣ powercfg /batteryreport എന്ന് type ചെയ്ത് Enter.\n3️⃣ battery-report.html എന്ന file ഉണ്ടാകും. അത് browser-ൽ തുറക്കൂ.\n4️⃣ Design capacity-യും Full charge capacity-യും താരതമ്യം ചെയ്യൂ. Full charge capacity കുറവാണെങ്കിൽ battery തേഞ്ഞു എന്നർത്ഥം.\n🔁 ചില laptops-ൽ Cycle count-ഉം കാണാം.\n\nℹ️ Windows laptops-ന് മാത്രം. Report-ലെ figures laptop-ന് അനുസരിച്ച് മാറും.\n\nCheck your laptop battery health on Windows: open Command Prompt as administrator, run powercfg /batteryreport, then open the battery-report.html file it creates. Compare Design Capacity with Full Charge Capacity; a lower full charge capacity means the battery has worn. Some laptops also show a cycle count.\n\nSources: Microsoft Support (Caring for your battery in Windows; powercfg); Tom's Hardware\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #windows #laptop #battery #windowstips #techmalayalam #403unlocked",
+ "tags": [
+  "laptop battery health malayalam",
+  "powercfg batteryreport",
+  "windows tips malayalam",
+  "battery report windows 11",
+  "laptop tips",
+  "computer tips malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}
