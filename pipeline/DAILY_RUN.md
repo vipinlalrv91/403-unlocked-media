@@ -103,3 +103,5 @@ Owner said all 403 videos feel the same (Gemini). From now: Gemini / any Google-
 never the same company two days running; prefer "wow" or "this protects you" payoffs (AI tools from different makers, scam/safety,
 government digital services like Sanchar Saathi, Aadhaar lock, DigiLocker). Take topics from the 12 Dec block in topics/queue.md
 in order, verifying each on official pages; skip any that can't be verified. Keep all other 403 rules.
+
+Also (owner, 12 Dec 2026): include trending PC / computer / Windows topics; at least one PC video every 2 days. The daily pair can be any two of: AI tool (non-Google preferred), PC/Windows, phone trick, safety/scam, government digital service, as long as the two differ. Take lines from topics/queue.md top to bottom.

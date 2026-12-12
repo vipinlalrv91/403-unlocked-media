@@ -76,15 +76,22 @@
 # RULES from now: (1) Gemini / Google-AI at most ONCE a week (none until 19 Dec). (2) Rotate tool makers: never the same company two days running.
 # (3) Prefer topics with a "wow" or "this protects you" payoff over settings walkthroughs. (4) Free + works in India, verified on official pages; if not verifiable, skip to the next line.
 # (5) Hidden-feature slot should alternate: phone trick / safety-scam-protection / government digital service.
+# OWNER 12 Dec 2026 (2nd message): add TRENDING tech topics incl. PC / computer. PC lines interleaved below; aim for at least one PC/computer video every 2 days.
 - [ ] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
+- [ ] laptop-battery-report | PC/Hidden: see your laptop battery's real health (powercfg /batteryreport: design vs full charge capacity, cycle count) | verified support.microsoft.com 'Caring for your battery in Windows' + Tom's Hardware
+- [ ] pc-prices-ram-shortage | PC/Trending: why laptops, RAM and SSDs cost more in 2026 (AI data centres eating memory supply) + buying tips (don't settle for low RAM) | verify latest India figures (IDC India, Counterpoint, Digit, Deccan Herald Nov 2026); no exact future price promises
 - [ ] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
 - [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
+- [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
 - [ ] ai-voice-clone-scam | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
+- [ ] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
 - [ ] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
+- [ ] phone-link-pc | PC/Hidden: use your Android phone's messages, calls and photos from your PC (Phone Link) | verify support.microsoft.com Phone Link
 - [ ] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
+- [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
 - [ ] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
 - [ ] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
