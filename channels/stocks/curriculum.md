@@ -56,8 +56,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 51 Market order vs limit order
 - [x] 52 Stop-loss explained
 - [x] 53 MYTH vs FACT: "Intraday is easy money" (cite SEBI study on F&O losses)
-- [ ] 54 Delivery vs intraday
-- [ ] 55 What are F&O? (high risk warning)
+- [x] 54 Delivery vs intraday
+- [x] 55 What are F&O? (high risk warning)
 - [ ] 56 Position sizing: never risk too much on one trade
 - [ ] 57 Taxes on shares: STCG vs LTCG (cite Income Tax Dept; rates change, say "check current rates")
 - [ ] 58 Common beginner mistakes
