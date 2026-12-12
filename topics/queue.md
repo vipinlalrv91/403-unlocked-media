@@ -77,18 +77,31 @@
 # (3) Prefer topics with a "wow" or "this protects you" payoff over settings walkthroughs. (4) Free + works in India, verified on official pages; if not verifiable, skip to the next line.
 # (5) Hidden-feature slot should alternate: phone trick / safety-scam-protection / government digital service.
 # OWNER 12 Dec 2026 (2nd message): add TRENDING tech topics incl. PC / computer. PC lines interleaved below; aim for at least one PC/computer video every 2 days.
-- [ ] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
-- [ ] laptop-battery-report | PC/Hidden: see your laptop battery's real health (powercfg /batteryreport: design vs full charge capacity, cycle count) | verified support.microsoft.com 'Caring for your battery in Windows' + Tom's Hardware
+# OWNER 12 Dec 2026 (3rd message): add OPERATING SYSTEM videos (Kali Linux, Parrot OS, Linux tips, Windows tips). One OS/Linux/Windows video EVERY day for now.
+# Security distros (Kali, Parrot): EDUCATIONAL ONLY - what it is, who uses it, legal warning. Never show attack steps, hacking tools in action, or 'hack WiFi/Instagram' style hooks.
 - [x] pc-prices-ram-shortage (posted 12 Dec on owner request) | PC/Trending: why laptops, RAM and SSDs cost more in 2026 (AI data centres eating memory supply) + buying tips (don't settle for low RAM) | verify latest India figures (IDC India, Counterpoint, Digit, Deccan Herald Nov 2026); no exact future price promises
+- [ ] what-is-kali-linux | OS: what Kali Linux is (free Debian-based OS for security testing, by OffSec), who uses it, why it's NOT for daily use; legal warning | EDUCATIONAL ONLY: no attack steps/tools demos; say testing others' systems without permission is a crime (IT Act 2000 s.43/66); verify kali.org docs; no Kali logo (no logos rule)
+- [ ] laptop-battery-report | PC/Hidden: see your laptop battery's real health (powercfg /batteryreport: design vs full charge capacity, cycle count) | verified support.microsoft.com 'Caring for your battery in Windows' + Tom's Hardware
+- [ ] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
+- [ ] linux-for-old-laptop | OS/PC: give an old slow laptop new life with free Linux (Linux Mint / Lubuntu), try from USB first, back up data | verify linuxmint.com / ubuntu.com system requirements; trending with RAM prices up
+- [ ] parrot-os | OS: Parrot OS, Debian-based security + privacy OS, Home edition for everyday use vs Security edition | EDUCATIONAL ONLY, same legal line as Kali; verify parrotsec.org docs; no logos
 - [ ] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
-- [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
 - [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
-- [ ] ai-voice-clone-scam | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
+- [ ] wsl-linux-on-windows | Windows+Linux: run Linux inside Windows with one command (wsl --install) | verify learn.microsoft.com WSL install page
+- [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
+- [ ] try-linux-live-usb | Linux: try Linux without installing (live USB), nothing changes on your PC until you install | verify ubuntu.com 'try Ubuntu' tutorial
 - [ ] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
+- [ ] ai-voice-clone-scam | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
+- [ ] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
+- [ ] linux-terminal-basics | Linux: 5 terminal commands every beginner should know (ls, cd, pwd, sudo apt update, man) + never paste commands you don't understand | verify Ubuntu docs
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
+- [ ] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
+- [ ] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
 - [ ] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
+- [ ] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
 - [ ] phone-link-pc | PC/Hidden: use your Android phone's messages, calls and photos from your PC (Phone Link) | verify support.microsoft.com Phone Link
+- [ ] windows-file-extensions | Windows/Safety: show file extensions to spot fake 'photo.jpg.exe' files | verify support.microsoft.com
 - [ ] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
 - [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com

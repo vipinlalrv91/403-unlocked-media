@@ -105,3 +105,9 @@ government digital services like Sanchar Saathi, Aadhaar lock, DigiLocker). Take
 in order, verifying each on official pages; skip any that can't be verified. Keep all other 403 rules.
 
 Also (owner, 12 Dec 2026): include trending PC / computer / Windows topics; at least one PC video every 2 days. The daily pair can be any two of: AI tool (non-Google preferred), PC/Windows, phone trick, safety/scam, government digital service, as long as the two differ. Take lines from topics/queue.md top to bottom.
+
+OPERATING SYSTEMS (owner, 12 Dec 2026): one OS / Linux / Windows video every day for now (Kali Linux, Parrot OS, Linux tips, Windows tips), in topics/queue.md order; both daily 403 videos may be PC/OS.
+Security distros are EDUCATIONAL ONLY: explain what it is, who uses it (security professionals, students in legal labs), and say plainly that testing or entering
+someone else's device/network/account without permission is a crime in India (IT Act 2000, sections 43 and 66). Never show attack steps, tools running against targets,
+password/WiFi/social-media "hacking" hooks, or anything that reads as a how-to. No distro logos (403 no-logos rule): show generic terminals, laptops and name text only.
+Verify on official docs (kali.org, parrotsec.org, ubuntu.com, linuxmint.com, learn.microsoft.com).
