@@ -11,6 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
+      # Overlapping runs (12 Dec 2026): a queued run used to see files the previous run had already posted and post them twice.
+      # Always start from the newest main, and never re-post a file that is already in posted/.
+      - run: |
+          git pull --rebase -q origin main || true
+          for f in outbox/*.json; do [ -e "posted/$(basename "$f")" ] && { echo "already posted, skipping: $f"; git rm -q "$f"; }; done; true
       - run: python3 publish/run_outbox.py
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
