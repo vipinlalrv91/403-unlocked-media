@@ -1,0 +1,61 @@
+{
+ "title": "jblwired",
+ "language": "ml",
+ "label": "Charge വേണ്ടാത്ത earphone 🎧",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Earphone-ന് ഒരിക്കലും *charge* വേണ്ടെങ്കിലോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "JBL C100SI *wired* earphones. Mic ഉള്ള 3.5mm jack.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മൂന്ന് size ear tips, ഒറ്റ button *remote*, 1.2 മീറ്റർ cable.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇന്ന് പല phone-ലും 3.5mm port *ഇല്ല*. Bluetooth-ഉം അല്ല.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *8*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "3.5mm jack, in-line mic, 3 ear tip sizes, 1.2m cable, one-button remote",
+   "url": "https://www.amazon.in/dp/B01DEWVZ2C"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "charge",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "wired",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

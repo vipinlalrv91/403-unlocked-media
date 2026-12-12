@@ -1,0 +1,61 @@
+{
+ "title": "ccable",
+ "language": "ml",
+ "label": "Fast charging cable ⚡",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Charging cable വേഗം *പൊട്ടുന്നോ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Portronics Konnect X, *60W* Type-C to Type-C cable.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Nylon braided, കുരുക്ക് കുറയും, data transfer-ഉം *ചെയ്യാം*.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ രണ്ടറ്റവും Type-C ആണ്, USB-A *ഇല്ല*. ഒരു മീറ്റർ നീളം മാത്രം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *9*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "60W PD, nylon braided, data transfer, Type-C both ends, 1m",
+   "url": "https://www.amazon.in/dp/B0CV42PXQN"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പൊട്ടുന്നോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "60W",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

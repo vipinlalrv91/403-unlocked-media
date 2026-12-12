@@ -3,7 +3,7 @@ These products show a text placeholder card on the site until a correct photo is
 Regenerate with the prompts in regen_photos.py, CHECK ports/plugs/no text, copy to gh-pages img/<ASIN>.jpg, push.
 
 - B0FKMM61N2 (FIXED 10 Dec: 3D still from reel)
-- B0CV42PXQN
+- B0CV42PXQN  FIXED 12 Dec: 3D still from reel #9
 - B002RL8X9U (FIXED 1 Dec: 3D still from reel)
 - B07C5Y29D5 (FIXED 2 Dec: 3D still from reel)
 - B07JKXSJMX
