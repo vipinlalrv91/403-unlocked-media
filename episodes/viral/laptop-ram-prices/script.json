@@ -1,0 +1,87 @@
+{
+ "title": "Why laptop prices are high",
+ "language": "ml",
+ "label": "TECH NEWS 💻",
+ "style": {
+  "accent": "#FF8A3D"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Laptop വില എന്താ ഇങ്ങനെ *കൂടുന്നത്*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു വർഷം കൊണ്ട് India-യിൽ laptop വില ശരാശരി *13* ശതമാനം കൂടി. വില കുറഞ്ഞവയ്ക്ക് 20 ശതമാനം.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "പ്രധാന കാരണം, RAM പോലുള്ള *memory* chips-ന്റെ ക്ഷാമം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "AI data centres-ലെ *server*-കൾക്ക് വേണ്ടി, memory കൂടുതലും അങ്ങോട്ട് പോകുന്നു.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ചില budget laptops-ൽ RAM-ഉം storage-ഉം കുറച്ചാണ് വരുന്നത്. *Specs* നോക്കി മാത്രം വാങ്ങൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "2027-ലും വില പെട്ടെന്ന് *കുറയില്ല* എന്നാണ് Techarc പ്രവചനം.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Laptop വാങ്ങാൻ ഇരിക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Laptops +13.5% Oct 2025-Oct 2026 in India, cheapest third +20.1%, smartphones +16.6%; memory costs; increases to persist through 2027",
+   "url": "https://www.deccanherald.com/business/memory-shortage-drives-up-smartphone-and-laptop-prices-in-india-report-4235465"
+  },
+  {
+   "claim": "AI infrastructure demand pulls memory supply to server memory; OEMs raising prices and cutting memory configurations",
+   "url": "https://www.digit.in/features/laptops/laptop-prices-set-to-go-up-in-india-soon-what-analysts-and-major-brands-say.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കൂടുന്നത്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "13",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "server",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "കുറയില്ല",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

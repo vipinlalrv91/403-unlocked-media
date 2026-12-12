@@ -79,7 +79,7 @@
 # OWNER 12 Dec 2026 (2nd message): add TRENDING tech topics incl. PC / computer. PC lines interleaved below; aim for at least one PC/computer video every 2 days.
 - [ ] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
 - [ ] laptop-battery-report | PC/Hidden: see your laptop battery's real health (powercfg /batteryreport: design vs full charge capacity, cycle count) | verified support.microsoft.com 'Caring for your battery in Windows' + Tom's Hardware
-- [ ] pc-prices-ram-shortage | PC/Trending: why laptops, RAM and SSDs cost more in 2026 (AI data centres eating memory supply) + buying tips (don't settle for low RAM) | verify latest India figures (IDC India, Counterpoint, Digit, Deccan Herald Nov 2026); no exact future price promises
+- [x] pc-prices-ram-shortage (posted 12 Dec on owner request) | PC/Trending: why laptops, RAM and SSDs cost more in 2026 (AI data centres eating memory supply) + buying tips (don't settle for low RAM) | verify latest India figures (IDC India, Counterpoint, Digit, Deccan Herald Nov 2026); no exact future price promises
 - [ ] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
 - [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
 - [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
