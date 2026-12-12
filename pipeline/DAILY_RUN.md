@@ -96,3 +96,10 @@ Per video:
 5. Copy final.mp4 -> videos/approved/<date>_<slug>.mp4, a frame (~1.5-4 s) -> <date>_<slug>_thumb.jpg, script.json+scenes.js -> episodes/viral/<slug>/,
    caption/title/tags in the outbox JSON exactly as before (with sources in the caption where useful). Start both 403 videos FIRST in the run
    (render in background) so they finish before 10:00.
+
+
+## 403 TOPIC VARIETY (owner, 12 Dec 2026)
+Owner said all 403 videos feel the same (Gemini). From now: Gemini / any Google-AI topic at most once a week (none before 19 Dec);
+never the same company two days running; prefer "wow" or "this protects you" payoffs (AI tools from different makers, scam/safety,
+government digital services like Sanchar Saathi, Aadhaar lock, DigiLocker). Take topics from the 12 Dec block in topics/queue.md
+in order, verifying each on official pages; skip any that can't be verified. Keep all other 403 rules.

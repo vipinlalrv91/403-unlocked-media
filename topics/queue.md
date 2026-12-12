@@ -71,3 +71,22 @@
 - [x] 2026-12-11 iphone-usbc-cable (user request, posted on demand)
 - [x] 2026-12-12 AI tool: Gemini Gems (10:00)
 - [x] 2026-12-12 Hidden feature: Wi-Fi Calling (16:00)
+
+# OWNER 12 Dec 2026: "all videos are same AI Gemini, add interesting topics".
+# RULES from now: (1) Gemini / Google-AI at most ONCE a week (none until 19 Dec). (2) Rotate tool makers: never the same company two days running.
+# (3) Prefer topics with a "wow" or "this protects you" payoff over settings walkthroughs. (4) Free + works in India, verified on official pages; if not verifiable, skip to the next line.
+# (5) Hidden-feature slot should alternate: phone trick / safety-scam-protection / government digital service.
+- [ ] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
+- [ ] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
+- [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
+- [ ] ai-voice-clone-scam | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
+- [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
+- [ ] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
+- [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
+- [ ] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
+- [ ] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [ ] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
+- [ ] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
+- [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
+- [ ] digilocker-licence | Hidden/Gov: DigiLocker driving licence and RC are valid documents | verify MoRTH / digilocker.gov.in
