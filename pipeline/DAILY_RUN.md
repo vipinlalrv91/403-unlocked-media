@@ -111,3 +111,5 @@ Security distros are EDUCATIONAL ONLY: explain what it is, who uses it (security
 someone else's device/network/account without permission is a crime in India (IT Act 2000, sections 43 and 66). Never show attack steps, tools running against targets,
 password/WiFi/social-media "hacking" hooks, or anything that reads as a how-to. No distro logos (403 no-logos rule): show generic terminals, laptops and name text only.
 Verify on official docs (kali.org, parrotsec.org, ubuntu.com, linuxmint.com, learn.microsoft.com).
+
+403 FOUR A DAY (owner, 12 Dec 2026): 403 UNLOCKED posts 4 videos daily at 10:00, 13:00, 16:00 and 21:00 IST (next 4 topics from topics/queue.md). Render 3D videos two at a time: (403 #1 + #2), (Kart 13:00 + 403 #3), (403 #4 + Kart 21:00).
