@@ -17,5 +17,20 @@
  ],
  "categoryId": "28",
  "privacy": "public",
- "kick": "2026-12-12T07:37:28Z"
+ "kick": "2026-12-12T07:37:28Z",
+ "result": {
+  "posted_at": "2026-12-12T07:40:17.047417+00:00",
+  "instagram": {
+   "id": "18047805647848077",
+   "url": "https://www.instagram.com/reel/Dg1yvQNvDqH/"
+  },
+  "youtube": {
+   "id": "oBhHudafLlI",
+   "url": "https://www.youtube.com/shorts/oBhHudafLlI",
+   "privacy": "public",
+   "channel_id": "UCeS13InBe6Upz3qgMcAwgDA",
+   "thumbnail": "set"
+  },
+  "note": "moved by hand: publisher commit conflicted (overlapping runs)"
+ }
 }
