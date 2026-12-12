@@ -59,6 +59,7 @@ CHARS = {
  "samudra": "Samudra Raja, the kind god-king of the ocean for a children's storybook, blue-green skin, long flowing wavy hair like sea waves, pearl and coral crown, pearl necklaces, sea-green silk robes, rising from gentle waves at his feet, hands folded in greeting, calm kind face, full body visible, ",
  "squirrel": "a tiny cute Indian palm squirrel (three dark stripes on its back) for a children's storybook, brown-grey fur, big shiny eyes, fluffy tail, holding a small pebble, standing on hind legs, sweet face, full body visible, ",
  "nala": "Nala, a clever young vanara engineer for a children's storybook, light brown fur face, small golden headband, yellow dhoti, carrying a big flat stone on his shoulder, cheerful smile, full body head to toe visible with feet, ",
+ "garuda": "Garuda the divine king of birds for a children's storybook, kind majestic eagle with a golden crown, bright red and gold feathers, white face with a gentle smile, wings spread wide, friendly not scary, full body visible, ",
 }
 BGS = {
  "setu": "a long stone bridge being built across a calm blue sea from a rocky Indian seashore, floating stones in a line toward a distant island, sunrise, no people, no letters, no watermark, ",
@@ -69,6 +70,7 @@ BGS = {
  "river": "calm wide Indian river with a small wooden boat on the bank, palm trees, sunset sky, ",
  "ocean": "vast blue ocean seen from a rocky Indian seashore, waves, sunrise, ",
  "ashokavanam": "beautiful garden of ashoka trees with red-orange ashoka flowers, a big shady ashoka tree in the centre with a stone seat beneath, soft moonlight evening, golden palace walls far behind, ",
+ "himalaya": "snowy Himalayan mountains at night under a full moon, one small green mountain glowing softly with magical herbs, ",
  "lanka": "golden city of Lanka on a hill across the sea, golden towers and palaces, evening sky, ",
  "ahalya_ashram": "a quiet old empty hermitage in the forest, small hut with thatched roof, a large smooth grey stone shaped like a seated person in the courtyard, soft morning light, falling leaves, ",
  "mithila_court": "grand royal court of Mithila with golden pillars and flower garlands, a single huge ornate golden archery bow lying horizontally on a long decorated golden stand in the centre of the hall, empty hall, no people, no gods, no statues, ",

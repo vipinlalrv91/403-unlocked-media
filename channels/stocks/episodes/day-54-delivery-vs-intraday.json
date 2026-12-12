@@ -1,0 +1,111 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-54",
+ "series": {
+  "day": 54,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Demat",
+ "thumb_text": [
+  "Delivery",
+  "vs Intraday"
+ ],
+ "title": "Delivery vs Intraday: വ്യത്യാസം എന്ത്? 📦⚡ | Day 54 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 54! Delivery vs Intraday. Delivery: ഓഹരി വാങ്ങി, മുഴുവൻ തുകയും കൊടുത്ത്, അടുത്ത working day-ൽ (T+1) നിങ്ങളുടെ demat account-ൽ വരും; എത്ര കാലം വേണമെങ്കിലും വെക്കാം. Intraday: അതേ ദിവസം വാങ്ങി വിൽക്കണം; close ചെയ്യാത്ത position broker market close-ന് മുൻപ് തനിയെ square off ചെയ്യും. Intraday-ൽ margin ഉപയോഗിക്കുന്നതിനാൽ റിസ്ക് കൂടുതലാണ്.\n\nDelivery vs intraday: in delivery you pay the full amount and the shares reach your demat account on the next working day (T+1), and you can hold them as long as you like. In intraday you must buy and sell on the same day; open positions are squared off by the broker before market close. Intraday often uses margin, so the risk is higher.\n\nSources: NSE investor education; SEBI T+1 settlement circular.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #delivery #intraday #stockmarketbasics #malayalam #thestoicbull",
+ "tags": [
+  "delivery vs intraday malayalam",
+  "what is delivery trading",
+  "intraday trading meaning malayalam",
+  "demat account t+1",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.nseindia.com/",
+  "https://www.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Delivery*-ഓ Intraday-ഓ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, പത്തിൽ ഏഴ്! ഡേ അമ്പത്തിനാല്. ഓഹരി വാങ്ങുമ്പോൾ ഡെലിവറിയും ഇൻട്രാഡേയും തമ്മിൽ എന്താണ് വ്യത്യാസം?",
+   "card": {
+    "type": "title",
+    "text": "DELIVERY vs INTRADAY",
+    "sub": "എന്താണ് വ്യത്യാസം?"
+   }
+  },
+  {
+   "tag": "delivery",
+   "text": "*Delivery*",
+   "say": "ഡെലിവറിയിൽ മുഴുവൻ പണവും കൊടുത്ത് വാങ്ങുന്നു. അടുത്ത വർക്കിംഗ് ഡേയിൽ ഓഹരി നിങ്ങളുടെ ഡീമാറ്റിൽ എത്തും.",
+   "card": {
+    "type": "big",
+    "value": "T+1",
+    "label": "ഓഹരി demat-ൽ എത്തും"
+   }
+  },
+  {
+   "tag": "hold",
+   "text": "എത്ര *കാലം*?",
+   "say": "എത്ര കാലം വേണമെങ്കിലും കൈയിൽ വെക്കാം. ദീർഘകാല നിക്ഷേപം ഇങ്ങനെയാണ്.",
+   "card": {
+    "type": "list",
+    "text": "Delivery",
+    "items": [
+     "മുഴുവൻ പണം",
+     "Demat-ൽ ഓഹരി",
+     "എത്ര കാലവും"
+    ]
+   }
+  },
+  {
+   "tag": "intraday",
+   "text": "*Intraday*",
+   "say": "ഇൻട്രാഡേയിൽ അതേ ദിവസം വാങ്ങി വിൽക്കണം. വിറ്റില്ലെങ്കിൽ, മാർക്കറ്റ് അടയ്ക്കും മുൻപ് ബ്രോക്കർ തനിയെ ക്ലോസ് ചെയ്യും.",
+   "card": {
+    "type": "list",
+    "text": "Intraday",
+    "items": [
+     "അതേ ദിവസം",
+     "Auto square-off",
+     "Margin = റിസ്ക്"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*തുടക്കം* Delivery",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. തുടക്കക്കാർ ആദ്യം ഡെലിവറിയിൽ പഠിക്കൂ. ഇൻട്രാഡേയിൽ റിസ്ക് വളരെ കൂടുതലാണ്.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "ആദ്യം Delivery",
+     "പതുക്കെ പഠിക്കൂ",
+     "റിസ്ക് അറിയൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഡെലിവറിയിൽ വാങ്ങിയ ഓഹരി എവിടെ എത്തും? എ, ഡീമാറ്റ് അക്കൗണ്ട്. ബി, ബാങ്ക് അക്കൗണ്ട്. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Delivery shares go to?",
+    "options": [
+     "Demat",
+     "Bank"
+    ]
+   }
+  }
+ ]
+}

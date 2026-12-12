@@ -1,0 +1,107 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-55",
+ "series": {
+  "day": 55,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: 9/10",
+ "thumb_text": [
+  "F&O",
+  "high risk!"
+ ],
+ "title": "F&O എന്താണ്? ⚠️ 10-ൽ 9 പേർക്കും നഷ്ടം | Day 55 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 55! F&O എന്നാൽ Futures and Options. ഇവ derivatives ആണ്: ഇവയുടെ വില ഒരു ഓഹരിയുടെയോ index-ന്റെയോ (ഉദാ: Nifty) വിലയെ ആശ്രയിച്ചിരിക്കും. Lot ആയി trade ചെയ്യുന്നു, ചെറിയ margin കൊണ്ട് വലിയ position എടുക്കാം; അതുകൊണ്ട് ലാഭവും നഷ്ടവും പല മടങ്ങാകും. SEBI-യുടെ പഠനം (സെപ്റ്റംബർ 2024): FY22 മുതൽ FY24 വരെ 93% individual F&O traders-ന് നഷ്ടം; ആകെ നഷ്ടം ₹1.8 ലക്ഷം കോടിയിലധികം.\n\nF&O means futures and options. They are derivatives whose value depends on an underlying stock or index such as Nifty. They trade in lots and use margin, so small moves create big profits or losses. A SEBI study (September 2024) found 93% of individual equity F&O traders lost money between FY22 and FY24, with combined losses over ₹1.8 lakh crore.\n\nSource: SEBI press release, 23 September 2024 (updated study on individual traders in equity F&O).\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #fno #futuresandoptions #sebi #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "what is f&o malayalam",
+  "futures and options malayalam",
+  "sebi study f&o losses 93",
+  "f&o risk",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html",
+  "https://www.businesstoday.in/markets/story/93-of-individual-traders-incurred-losses-in-equity-fo-during-fy22-fy24-sebi-study-447102-2024-09-23"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*F&O* എന്താണ്?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ഡീമാറ്റ്! ഡേ അമ്പത്തിയഞ്ച്. എഫ് ആൻഡ് ഒ എന്ന് എല്ലാവരും പറയുന്നു. സത്യത്തിൽ ഇത് എന്താണ്?",
+   "card": {
+    "type": "title",
+    "text": "F&O",
+    "sub": "Futures & Options"
+   }
+  },
+  {
+   "tag": "meaning",
+   "text": "*Derivatives*",
+   "say": "എഫ് ആൻഡ് ഒ എന്നാൽ ഫ്യൂച്ചേഴ്സും ഓപ്ഷൻസും. ഇവയുടെ വില, ഒരു ഓഹരിയുടെയോ നിഫ്റ്റി പോലുള്ള ഇൻഡക്സിന്റെയോ വിലയെ ആശ്രയിച്ചിരിക്കും.",
+   "card": {
+    "type": "list",
+    "text": "Derivatives",
+    "items": [
+     "Futures",
+     "Options",
+     "വില: Nifty / ഓഹരി"
+    ]
+   }
+  },
+  {
+   "tag": "leverage",
+   "text": "ചെറിയ പണം, *വലിയ* റിസ്ക്",
+   "say": "ചെറിയ മാർജിൻ കൊണ്ട് വലിയ പൊസിഷൻ എടുക്കാം. അതുകൊണ്ട് ചെറിയ മാറ്റം പോലും വലിയ നഷ്ടമാകാം.",
+   "card": {
+    "type": "big",
+    "value": "LEVERAGE",
+    "label": "ലാഭവും നഷ്ടവും പല മടങ്ങ്"
+   }
+  },
+  {
+   "tag": "fact",
+   "text": "SEBI *പഠനം*",
+   "say": "സെബിയുടെ പഠനം പ്രകാരം, മൂന്ന് വർഷത്തിൽ, നൂറിൽ തൊണ്ണൂറ്റിമൂന്ന് വ്യക്തിഗത എഫ് ആൻഡ് ഒ ട്രേഡർമാർക്കും നഷ്ടമായിരുന്നു.",
+   "card": {
+    "type": "big",
+    "value": "93%",
+    "label": "നഷ്ടം · SEBI, FY22–FY24"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*അറിയാതെ* തൊടരുത്",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. പൂർണ്ണമായി മനസ്സിലാക്കാതെ എഫ് ആൻഡ് ഒയിൽ ഇറങ്ങരുത്. നഷ്ടം താങ്ങാൻ പറ്റാത്ത പണം ഒരിക്കലും ഉപയോഗിക്കരുത്.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "ആദ്യം പഠിക്കൂ",
+     "കടം വാങ്ങി വേണ്ട",
+     "നഷ്ടം താങ്ങാവുന്നത് മാത്രം"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! സെബി പഠനത്തിൽ, എത്ര എഫ് ആൻഡ് ഒ ട്രേഡർമാർക്ക് നഷ്ടം? എ, പത്തിൽ അഞ്ച്. ബി, പത്തിൽ ഒൻപത്. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "SEBI: F&O loss-makers?",
+    "options": [
+     "5 / 10",
+     "9 / 10"
+    ]
+   }
+  }
+ ]
+}

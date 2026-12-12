@@ -1,0 +1,171 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-53",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ഗരുഡന്റെ വരവ്"
+ ],
+ "title": "രാമായണം 53 🦅 നാഗപാശവും ഗരുഡനും | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 53: ഇന്ദ്രജിത്തിന്റെ മായാ നാഗപാശത്തിൽ രാമനും ലക്ഷ്മണനും കുടുങ്ങി. എല്ലാവരും വിഷമിച്ചപ്പോൾ പക്ഷിരാജൻ ഗരുഡൻ പറന്നെത്തി, നാഗങ്ങൾ ഓടിപ്പോയി! 🦅\n\nRamayanam for kids in Malayalam, part 53: Indrajit's magic serpent ropes (Nagapasham) bind Rama and Lakshmana. Just when everyone is worried, Garuda, king of birds, flies in and the serpents slip away. Told gently for children.",
+ "tags": [
+  "ramayanam malayalam",
+  "nagapasham garuda",
+  "yuddha kandam kids",
+  "rama lakshmana",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ഗരുഡന്റെ വരവ്",
+   "icon": "🦅",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഒരു മായാ കയറിന്റെയും, ഒരു വലിയ പക്ഷിയുടെയും കഥ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "മായാ നാഗപാശം",
+   "mood": "mystery",
+   "chars": [
+    {
+     "img": "rama_forest_bow",
+     "h": 720,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 680,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണന്റെ മകൻ ഇന്ദ്രജിത്ത് മേഘങ്ങൾക്കിടയിൽ ഒളിച്ചിരുന്ന് മായാ നാഗപാശം അയച്ചു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ജ്യേഷ്ഠാ, പാമ്പുകളെപ്പോലുള്ള കയറുകൾ നമ്മളെ ചുറ്റുന്നു!"
+    },
+    {
+     "who": "narrator",
+     "text": "രാമനും ലക്ഷ്മണനും കെട്ടിൽ കുടുങ്ങി, തളർന്ന് ഉറങ്ങിപ്പോയി."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "night_forest",
+   "caption": "എല്ലാവർക്കും വിഷമം",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 680,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 680,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "അയ്യോ, നമ്മുടെ രാമനും ലക്ഷ്മണനും!"
+    },
+    {
+     "who": "vibhishana",
+     "text": "വിഷമിക്കേണ്ട ഹനുമാനേ. ഇത് മായയാണ്, ഇതിനും ഒരു വഴിയുണ്ടാകും."
+    },
+    {
+     "who": "narrator",
+     "text": "വാനരന്മാർ എല്ലാവരും രാമന്റെ ചുറ്റും കാവലിരുന്നു, പ്രാർത്ഥിച്ചു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ഗരുഡൻ പറന്നെത്തി!",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "garuda",
+     "h": 720,
+     "label": "ഗരുഡൻ",
+     "who": "garuda",
+     "x": 0.32,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അപ്പോൾ ആകാശത്ത് ഒരു സ്വർണ്ണ വെളിച്ചം! പക്ഷിരാജൻ ഗരുഡൻ ചിറകടിച്ച് പറന്നെത്തി."
+    },
+    {
+     "who": "garuda",
+     "text": "ഭയപ്പെടേണ്ട ശ്രീരാമാ, ഞാൻ വന്നിരിക്കുന്നു!"
+    },
+    {
+     "who": "narrator",
+     "text": "ഗരുഡനെ കണ്ടതും നാഗങ്ങൾ എല്ലാം ഓടിപ്പോയി. രാമനും ലക്ഷ്മണനും ഉണർന്ന് പുഞ്ചിരിച്ചു."
+    },
+    {
+     "who": "rama",
+     "text": "നന്ദി ഗരുഡാ, നീ ഞങ്ങളുടെ നല്ല കൂട്ടുകാരനാണ്."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നല്ലവർക്ക്",
+    "സഹായം വരും"
+   ],
+   "icon": "🦅",
+   "mood": "happy",
+   "narration": "മക്കളേ, നല്ലത് ചെയ്യുന്നവരെ, വിഷമത്തിലും സഹായിക്കാൻ ആരെങ്കിലും എത്തും. പ്രതീക്ഷ കൈവിടരുത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഹനുമാൻ ഒരു മല മുഴുവൻ എടുത്തുകൊണ്ട് വരുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

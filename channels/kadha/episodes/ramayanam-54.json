@@ -1,0 +1,167 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-54",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "സഞ്ജീവനി മല"
+ ],
+ "title": "രാമായണം 54 ⛰️ ഹനുമാനും സഞ്ജീവനി മലയും | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 54: യുദ്ധത്തിൽ ലക്ഷ്മണൻ ബോധം കെട്ടു വീണു. സഞ്ജീവനി എന്ന മരുന്ന് തേടി ഹനുമാൻ ഹിമാലയത്തിലേക്ക് പറന്നു, മരുന്ന് തിരിച്ചറിയാൻ കഴിയാതെ മല മുഴുവൻ എടുത്തുകൊണ്ട് വന്നു! ⛰️\n\nRamayanam for kids in Malayalam, part 54: Lakshmana falls unconscious in battle. Hanuman flies to the Himalayas for the Sanjeevani herb and, unable to pick it out, carries the whole mountain back. Lakshmana wakes up! Told gently for children.",
+ "tags": [
+  "ramayanam malayalam",
+  "hanuman sanjeevani",
+  "hanuman mountain kids",
+  "lakshmana",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സഞ്ജീവനി മല",
+   "icon": "⛰️",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഹനുമാൻ ഒരു മല മുഴുവൻ കൈയിലെടുക്കുന്ന കഥ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ലക്ഷ്മണൻ വീണു",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "jambavan",
+     "h": 680,
+     "label": "ജാംബവാൻ",
+     "who": "jambavan",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "യുദ്ധത്തിൽ ലക്ഷ്മണൻ തളർന്ന് ബോധം കെട്ടു വീണു. രാമന്റെ കണ്ണുകൾ നിറഞ്ഞു."
+    },
+    {
+     "who": "rama",
+     "text": "എന്റെ അനിയൻ ലക്ഷ്മണൻ! ഇനി എന്ത് ചെയ്യും?"
+    },
+    {
+     "who": "jambavan",
+     "text": "ഹിമാലയത്തിൽ സഞ്ജീവനി എന്ന ഒരു മരുന്നുണ്ട്. സൂര്യൻ ഉദിക്കും മുൻപ് അത് കൊണ്ടുവരണം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "himalaya",
+   "caption": "ഹിമാലയത്തിലേക്ക്",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 720,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "ഞാൻ പോകാം! ജയ് ശ്രീരാം!"
+    },
+    {
+     "who": "narrator",
+     "text": "ഹനുമാൻ കാറ്റിനേക്കാൾ വേഗത്തിൽ ഹിമാലയത്തിലേക്ക് പറന്നു. പക്ഷേ അവിടെ നിറയെ ചെടികൾ!"
+    },
+    {
+     "who": "hanuman",
+     "text": "ഏതാണ് സഞ്ജീവനി എന്ന് അറിയില്ലല്ലോ. എങ്കിൽ ഈ മല മുഴുവൻ കൊണ്ടുപോകാം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ലക്ഷ്മണൻ ഉണർന്നു!",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 680,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.25,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 680,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.52,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.8,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "സൂര്യൻ ഉദിക്കും മുൻപ് ഹനുമാൻ മലയുമായി തിരിച്ചെത്തി. മരുന്നിന്റെ മണം ഏറ്റതും ലക്ഷ്മണൻ കണ്ണുതുറന്നു."
+    },
+    {
+     "who": "lakshmana",
+     "text": "ജ്യേഷ്ഠാ, ഞാൻ ഉണർന്നു!"
+    },
+    {
+     "who": "rama",
+     "text": "ഹനുമാനേ, നീ എനിക്ക് എന്റെ സഹോദരനെപ്പോലെയാണ്. നന്ദി!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "സ്നേഹത്തിന്",
+    "അസാധ്യമില്ല"
+   ],
+   "icon": "⛰️",
+   "mood": "happy",
+   "narration": "മക്കളേ, നമ്മൾ സ്നേഹിക്കുന്നവർക്ക് വേണ്ടി മനസ്സുവെച്ചാൽ, മല പോലും ചെറുതാകും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഉറക്കപ്രിയനായ കുംഭകർണ്ണൻ ഉണരുന്നു! കാണാൻ കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
