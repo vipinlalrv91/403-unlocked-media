@@ -113,3 +113,10 @@ password/WiFi/social-media "hacking" hooks, or anything that reads as a how-to. 
 Verify on official docs (kali.org, parrotsec.org, ubuntu.com, linuxmint.com, learn.microsoft.com).
 
 403 FOUR A DAY (owner, 12 Dec 2026): 403 UNLOCKED posts 4 videos daily at 10:00, 13:00, 16:00 and 21:00 IST (next 4 topics from topics/queue.md). Render 3D videos two at a time: (403 #1 + #2), (Kart 13:00 + 403 #3), (403 #4 + Kart 21:00).
+
+## VEHICLE TIPS (owner 13 Dec 2026)
+- 403 UNLOCKED: ONE vehicle / transport tip per day among the 4 videos (topics/queue.md interleaves them; tag "Vehicle:").
+- Themes: mParivahan, DigiLocker DL/RC, Parivahan services (e-challan check, Sarathi DL renewal, PUCC, vehicle details), FASTag / Rajmargyatra, road-safety rights (cashless accident treatment, Good Samaritan).
+- Verify on official sources only (morth.gov.in, parivahan.gov.in, echallan.parivahan.gov.in, sarathi.parivahan.gov.in, nhai.gov.in, Kerala MVD) and name them in the caption. Fines, fees and prices change: give the date and say "check current".
+- Never show a real person's number plate or RC (use a clearly fake demo like KL 00 XX 0000). No "how to avoid a challan / camera" tricks, no evading police or tolls.
+- Visual: road/vehicle props (bike, car, phone with app-style screen, toll gate), no brand logos (generic app screens; say the app name in voice/caption).

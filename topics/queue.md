@@ -86,27 +86,36 @@
 - [x] linux-for-old-laptop | OS/PC: give an old slow laptop new life with free Linux (Linux Mint / Lubuntu), try from USB first, back up data | verify linuxmint.com / ubuntu.com system requirements; trending with RAM prices up
 - [x] parrot-os | OS: Parrot OS, Debian-based security + privacy OS, Home edition for everyday use vs Security edition | EDUCATIONAL ONLY, same legal line as Kali; verify parrotsec.org docs; no logos
 - [x] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
+# OWNER 13 Dec 2026: add VEHICLE tips (mParivahan, DigiLocker, Parivahan services). RULE: one vehicle/transport video per day among the 4 (interleaved below).
+# Vehicle rules: official sources only (morth.gov.in, parivahan.gov.in, nhai.gov.in, state MVD); never a real person's number plate; fines/prices change, say 'check current'; no 'how to avoid challan' tricks.
 - [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
 - [ ] wsl-linux-on-windows | Windows+Linux: run Linux inside Windows with one command (wsl --install) | verify learn.microsoft.com WSL install page
+- [ ] digital-dl-rc | Vehicle: DL + RC in DigiLocker / mParivahan are accepted as valid (MoRTH advisory 8 Aug 2018, Motor Vehicles Act/IT Act); a photo/scan is NOT enough, must be fetched in the app | verified 13 Dec: morth.gov.in advisory, Business Standard/Scroll; say enforcement can vary, carry the card as backup
 - [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
 - [ ] try-linux-live-usb | Linux: try Linux without installing (live USB), nothing changes on your PC until you install | verify ubuntu.com 'try Ubuntu' tutorial
 - [ ] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
+- [ ] fake-echallan-scam | Vehicle/Safety: fake traffic e-challan SMS/WhatsApp links + APKs; check only on echallan.parivahan.gov.in (Check Challan Status, vehicle/challan number); police don't send payment links | verified 13 Dec: Sanchar Saathi fake-challan advisory PDF, Onmanorama (Kerala MVD warning), Business Today
 - [ ] ai-voice-clone-scam | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
 - [ ] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
 - [ ] linux-terminal-basics | Linux: 5 terminal commands every beginner should know (ls, cd, pwd, sudo apt update, man) + never paste commands you don't understand | verify Ubuntu docs
+- [ ] fastag-annual-pass | Vehicle: FASTag Annual Pass, ₹3,075 (from 1 Apr 2026), 200 toll crossings or 1 year, private non-commercial vehicles, NH/NE plazas only (state roads still charge), activate on Rajmargyatra app / NHAI site, no new tag needed | verified 13 Dec: NHAI press release 15 Mar 2026, NHAI FAQ, Business Today; re-check price before posting
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
 - [ ] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
 - [ ] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
+- [ ] cashless-accident-treatment | Vehicle/Safety: any road-accident victim gets cashless treatment up to ₹1.5 lakh for 7 days at designated hospitals (scheme notified 5 May 2025, MV Act s.162) | verified 13 Dec: Lok Sabha answer Aug 2025, PTI/ThePrint; non-designated hospital = stabilisation only
 - [ ] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
 - [ ] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
+- [ ] good-samaritan-law | Vehicle/Safety: helping an accident victim? you are protected (Good Samaritan, MV Act s.134A), no questioning/detention, need not give name | verify morth.gov.in / MV Amendment Act 2019 before writing
 - [ ] phone-link-pc | PC/Hidden: use your Android phone's messages, calls and photos from your PC (Phone Link) | verify support.microsoft.com Phone Link
 - [ ] windows-file-extensions | Windows/Safety: show file extensions to spot fake 'photo.jpg.exe' files | verify support.microsoft.com
 - [ ] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [ ] mparivahan-vehicle-check | Vehicle: before buying a used bike/car, check RC status, insurance and fitness validity in mParivahan / Parivahan 'Know your vehicle details' | verify parivahan.gov.in; show only a demo number, never a real person's plate
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
 - [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
 - [ ] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [ ] dl-renewal-online | Vehicle: renew driving licence online on Sarathi (parivahan.gov.in), what needs RTO visit | verify sarathi.parivahan.gov.in; rules differ by state, say so
 - [ ] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
 - [ ] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
-- [ ] digilocker-licence | Hidden/Gov: DigiLocker driving licence and RC are valid documents | verify MoRTH / digilocker.gov.in
+- [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
