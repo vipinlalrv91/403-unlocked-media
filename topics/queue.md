@@ -119,3 +119,4 @@
 - [ ] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
 - [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
+- [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
