@@ -1,0 +1,20 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-13T11:27:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-13_sign-in-with-google.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-13_sign-in-with-google_thumb.jpg",
+ "title": "Sign in with Google എങ്ങനെ work ചെയ്യുന്നു? 🔑 Password app-ന് കിട്ടുമോ? #shorts",
+ "description": "Sign in with Google എങ്ങനെ work ചെയ്യുന്നു? 🔑\n\n1️⃣ App-ലെ 'Sign in with Google' button തൊട്ടാൽ Google-ന്റെ login page തുറക്കും. Address accounts.google.com ആണോ എന്ന് ഉറപ്പാക്കൂ (fake login pages സൂക്ഷിക്കുക).\n2️⃣ Password Google-ൽ മാത്രം type ചെയ്യുന്നു. App-ന് നിങ്ങളുടെ Google password കിട്ടില്ല.\n3️⃣ പേര്, email, profile photo പോലുള്ള ഏതൊക്കെ വിവരം app-ന് share ചെയ്യുമെന്ന് Google കാണിക്കും. നിങ്ങൾ Continue കൊടുക്കണം.\n4️⃣ പിന്നെ Google app-ന് ഒരു secure code/token അയയ്ക്കും, നിങ്ങൾ login ആകും (OAuth 2.0 + OpenID Connect standards).\n🧹 വേണ്ടാത്ത apps: Google Account → Security → third-party connections-ൽ നിന്ന് remove ചെയ്യാം.\n\nHow Sign in with Google works: the app sends you to Google's sign-in page (check the address is accounts.google.com), you type your password only at Google, Google shows what the app will get (name, email, photo), and after you continue it sends the app a secure code, built on OAuth 2.0 and OpenID Connect. Review or remove connected apps any time in your Google Account's Security page.\n\nSources: Google Account Help 'How Sign in with Google works'; Google for Developers 'Sign in with Google'\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #signinwithgoogle #googleaccount #cybersecurity #techmalayalam #403unlocked",
+ "caption": "Sign in with Google എങ്ങനെ work ചെയ്യുന്നു? 🔑\n\n1️⃣ App-ലെ 'Sign in with Google' button തൊട്ടാൽ Google-ന്റെ login page തുറക്കും. Address accounts.google.com ആണോ എന്ന് ഉറപ്പാക്കൂ (fake login pages സൂക്ഷിക്കുക).\n2️⃣ Password Google-ൽ മാത്രം type ചെയ്യുന്നു. App-ന് നിങ്ങളുടെ Google password കിട്ടില്ല.\n3️⃣ പേര്, email, profile photo പോലുള്ള ഏതൊക്കെ വിവരം app-ന് share ചെയ്യുമെന്ന് Google കാണിക്കും. നിങ്ങൾ Continue കൊടുക്കണം.\n4️⃣ പിന്നെ Google app-ന് ഒരു secure code/token അയയ്ക്കും, നിങ്ങൾ login ആകും (OAuth 2.0 + OpenID Connect standards).\n🧹 വേണ്ടാത്ത apps: Google Account → Security → third-party connections-ൽ നിന്ന് remove ചെയ്യാം.\n\nHow Sign in with Google works: the app sends you to Google's sign-in page (check the address is accounts.google.com), you type your password only at Google, Google shows what the app will get (name, email, photo), and after you continue it sends the app a secure code, built on OAuth 2.0 and OpenID Connect. Review or remove connected apps any time in your Google Account's Security page.\n\nSources: Google Account Help 'How Sign in with Google works'; Google for Developers 'Sign in with Google'\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #signinwithgoogle #googleaccount #cybersecurity #techmalayalam #403unlocked",
+ "tags": [
+  "sign in with google malayalam",
+  "google login safe",
+  "oauth malayalam",
+  "google account security malayalam",
+  "third party apps google account",
+  "tech malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

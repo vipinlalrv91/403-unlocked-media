@@ -1,0 +1,25 @@
+{
+ "title": "How Sign in with Google works",
+ "language": "ml",
+ "label": "ACCOUNT SAFETY",
+ "style": {"accent": "#C8F04A"},
+ "beats": [
+  {"id": "b1", "say": "Sign in with Google എങ്ങനെ *work* ചെയ്യുന്നു?", "step": "Sign in with Google", "scene": ""},
+  {"id": "b2", "say": "Button തൊട്ടാൽ Google-ന്റെ *login* page തുറക്കും, address accounts dot google dot com ആണോ എന്ന് നോക്കൂ.", "step": "Google login page", "scene": ""},
+  {"id": "b3", "say": "നിങ്ങളുടെ *password* Google-ന് മാത്രം, app-ന് അത് കിട്ടില്ല.", "step": "Password stays", "scene": ""},
+  {"id": "b4", "say": "പേര്, email, photo, ഏതൊക്കെ share ചെയ്യുമെന്ന് Google *കാണിക്കും*.", "step": "You approve", "scene": ""},
+  {"id": "b5", "say": "Continue കൊടുത്താൽ, Google app-ന് ഒരു secure *code* അയയ്ക്കും, നിങ്ങൾ login ആകും.", "step": "Secure code", "scene": ""},
+  {"id": "b6", "say": "വേണ്ടാത്ത apps, Google Account-ലെ *Security* page-ൽ നിന്ന് remove ചെയ്യാം.", "step": "Remove access", "scene": ""},
+  {"id": "b7", "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "step": "Share", "scene": ""}
+ ],
+ "sources": [
+  {"claim": "secure code, built on OAuth 2.0 / OpenID Connect, review/remove connections any time", "url": "https://support.google.com/accounts/answer/12849458"},
+  {"claim": "OAuth 2.0 and OIDC, user consents to share profile info", "url": "https://developers.google.com/identity/siwg"}
+ ],
+ "sfx": [
+  {"beat": "b1", "word": "work", "kind": "thump", "db": -12},
+  {"beat": "b3", "word": "password", "kind": "tick", "db": -12},
+  {"beat": "b5", "word": "code", "kind": "pop", "db": -12},
+  {"beat": "b7", "word": "share", "kind": "pop", "db": -12}
+ ]
+}
