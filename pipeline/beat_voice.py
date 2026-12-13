@@ -18,5 +18,7 @@ if rem is not None and rem < need + 300:
 out = os.path.join(proj, "voice"); os.makedirs(out, exist_ok=True)
 for b in sc["beats"]:
     text = re.sub(r"\*", "", b.get("tts", b["say"]))
+    # Owner 13 Dec 2026: say the brand in ENGLISH ("four oh three unlocked"), never "നാല്പത്തി മൂന്ന്"/"40 മൂന്ന്".
+    text = re.sub(r"(?:403|നാനൂറ്റി\s*മൂന്ന്)\s*(?:UNLOCKED|unlocked|Unlocked|അൺലോക്ക്ഡ്)", "Four-oh-three Unlocked", text)
     ms.tts(text, os.path.join(out, b["id"] + ".mp3"))
 print(json.dumps({"voice_dir": out, "engine": ms.ENGINE, "chars": need}))

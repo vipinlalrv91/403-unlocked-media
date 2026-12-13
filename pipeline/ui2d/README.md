@@ -29,3 +29,5 @@ ui.at('word') = when a word is spoken in this beat. ui.C = colours, ui.AC = acce
 ## Rules
 No real logos (draw generic UI, write the product name as text), no real people's data (demo numbers/plates only),
 no copied assets from the reference channel; our own mascot only.
+
+Brand in voice: beat_voice.py turns "403 UNLOCKED" into "Four-oh-three Unlocked" (English) for the TTS; on-screen text stays 403 UNLOCKED.

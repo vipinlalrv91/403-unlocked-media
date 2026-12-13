@@ -126,3 +126,6 @@ From 14 Dec every 403 UNLOCKED video uses the flat 2D "UI explainer" style in pi
 NOT the 3D viral-animate laptop/bike-mount style. Template: episodes/ui2d/wsl-linux-on-windows/. Render: node pipeline/ui2d/render.mjs <dir>
 (~1-2 min), then finish.py <dir> --no-render. Malayalikart reels stay in 3D viral-animate (products).
 Save each 403 project's script.json + scenes.js to episodes/ui2d/<slug>/.
+
+## BRAND NAME IN VOICE (owner 13 Dec 2026)
+The voice must say the channel name in ENGLISH: "Four-oh-three Unlocked", never "നാല്പത്തിമൂന്ന്" / "40 മൂന്ന്". pipeline/beat_voice.py does this automatically for "403 UNLOCKED" in any beat; captions on screen still show 403 UNLOCKED. Never put "403" alone in a "tts" override.
