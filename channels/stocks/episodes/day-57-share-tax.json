@@ -1,0 +1,103 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-57",
+ "series": {
+  "day": 57,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: STCG",
+ "thumb_text": [
+  "share tax",
+  "STCG/LTCG"
+ ],
+ "title": "ഓഹരി ലാഭത്തിന് tax എത്ര? 🧾 STCG vs LTCG | Day 57 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 57! Listed ഓഹരികൾ (STT അടച്ചത്) 12 മാസത്തിനുള്ളിൽ വിറ്റാൽ ലാഭം Short Term Capital Gain (STCG): 20% tax. 12 മാസത്തിൽ കൂടുതൽ കൈവശം വെച്ച് വിറ്റാൽ Long Term Capital Gain (LTCG): ഒരു വർഷം ₹1.25 ലക്ഷം വരെയുള്ള LTCG-ക്ക് tax ഇല്ല, അതിന് മുകളിൽ 12.5%. (23 ജൂലൈ 2024 മുതലുള്ള നിരക്കുകൾ; Budget 2026-ൽ മാറ്റമില്ല.) Surcharge, cess എന്നിവ കൂടി വരാം. നിരക്കുകൾ മാറാം; ഇപ്പോഴത്തെ നിരക്ക് Income Tax Department site-ൽ നോക്കൂ, സംശയം ഉണ്ടെങ്കിൽ ഒരു tax professional-നോട് ചോദിക്കൂ.\n\nTax on share profits in India (listed shares, STT paid): sold within 12 months = short-term capital gain (STCG), taxed at 20%. Held more than 12 months = long-term capital gain (LTCG): no tax on the first ₹1.25 lakh of LTCG in a financial year, 12.5% above that. These rates apply from 23 July 2024 and were unchanged in Budget 2026. Surcharge and cess may apply. Rates can change, so check the current rates on the Income Tax Department website or ask a tax professional.\n\nSources: Income Tax Department (incometaxindia.gov.in, capital gains); Business Standard (Budget 2026: capital gains rates unchanged).\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #capitalgains #stcg #ltcg #incometax #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "stcg ltcg malayalam",
+  "tax on shares india malayalam",
+  "capital gains tax shares 2026",
+  "ltcg 1.25 lakh",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://incometaxindia.gov.in/",
+  "https://www.business-standard.com/budget/news/budget-2026-ltcg-tax-rates-unchanged-for-fy27-fm-sitharaman-126020100424_1.html"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "ലാഭത്തിന് *tax*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ആയിരം രൂപ! ഡേ അമ്പത്തിയേഴ്. ഓഹരി വിറ്റ് കിട്ടുന്ന ലാഭത്തിന് ടാക്സ് എത്ര?",
+   "card": {
+    "type": "title",
+    "text": "SHARE TAX",
+    "sub": "STCG vs LTCG"
+   }
+  },
+  {
+   "tag": "stcg",
+   "text": "12 മാസത്തിനുള്ളിൽ",
+   "say": "പന്ത്രണ്ട് മാസത്തിനുള്ളിൽ വിറ്റാൽ, അത് ഷോർട്ട് ടേം ക്യാപിറ്റൽ ഗെയിൻ. ടാക്സ് ഇരുപത് ശതമാനം.",
+   "card": {
+    "type": "big",
+    "value": "STCG 20%",
+    "label": "12 മാസത്തിനുള്ളിൽ വിറ്റാൽ"
+   }
+  },
+  {
+   "tag": "ltcg",
+   "text": "12 മാസത്തിനു *ശേഷം*",
+   "say": "പന്ത്രണ്ട് മാസത്തിൽ കൂടുതൽ വെച്ചിട്ട് വിറ്റാൽ, ലോങ് ടേം. നിരക്ക് പന്ത്രണ്ടര ശതമാനം.",
+   "card": {
+    "type": "big",
+    "value": "LTCG 12.5%",
+    "label": "12 മാസത്തിന് ശേഷം"
+   }
+  },
+  {
+   "tag": "exemption",
+   "text": "*₹1.25 ലക്ഷം* വരെ ഇളവ്",
+   "say": "പക്ഷേ ഒരു വർഷം ഒന്നേകാൽ ലക്ഷം രൂപ വരെയുള്ള ലോങ് ടേം ലാഭത്തിന് ടാക്സ് ഇല്ല.",
+   "card": {
+    "type": "big",
+    "value": "₹1.25 L",
+    "label": "LTCG ഇളവ് / വർഷം"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "നിരക്ക് *മാറാം*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ടാക്സ് നിരക്കുകൾ മാറാം. ഇൻകം ടാക്സ് സൈറ്റിൽ ഇപ്പോഴത്തെ നിരക്ക് നോക്കൂ, സംശയമുണ്ടെങ്കിൽ ഒരു ടാക്സ് പ്രൊഫഷണലിനോട് ചോദിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Rates മാറാം",
+     "Official site നോക്കൂ",
+     "Tax professional"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ആറ് മാസം കഴിഞ്ഞ് ഓഹരി വിറ്റാൽ ലാഭം ഏതാണ്? എ, എസ് ടി സി ജി. ബി, എൽ ടി സി ജി. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "6 മാസം കഴിഞ്ഞ് വിറ്റാൽ?",
+    "options": [
+     "STCG",
+     "LTCG"
+    ]
+   }
+  }
+ ]
+}

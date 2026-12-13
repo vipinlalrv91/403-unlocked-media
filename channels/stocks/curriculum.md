@@ -58,8 +58,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 53 MYTH vs FACT: "Intraday is easy money" (cite SEBI study on F&O losses)
 - [x] 54 Delivery vs intraday
 - [x] 55 What are F&O? (high risk warning)
-- [ ] 56 Position sizing: never risk too much on one trade
-- [ ] 57 Taxes on shares: STCG vs LTCG (cite Income Tax Dept; rates change, say "check current rates")
+- [x] 56 Position sizing: never risk too much on one trade
+- [x] 57 Taxes on shares: STCG vs LTCG (cite Income Tax Dept; rates change, say "check current rates")
 - [ ] 58 Common beginner mistakes
 - [ ] 59 Investor psychology: fear and greed
 - [ ] 60 MYTH vs FACT: "Experts are always right"

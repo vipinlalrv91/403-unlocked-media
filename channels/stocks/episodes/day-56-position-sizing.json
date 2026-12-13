@@ -1,0 +1,106 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-56",
+ "series": {
+  "day": 56,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: ₹1,000",
+ "thumb_text": [
+  "1 trade",
+  "how much?"
+ ],
+ "title": "ഒരു trade-ൽ എത്ര risk എടുക്കാം? 🎯 Position sizing | Day 56 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 56! Position sizing എന്നാൽ ഒരു trade-ൽ എത്ര പണം risk ചെയ്യണം എന്ന് മുൻകൂട്ടി തീരുമാനിക്കൽ. പല educators-ഉം പഠിപ്പിക്കുന്ന ഒരു rule: ഒരു trade-ൽ ആകെ capital-ന്റെ 1-2% മാത്രം നഷ്ടപ്പെടാൻ സമ്മതിക്കുക. ഉദാ: ₹1,00,000 capital, 1% risk = ഒരു trade-ൽ പരമാവധി നഷ്ടം ₹1,000. Stop-loss എവിടെ എന്ന് തീരുമാനിച്ചിട്ടാണ് എത്ര ഓഹരി വാങ്ങണം എന്ന് കണക്കാക്കുന്നത്. എല്ലാ പണവും ഒരു trade-ൽ ഇട്ടാൽ ഒരൊറ്റ തെറ്റ് മതി വലിയ നഷ്ടത്തിന്.\n\nPosition sizing means deciding in advance how much of your capital you are willing to lose on one trade. A guideline many educators teach is to risk only 1-2% of total capital per trade: with ₹1,00,000, a 1% risk means a maximum loss of ₹1,000 on that trade. You first decide where your stop-loss is, then work out how many shares fit that risk. Putting everything into one trade means one mistake can cause a big loss. The 1-2% figure is a common teaching guideline, not a rule for everyone.\n\nNote: the 1-2% risk guideline is a common teaching rule of thumb in trading education, not a SEBI rule. SEBI investor education: investor.sebi.gov.in\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #positionsizing #riskmanagement #stockmarket #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "position sizing malayalam",
+  "risk management trading malayalam",
+  "1 percent rule trading",
+  "stop loss malayalam",
+  "stock market for beginners malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "എത്ര *risk*?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, പത്തിൽ ഒൻപത്! ഡേ അമ്പത്തിയാറ്. ഒരു ട്രേഡിൽ എത്ര പണം റിസ്ക് ചെയ്യാം?",
+   "card": {
+    "type": "title",
+    "text": "POSITION SIZING",
+    "sub": "ഒരു trade-ൽ എത്ര?"
+   }
+  },
+  {
+   "tag": "meaning",
+   "text": "മുൻകൂട്ടി *തീരുമാനിക്കൂ*",
+   "say": "പൊസിഷൻ സൈസിങ് എന്നാൽ, ഒരു ട്രേഡിൽ പരമാവധി എത്ര നഷ്ടം സഹിക്കാം എന്ന് ആദ്യമേ തീരുമാനിക്കൽ.",
+   "card": {
+    "type": "list",
+    "text": "Before you buy",
+    "items": [
+     "Max loss എത്ര?",
+     "Stop-loss എവിടെ?",
+     "എത്ര ഓഹരി?"
+    ]
+   }
+  },
+  {
+   "tag": "rule",
+   "text": "*1–2%* മാത്രം",
+   "say": "പലരും പഠിപ്പിക്കുന്ന ഒരു റൂൾ: ഒരു ട്രേഡിൽ ആകെ ക്യാപിറ്റലിന്റെ ഒന്നോ രണ്ടോ ശതമാനം മാത്രം റിസ്ക് ചെയ്യുക.",
+   "card": {
+    "type": "big",
+    "value": "1–2%",
+    "label": "ഒരു trade-ൽ risk"
+   }
+  },
+  {
+   "tag": "example",
+   "text": "*₹1,000* മാത്രം",
+   "say": "ഉദാഹരണം. ഒരു ലക്ഷം രൂപ ക്യാപിറ്റൽ, ഒരു ശതമാനം റിസ്ക്. അപ്പോൾ ഒരു ട്രേഡിൽ പരമാവധി നഷ്ടം ആയിരം രൂപ.",
+   "card": {
+    "type": "big",
+    "value": "₹1,000",
+    "label": "₹1,00,000 × 1%"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "എല്ലാം *ഒന്നിൽ* വേണ്ട",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. എല്ലാ പണവും ഒരു ട്രേഡിൽ ഇടരുത്. ഒരു തെറ്റ് മതി, എല്ലാം പോകാൻ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Risk ആദ്യം",
+     "Stop-loss വെക്കൂ",
+     "All-in വേണ്ട"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! അൻപതിനായിരം രൂപയുടെ രണ്ട് ശതമാനം എത്ര? എ, ആയിരം. ബി, അയ്യായിരം. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "2% of ₹50,000?",
+    "options": [
+     "₹1,000",
+     "₹5,000"
+    ]
+   }
+  }
+ ]
+}
