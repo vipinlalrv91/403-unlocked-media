@@ -89,7 +89,7 @@
 # OWNER 13 Dec 2026: add VEHICLE tips (mParivahan, DigiLocker, Parivahan services). RULE: one vehicle/transport video per day among the 4 (interleaved below).
 # Vehicle rules: official sources only (morth.gov.in, parivahan.gov.in, nhai.gov.in, state MVD); never a real person's number plate; fines/prices change, say 'check current'; no 'how to avoid challan' tricks.
 - [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
-- [ ] wsl-linux-on-windows | Windows+Linux: run Linux inside Windows with one command (wsl --install) | verify learn.microsoft.com WSL install page
+- [x] wsl-linux-on-windows | Windows+Linux: run Linux inside Windows with one command (wsl --install) | verify learn.microsoft.com WSL install page
 - [ ] digital-dl-rc | Vehicle: DL + RC in DigiLocker / mParivahan are accepted as valid (MoRTH advisory 8 Aug 2018, Motor Vehicles Act/IT Act); a photo/scan is NOT enough, must be fetched in the app | verified 13 Dec: morth.gov.in advisory, Business Standard/Scroll; say enforcement can vary, carry the card as backup
 - [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
 - [ ] try-linux-live-usb | Linux: try Linux without installing (live USB), nothing changes on your PC until you install | verify ubuntu.com 'try Ubuntu' tutorial

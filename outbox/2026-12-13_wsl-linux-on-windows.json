@@ -1,0 +1,20 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-13T11:12:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-13_wsl-linux-on-windows.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-13_wsl-linux-on-windows_thumb.jpg",
+ "title": "Windows-ൽ Linux ഓടിക്കാം! 🐧 ഒറ്റ command: wsl --install #shorts",
+ "description": "Windows-ൽ Linux ഓടിക്കാം! 🐧\n\n🪟 Microsoft-ന്റെ free tool: WSL (Windows Subsystem for Linux).\n1️⃣ PowerShell → Run as administrator.\n2️⃣ wsl --install എന്ന് type ചെയ്ത് Enter.\n3️⃣ PC restart ചെയ്യൂ. Default ആയി Ubuntu Linux install ആകും.\n✅ Windows 11-ലും Windows 10 version 2004 (build 19041) മുതലും പ്രവർത്തിക്കും. പഴയ builds-ന് Microsoft-ന്റെ manual install steps നോക്കൂ.\n💡 Dual boot വേണ്ട: Linux commands (ls, cd, sudo apt update) Windows-ൽ തന്നെ പഠിക്കാം.\n\nRun Linux inside Windows with Microsoft's free WSL (Windows Subsystem for Linux): open PowerShell as administrator, type wsl --install, then restart. Ubuntu is installed by default. Works on Windows 11 and Windows 10 version 2004 (build 19041) or later; older builds need the manual steps.\n\nSource: Microsoft Learn, 'How to install Linux on Windows with WSL'\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #wsl #linux #windows #ubuntu #techmalayalam #403unlocked",
+ "caption": "Windows-ൽ Linux ഓടിക്കാം! 🐧\n\n🪟 Microsoft-ന്റെ free tool: WSL (Windows Subsystem for Linux).\n1️⃣ PowerShell → Run as administrator.\n2️⃣ wsl --install എന്ന് type ചെയ്ത് Enter.\n3️⃣ PC restart ചെയ്യൂ. Default ആയി Ubuntu Linux install ആകും.\n✅ Windows 11-ലും Windows 10 version 2004 (build 19041) മുതലും പ്രവർത്തിക്കും. പഴയ builds-ന് Microsoft-ന്റെ manual install steps നോക്കൂ.\n💡 Dual boot വേണ്ട: Linux commands (ls, cd, sudo apt update) Windows-ൽ തന്നെ പഠിക്കാം.\n\nRun Linux inside Windows with Microsoft's free WSL (Windows Subsystem for Linux): open PowerShell as administrator, type wsl --install, then restart. Ubuntu is installed by default. Works on Windows 11 and Windows 10 version 2004 (build 19041) or later; older builds need the manual steps.\n\nSource: Microsoft Learn, 'How to install Linux on Windows with WSL'\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #wsl #linux #windows #ubuntu #techmalayalam #403unlocked",
+ "tags": [
+  "wsl malayalam",
+  "linux on windows malayalam",
+  "wsl install windows 11",
+  "ubuntu on windows",
+  "linux malayalam",
+  "windows tips malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}
