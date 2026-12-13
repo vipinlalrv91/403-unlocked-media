@@ -1,0 +1,81 @@
+{
+ "title": "ChatGPT free images",
+ "language": "ml",
+ "label": "AI TOOL 🤖",
+ "style": {
+  "accent": "#7BE0C3"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ChatGPT-ൽ free ആയി *images*!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ChatGPT-ന്റെ free account-ലും ഇപ്പോൾ images ഉണ്ടാക്കാം, ഒരു വാക്യം *type* ചെയ്താൽ മതി.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഉദാഹരണത്തിന്, മഴയത്ത് ഒരു ചായക്കട, poster style എന്ന് *എഴുതൂ*.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "സ്വന്തം photo upload ചെയ്ത്, background മാറ്റി *edit* ചെയ്യാനും പറയാം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ free-ൽ ഒരു ദിവസം കുറച്ച് images മാത്രം; *limit* കഴിഞ്ഞാൽ കുറച്ചു നേരം കാത്തിരിക്കണം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "മറ്റൊരാളുടെ photo അനുവാദമില്ലാതെ edit ചെയ്യരുത്, *fake* ഉണ്ടാക്കരുത്.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "AI ഇഷ്ടമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Free plan: image creation available with separate usage limits; ChatGPT shows when you can try again",
+   "url": "https://help.openai.com/en/articles/9275245-using-chatgpt-s-free-plan"
+  },
+  {
+   "claim": "Image generation available to free users",
+   "url": "https://www.engadget.com/ai/openais-built-in-image-generator-for-chatgpt-is-now-available-to-free-users-120003146.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "images",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "എഴുതൂ",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "limit",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

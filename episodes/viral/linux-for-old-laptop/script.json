@@ -1,0 +1,81 @@
+{
+ "title": "Old laptop Linux",
+ "language": "ml",
+ "label": "OPERATING SYSTEM 🐧",
+ "style": {
+  "accent": "#FFC93C"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പഴയ *laptop* കളയല്ലേ!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Windows-ൽ ഇഴയുന്ന പഴയ laptop-ന്, free ആയ Linux ഒരു പുതിയ *ജീവൻ* തരും.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Linux Mint-ന് കുറഞ്ഞത് 2GB RAM-ഉം 20GB *storage*-ഉം മതി; 4GB RAM ഉണ്ടെങ്കിൽ കൂടുതൽ smooth.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ആദ്യം install ചെയ്യാതെ, ഒരു USB-യിൽ നിന്ന് *try* ചെയ്തു നോക്കാം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഇഷ്ടപ്പെട്ടാൽ മാത്രം install ചെയ്യൂ, അതിനു മുൻപ് files *backup* എടുക്കണം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Browser, YouTube, documents, എല്ലാം *free* ആയി ഉപയോഗിക്കാം.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "പഴയ laptop ഉള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Linux Mint 22 requirements: 2GB RAM (4GB recommended), 20GB disk (100GB recommended), 64-bit",
+   "url": "https://blog.linuxmint.com/?p=4725"
+  },
+  {
+   "claim": "Live USB: try Linux Mint without installing",
+   "url": "https://linuxmint-installation-guide.readthedocs.io/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "laptop",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "try",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "backup",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
