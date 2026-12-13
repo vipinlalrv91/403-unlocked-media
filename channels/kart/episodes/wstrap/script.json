@@ -1,0 +1,61 @@
+{
+ "title": "wstrap",
+ "language": "ml",
+ "label": "Watch strap ⌚",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Watch-ന്റെ *strap* പഴകിയോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "TECHONTO-യുടെ ഈ 22mm strap, soft *silicone*, വിയർപ്പിലും comfortable.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Folding magnetic lock ഉണ്ട്, quick-release *pins* ഉള്ളതുകൊണ്ട് മാറ്റാനും എളുപ്പം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ 22mm lug ഉള്ള watch-ന് *മാത്രം*. നിങ്ങളുടെ watch *model* listing-ൽ ഉറപ്പാക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *11*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "22mm silicone strap, folding magnetic lock, quick-release pins",
+   "url": "https://www.amazon.in/dp/B0C8ZCWKGF"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "strap",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "pins",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "model",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

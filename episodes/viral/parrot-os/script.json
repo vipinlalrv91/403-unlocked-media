@@ -1,0 +1,81 @@
+{
+ "title": "Parrot OS",
+ "language": "ml",
+ "label": "OPERATING SYSTEM 🐧",
+ "style": {
+  "accent": "#4FD1E8"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Kali അല്ല, *Parrot* OS അറിയാമോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Parrot OS, Debian അടിസ്ഥാനമാക്കിയ, *privacy*-ക്ക് പ്രാധാന്യം നൽകുന്ന ഒരു free Linux ആണ്.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇതിന്റെ *Home* edition, browsing, office, coding പോലുള്ള ദിവസ ഉപയോഗത്തിനുള്ളതാണ്.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Security edition, അനുവാദമുള്ള systems test ചെയ്യുന്ന security *professionals*-ന് വേണ്ടി.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അനുവാദമില്ലാതെ മറ്റൊരാളുടെ system-ൽ കയറിയാൽ, IT Act പ്രകാരം *ജയിൽ* വരെ കിട്ടാം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പരീക്ഷിക്കാൻ, സ്വന്തം PC-യിൽ ഒരു *virtual* machine-ൽ Home edition മതി.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux ഇഷ്ടമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Home and Security editions are identical except pre-installed software; Home = daily use and development; Security = pentesting tools",
+   "url": "https://parrotsec.org/docs/introduction/download-parrot/"
+  },
+  {
+   "claim": "Parrot OS: Debian-based, security and privacy focused",
+   "url": "https://parrotsec.org/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Parrot",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ജയിൽ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "virtual",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
