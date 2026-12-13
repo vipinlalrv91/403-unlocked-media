@@ -1,0 +1,25 @@
+{
+ "title": "Is your phone listening for ads?",
+ "language": "ml",
+ "label": "PRIVACY",
+ "style": {"accent": "#C8F04A"},
+ "beats": [
+  {"id": "b1", "say": "Friends-നോട് പറഞ്ഞതിന്റെ *ad* വന്നോ?", "step": "Talked → ad?", "scene": ""},
+  {"id": "b2", "say": "Phone കേൾക്കുന്നു എന്നാണ് പലരും കരുതുന്നത്, പക്ഷേ 17,000 apps test ചെയ്ത ഒരു *study* അതിന് തെളിവ് കണ്ടില്ല.", "step": "Mic? No proof", "scene": ""},
+  {"id": "b3", "say": "Ad വരുന്നത് നിങ്ങളുടെ *search*, location, app activity ഇവ വെച്ചാണ്.", "step": "Your data trail", "scene": ""},
+  {"id": "b4", "say": "ഒരേ Wi-Fi-ലോ ഒരേ സ്ഥലത്തോ ഉള്ള friend search ചെയ്താലും, നിങ്ങൾക്ക് *ad* വരാം.", "step": "Friend's search", "scene": ""},
+  {"id": "b5", "say": "പിന്നെ, match ആയ ad മാത്രം നമ്മൾ *ഓർക്കും*, ബാക്കി എല്ലാം മറക്കും.", "step": "We remember hits", "scene": ""},
+  {"id": "b6", "say": "എന്നാലും, ഏതൊക്കെ apps-ന് *microphone* permission ഉണ്ടെന്ന് settings-ൽ നോക്കി, വേണ്ടാത്തത് off ചെയ്യൂ.", "step": "Check mic access", "scene": ""},
+  {"id": "b7", "say": "ഈ doubt ഉള്ള കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!", "step": "Share", "scene": ""}
+ ],
+ "sources": [
+  {"claim": "Northeastern University 2018: 17,000+ Android apps tested, no evidence of secret audio recording", "url": "https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-your-phone-is-secretly-listening-to-you-1826961188"},
+  {"claim": "ads from searches, location, app activity, social/location links to friends, confirmation bias; check mic permissions", "url": "https://www.kaspersky.com/resource-center/threats/does-your-phone-listen-to-you"}
+ ],
+ "sfx": [
+  {"beat": "b1", "word": "ad", "kind": "thump", "db": -12},
+  {"beat": "b2", "word": "study", "kind": "tick", "db": -12},
+  {"beat": "b4", "word": "ad", "kind": "pop", "db": -12},
+  {"beat": "b7", "word": "share", "kind": "pop", "db": -12}
+ ]
+}
