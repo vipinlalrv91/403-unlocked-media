@@ -1,0 +1,81 @@
+{
+ "title": "Sanchar Saathi SIM check",
+ "language": "ml",
+ "label": "SAFETY TIP 🛡️",
+ "style": {
+  "accent": "#FF9F43"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ പേരിൽ എത്ര *SIM*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Government of India-യുടെ Sanchar Saathi എന്ന site-ഉം app-ഉം, തികച്ചും *free* ആണ്.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Know your mobile connections തുറന്ന്, നിങ്ങളുടെ number-ഉം *OTP*-യും കൊടുത്താൽ മതി.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "നിങ്ങളുടെ പേരിൽ എടുത്ത എല്ലാ mobile *numbers*-ഉം അവിടെ കാണാം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അറിയാത്ത ഒരെണ്ണം കണ്ടാൽ, Not my *number* എന്ന് report ചെയ്യാം.",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഒരാളുടെ പേരിൽ, മിക്ക സംസ്ഥാനങ്ങളിലും പരമാവധി *9* connections മാത്രമേ പാടുള്ളൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Family group-ൽ *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Sanchar Saathi lets citizens know mobile connections in their name and get unwanted ones disconnected",
+   "url": "https://www.sancharsaathi.gov.in/"
+  },
+  {
+   "claim": "Max 9 connections per person (6 in J&K/North-East LSAs)",
+   "url": "https://en.vikaspedia.in/viewcontent/e-governance/artificial-intelligence/sanchar-saathi-portal-initiative?lgn=en"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "SIM",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "OTP",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "number",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

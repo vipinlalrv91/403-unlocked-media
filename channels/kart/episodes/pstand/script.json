@@ -1,0 +1,61 @@
+{
+ "title": "pstand",
+ "language": "ml",
+ "label": "Desk phone stand 📱",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Phone നോക്കി കഴുത്ത് *വേദന*യാണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Ambrane-ന്റെ ഈ phone stand *360* ഡിഗ്രി കറങ്ങും.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Angle പൂജ്യം മുതൽ തൊണ്ണൂറ് ഡിഗ്രി വരെ മാറ്റാം, താഴെയുള്ള gap വഴി *ചാർജ്* ചെയ്തുകൊണ്ട് ഉപയോഗിക്കാം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് desk-ൽ വെക്കാൻ *മാത്രം*, *കാറിൽ* പറ്റില്ല. Heavy case ആണെങ്കിൽ fit നോക്കണം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *10*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "360 rotation, 0-90 angle, bottom cutout for charging, desk stand",
+   "url": "https://www.amazon.in/dp/B0CQLXQKGR"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വേദന",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "360",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "കാറിൽ",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

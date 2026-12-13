@@ -85,7 +85,7 @@
 - [x] chatgpt-image-generation | AI: make images free in ChatGPT (trend styles, edit your own photo) | verify free-tier limits on help.openai.com / OpenAI blog; no copyrighted studio names in the video
 - [x] linux-for-old-laptop | OS/PC: give an old slow laptop new life with free Linux (Linux Mint / Lubuntu), try from USB first, back up data | verify linuxmint.com / ubuntu.com system requirements; trending with RAM prices up
 - [ ] parrot-os | OS: Parrot OS, Debian-based security + privacy OS, Home edition for everyday use vs Security edition | EDUCATIONAL ONLY, same legal line as Kali; verify parrotsec.org docs; no logos
-- [ ] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
+- [x] sanchar-saathi-sims | Hidden/Safety: check how many SIMs are registered on your name, report unknown ones (Sanchar Saathi, DoT) | verify sancharsaathi.gov.in / PIB
 - [ ] windows-11-december-update | PC/Trending: Windows 11 December 2026 update (KB5135566): new Search, new Run box, Windows Hello brightens screen in the dark | verify Microsoft release notes / Windows Latest; say rollout is gradual
 - [ ] wsl-linux-on-windows | Windows+Linux: run Linux inside Windows with one command (wsl --install) | verify learn.microsoft.com WSL install page
 - [ ] perplexity-free-search | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
