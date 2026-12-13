@@ -233,9 +233,11 @@
    "Desk use only, not for car",
    "Check fit with heavy phone cases"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Rotates a full 360 degrees. ശ്രദ്ധിക്കൂ: Desk use only, not for car.",
-  "review": "Ambrane-ന്റെ Rotating Phone Stand. പ്രധാന ഗുണങ്ങൾ: Rotates a full 360 degrees, Angle adjusts from 0 to 90. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Desk use only, not for car."
+  "review": "Ambrane-ന്റെ Rotating Phone Stand. പ്രധാന ഗുണങ്ങൾ: Rotates a full 360 degrees, Angle adjusts from 0 to 90. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Desk use only, not for car.",
+  "reel": true,
+  "added": "2026-12-13"
  },
  {
   "n": 11,
