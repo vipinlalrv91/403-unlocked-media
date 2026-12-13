@@ -1,0 +1,151 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-56",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ഇന്ദ്രജിത്ത്"
+ ],
+ "title": "രാമായണം 56 ☁️ ലക്ഷ്മണനും ഇന്ദ്രജിത്തും | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 56: രാവണന്റെ മകൻ ഇന്ദ്രജിത്ത് മേഘങ്ങളിൽ ഒളിച്ചിരുന്ന് മായാവിദ്യ കൊണ്ട് യുദ്ധം ചെയ്തു. വിഭീഷണന്റെ ഉപദേശം കേട്ട് ലക്ഷ്മണൻ അവന്റെ യാഗം തടഞ്ഞു, ധൈര്യത്തോടെ നേരിട്ട് ജയിച്ചു. ☁️\n\nRamayanam for kids in Malayalam, part 56: Ravana's son Indrajit fights hidden in the clouds using magic. Guided by Vibhishana, Lakshmana stops his secret ritual and wins with courage. Told gently for children, without violence.",
+ "tags": [
+  "ramayanam malayalam",
+  "indrajit lakshmana",
+  "meghanada story kids",
+  "vibhishana",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ഇന്ദ്രജിത്ത്",
+   "icon": "☁️",
+   "mood": "adventure",
+   "narration": "മക്കളേ, മേഘങ്ങളിൽ ഒളിച്ചിരുന്ന് യുദ്ധം ചെയ്യുന്ന ഒരു രാജകുമാരൻ! ഇന്ന് ഇന്ദ്രജിത്തിന്റെ കഥ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "മായാവി രാജകുമാരൻ",
+   "mood": "serious",
+   "chars": [
+    {
+     "img": "indrajit",
+     "h": 740,
+     "label": "ഇന്ദ്രജിത്ത്",
+     "who": "indrajit",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണന്റെ മകൻ ഇന്ദ്രജിത്ത് വലിയ മായാവി ആയിരുന്നു. മേഘങ്ങളിൽ ഒളിച്ചിരുന്നാൽ ആർക്കും അവനെ കാണാൻ കഴിയില്ല."
+    },
+    {
+     "who": "indrajit",
+     "text": "എന്നെ ആർക്കും കാണാൻ പോലും പറ്റില്ല! ഞാൻ ഒരു യാഗം കൂടി ചെയ്താൽ, ആർക്കും എന്നെ തോൽപ്പിക്കാനാവില്ല!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "വിഭീഷണന്റെ ഉപദേശം",
+   "mood": "serious",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 700,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "vibhishana",
+     "text": "ലക്ഷ്മണാ, ഇന്ദ്രജിത്ത് നികുംഭിലയിൽ രഹസ്യമായി യാഗം ചെയ്യുന്നു. അത് തീരും മുൻപ് തടയണം!"
+    },
+    {
+     "who": "lakshmana_forest",
+     "text": "ശരി! ജ്യേഷ്ഠന്റെ അനുഗ്രഹത്തോടെ ഞാൻ പോകുന്നു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ധർമ്മം ജയിച്ചു",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "indrajit",
+     "h": 720,
+     "label": "ഇന്ദ്രജിത്ത്",
+     "who": "indrajit",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ലക്ഷ്മണനും വാനരന്മാരും ചെന്ന് ആ യാഗം തടഞ്ഞു. ഇനി ഒളിക്കാൻ മേഘങ്ങളില്ല!"
+    },
+    {
+     "who": "indrajit",
+     "text": "എന്റെ യാഗം മുടക്കിയോ? വാ, നേരിട്ട് നോക്കാം!"
+    },
+    {
+     "who": "narrator",
+     "text": "ലക്ഷ്മണൻ ധൈര്യത്തോടെ നേരിട്ടു. ഒടുവിൽ ലക്ഷ്മണന്റെ അമ്പ് ഇന്ദ്രജിത്തിനെ വീഴ്ത്തി. ധർമ്മം ജയിച്ചു!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ഒളിച്ചു കളിച്ചാൽ",
+    "ജയിക്കില്ല"
+   ],
+   "icon": "☁️",
+   "mood": "happy",
+   "narration": "മക്കളേ, മായയും ഒളിച്ചുകളിയും കൊണ്ട് എന്നും ജയിക്കാൻ പറ്റില്ല. നല്ല ഉപദേശവും ധൈര്യവും ഉണ്ടെങ്കിൽ നമ്മൾ ജയിക്കും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമനും രാവണനും നേർക്കുനേർ! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

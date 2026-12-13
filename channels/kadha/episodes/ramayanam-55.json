@@ -1,0 +1,159 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-55",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "കുംഭകർണ്ണൻ ഉണർന്നു"
+ ],
+ "title": "രാമായണം 55 😴 ഉറക്കപ്രിയനായ കുംഭകർണ്ണൻ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 55: ആറു മാസം ഉറങ്ങുന്ന കുംഭകർണ്ണനെ ഉണർത്താൻ രാക്ഷസന്മാർ ചെണ്ട കൊട്ടി, ഭക്ഷണം നിരത്തി! ഉണർന്ന കുംഭകർണ്ണൻ സീതയെ തിരിച്ചു കൊടുക്കാൻ രാവണനോട് ഉപദേശിച്ചു. പക്ഷേ ജ്യേഷ്ഠനോടുള്ള കൂറുകൊണ്ട് യുദ്ധത്തിന് പോയി. 😴\n\nRamayanam for kids in Malayalam, part 55: the giant Kumbhakarna sleeps for six months at a time. The demons wake him with drums and mountains of food. He advises Ravana to return Sita, but out of loyalty to his brother he still goes to battle. Told gently for children.",
+ "tags": [
+  "ramayanam malayalam",
+  "kumbhakarna story",
+  "kumbhakarna sleep kids",
+  "ravana",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "കുംഭകർണ്ണൻ",
+   "icon": "😴",
+   "mood": "playful",
+   "narration": "മക്കളേ, ആറു മാസം ഉറങ്ങുന്ന ഒരു ഭീമനെ അറിയാമോ? ഇന്ന് കുംഭകർണ്ണന്റെ കഥ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka_palace_night",
+   "caption": "കൂർക്കം വലി!",
+   "mood": "playful",
+   "chars": [
+    {
+     "img": "kumbhakarna",
+     "h": 760,
+     "label": "കുംഭകർണ്ണൻ",
+     "who": "kumbhakarna",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാവണന്റെ അനിയൻ കുംഭകർണ്ണൻ ഒരു വലിയ ഭീമനായിരുന്നു. ഉറങ്ങിയാൽ ആറു മാസം കഴിഞ്ഞേ ഉണരൂ!"
+    },
+    {
+     "who": "narrator",
+     "text": "അവനെ ഉണർത്താൻ രാക്ഷസന്മാർ ചെണ്ട കൊട്ടി, കാഹളം ഊതി, മലപോലെ ചോറും പലഹാരങ്ങളും നിരത്തി."
+    },
+    {
+     "who": "kumbhakarna",
+     "text": "ആഹാ! നല്ല മണം! ആരാണ് എന്നെ ഉണർത്തിയത്?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "നല്ല ഉപദേശം",
+   "mood": "serious",
+   "chars": [
+    {
+     "img": "kumbhakarna",
+     "h": 720,
+     "label": "കുംഭകർണ്ണൻ",
+     "who": "kumbhakarna",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "ravana",
+     "h": 700,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "ravana",
+     "text": "അനിയാ, രാമൻ ലങ്കയിൽ എത്തി. നീ എന്നെ സഹായിക്കണം!"
+    },
+    {
+     "who": "kumbhakarna",
+     "text": "ജ്യേഷ്ഠാ, സീതയെ കൊണ്ടുവന്നത് തെറ്റാണ്. സീതാദേവിയെ രാമന് തിരിച്ചു കൊടുക്കൂ!"
+    },
+    {
+     "who": "ravana",
+     "text": "ഇല്ല! നീ എന്റെ കൂടെ നിൽക്കുമോ ഇല്ലയോ?"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "കൂറും ധർമ്മവും",
+   "mood": "sad",
+   "chars": [
+    {
+     "img": "kumbhakarna",
+     "h": 720,
+     "label": "കുംഭകർണ്ണൻ",
+     "who": "kumbhakarna",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ജ്യേഷ്ഠനോടുള്ള സ്നേഹം കൊണ്ട് കുംഭകർണ്ണൻ യുദ്ധത്തിന് പോയി. പക്ഷേ ധർമ്മം രാമന്റെ കൂടെയായിരുന്നു."
+    },
+    {
+     "who": "narrator",
+     "text": "രാമന്റെ ശക്തിക്കു മുന്നിൽ ആ വലിയ ഭീമൻ വീണു, എന്നേക്കുമായി ഉറങ്ങി."
+    },
+    {
+     "who": "rama_forest",
+     "text": "തെറ്റ് പറഞ്ഞു കൊടുത്തിട്ടും, ജ്യേഷ്ഠനെ വിട്ടുപോകാത്തവൻ. എങ്കിലും തെറ്റിന്റെ കൂടെ നിന്നല്ലോ."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "തെറ്റിന്റെ",
+    "കൂടെ നിൽക്കരുത്"
+   ],
+   "icon": "😴",
+   "mood": "calm",
+   "narration": "മക്കളേ, നമ്മൾ സ്നേഹിക്കുന്നവർ തെറ്റ് ചെയ്താലും, ആ തെറ്റിന്റെ കൂടെ നിൽക്കരുത്. ശരി പറഞ്ഞു കൊടുക്കണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, മേഘങ്ങളിൽ ഒളിക്കുന്ന ഇന്ദ്രജിത്തിനെ ലക്ഷ്മണൻ നേരിടുന്നു! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
