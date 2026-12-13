@@ -257,9 +257,11 @@
    "Fits only 22mm lug watches",
    "Check your watch model in listing"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Soft silicone, sweat-friendly band. ശ്രദ്ധിക്കൂ: Fits only 22mm lug watches.",
-  "review": "TECHONTO-ന്റെ 22mm Watch Strap. പ്രധാന ഗുണങ്ങൾ: Soft silicone, sweat-friendly band, Folding magnetic lock stays secure. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits only 22mm lug watches."
+  "review": "TECHONTO-ന്റെ 22mm Watch Strap. പ്രധാന ഗുണങ്ങൾ: Soft silicone, sweat-friendly band, Folding magnetic lock stays secure. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits only 22mm lug watches.",
+  "reel": true,
+  "added": "2026-12-13"
  },
  {
   "n": 12,
