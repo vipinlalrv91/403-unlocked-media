@@ -120,3 +120,9 @@ Verify on official docs (kali.org, parrotsec.org, ubuntu.com, linuxmint.com, lea
 - Verify on official sources only (morth.gov.in, parivahan.gov.in, echallan.parivahan.gov.in, sarathi.parivahan.gov.in, nhai.gov.in, Kerala MVD) and name them in the caption. Fines, fees and prices change: give the date and say "check current".
 - Never show a real person's number plate or RC (use a clearly fake demo like KL 00 XX 0000). No "how to avoid a challan / camera" tricks, no evading police or tolls.
 - Visual: road/vehicle props (bike, car, phone with app-style screen, toll gate), no brand logos (generic app screens; say the app name in voice/caption).
+
+## 403 STYLE CHANGE: ui2d (owner, 13 Dec 2026)
+From 14 Dec every 403 UNLOCKED video uses the flat 2D "UI explainer" style in pipeline/ui2d (see pipeline/ui2d/README.md),
+NOT the 3D viral-animate laptop/bike-mount style. Template: episodes/ui2d/wsl-linux-on-windows/. Render: node pipeline/ui2d/render.mjs <dir>
+(~1-2 min), then finish.py <dir> --no-render. Malayalikart reels stay in 3D viral-animate (products).
+Save each 403 project's script.json + scenes.js to episodes/ui2d/<slug>/.

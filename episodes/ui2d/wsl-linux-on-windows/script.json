@@ -1,0 +1,84 @@
+{
+ "title": "WSL Linux on Windows",
+ "language": "ml",
+ "label": "WINDOWS + LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Windows-ൽ *Linux* ഓടിക്കാം!",
+   "step": "Linux on Windows",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അതിന് Microsoft-ന്റെ സ്വന്തം free tool ഉണ്ട്, പേര് *WSL*.",
+   "step": "What is WSL",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "PowerShell administrator ആയി തുറന്ന്, ഈ ഒറ്റ *command* type ചെയ്യൂ.",
+   "step": "One command",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Restart ചെയ്താൽ, default ആയി *Ubuntu* Linux install ആകും.",
+   "step": "Restart → Ubuntu",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Windows 11-ലും, പുതിയ Windows 10-ലും ഇത് *പ്രവർത്തിക്കും*.",
+   "step": "Windows 10 / 11",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Dual boot വേണ്ട, Linux commands Windows-ൽ തന്നെ *പഠിക്കാം*.",
+   "step": "No dual boot",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux പഠിക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "wsl --install in admin PowerShell; installs Ubuntu by default; restart; Windows 10 2004 (build 19041)+ or Windows 11",
+   "url": "https://learn.microsoft.com/en-us/windows/wsl/install"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Linux",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "command",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "Ubuntu",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
