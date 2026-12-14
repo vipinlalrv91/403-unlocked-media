@@ -1,0 +1,107 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-58",
+ "series": {
+  "day": 58,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: STCG",
+ "thumb_text": [
+  "beginner",
+  "mistakes"
+ ],
+ "title": "Beginners ചെയ്യുന്ന 5 തെറ്റുകൾ ❌ | Day 58 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 58! Share market-ൽ തുടക്കക്കാർ പതിവായി ചെയ്യുന്ന തെറ്റുകൾ: 1) WhatsApp/Telegram 'tips' കേട്ട് വാങ്ങുന്നത്, 2) എല്ലാ പണവും ഒരു ഓഹരിയിൽ ഇടുന്നത്, 3) കടം വാങ്ങിയ പണമോ emergency fund-ഓ invest ചെയ്യുന്നത്, 4) എല്ലാവരും വാങ്ങുന്നത് കണ്ട് FOMO-യിൽ വാങ്ങുന്നത്, 5) പഠിക്കാതെ F&O / intraday തുടങ്ങുന്നത് (SEBI study പ്രകാരം F&O traders-ൽ ഭൂരിഭാഗവും നഷ്ടത്തിലാണ്). ആദ്യം പഠിക്കൂ, ചെറുതായി തുടങ്ങൂ.\n\nCommon beginner mistakes: buying on WhatsApp/Telegram 'tips', putting all your money in one stock, investing borrowed money or your emergency fund, buying out of FOMO, and jumping into F&O or intraday without learning (SEBI's study found most individual F&O traders lose money). Learn first and start small.\n\nSources: SEBI investor awareness (investor.sebi.gov.in); SEBI study on F&O trader losses (2024).\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #stockmarketbeginners #investingmistakes #investorawareness #malayalam #thestoicbull",
+ "tags": [
+  "stock market mistakes malayalam",
+  "beginner investing mistakes",
+  "share market tips malayalam",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "5 *തെറ്റുകൾ*",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, എസ് ടി സി ജി! ഡേ അമ്പത്തിയെട്ട്. തുടക്കക്കാർ ചെയ്യുന്ന അഞ്ച് തെറ്റുകൾ.",
+   "card": {
+    "type": "title",
+    "text": "5 MISTAKES",
+    "sub": "Beginners"
+   }
+  },
+  {
+   "tag": "tips",
+   "text": "*Tips* കേട്ട് വാങ്ങൽ",
+   "say": "ഒന്ന്, വാട്സാപ്പ്, ടെലിഗ്രാം ടിപ്പ് കേട്ട് വാങ്ങുന്നത്. രണ്ട്, എല്ലാ പണവും ഒരു ഓഹരിയിൽ ഇടുന്നത്.",
+   "card": {
+    "type": "list",
+    "text": "Mistakes 1–2",
+    "items": [
+     "Telegram tips ❌",
+     "എല്ലാം ഒരു ഓഹരിയിൽ ❌"
+    ]
+   }
+  },
+  {
+   "tag": "money",
+   "text": "കടം വാങ്ങി *invest*",
+   "say": "മൂന്ന്, കടം വാങ്ങിയ പണമോ എമർജൻസി ഫണ്ടോ ഇടുന്നത്. നാല്, എല്ലാവരും വാങ്ങുന്നത് കണ്ട് പേടിച്ച് വാങ്ങുന്ന ഫോമോ.",
+   "card": {
+    "type": "list",
+    "text": "Mistakes 3–4",
+    "items": [
+     "കടം / emergency fund ❌",
+     "FOMO ❌"
+    ]
+   }
+  },
+  {
+   "tag": "fno",
+   "text": "പഠിക്കാതെ *F&O*",
+   "say": "അഞ്ച്, പഠിക്കാതെ എഫ് ആൻഡ് ഒ തുടങ്ങുന്നത്. സെബിയുടെ പഠനത്തിൽ, ഭൂരിഭാഗം എഫ് ആൻഡ് ഒ ട്രേഡർമാരും നഷ്ടത്തിലാണ്.",
+   "card": {
+    "type": "big",
+    "value": "F&O",
+    "label": "പഠിക്കാതെ തുടങ്ങരുത്"
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "ആദ്യം *പഠിക്കൂ*",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ആദ്യം പഠിക്കൂ, ചെറുതായി തുടങ്ങൂ, നഷ്ടം താങ്ങാൻ പറ്റുന്ന പണം മാത്രം ഇടൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "ആദ്യം പഠിക്കൂ",
+     "ചെറുതായി തുടങ്ങൂ",
+     "താങ്ങാവുന്ന പണം മാത്രം"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ടെലിഗ്രാം ടിപ്പ് കേട്ട് മുഴുവൻ പണവും ഇടണോ? എ, വേണം. ബി, വേണ്ട. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Tip കേട്ട് മുഴുവൻ പണം?",
+    "options": [
+     "വേണം",
+     "വേണ്ട"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-59",
+ "series": {
+  "day": 59,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: വേണ്ട",
+ "thumb_text": [
+  "fear &",
+  "greed"
+ ],
+ "title": "Fear & Greed: നിങ്ങളെ നഷ്ടത്തിലാക്കുന്ന 2 വികാരങ്ങൾ 😨🤑 | Day 59 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 59! Investor psychology: Greed (ആർത്തി) കാരണം വില കുതിക്കുമ്പോൾ എല്ലാവരെയും കണ്ട് വാങ്ങും; Fear (പേടി) കാരണം വില വീഴുമ്പോൾ panic-ൽ വിൽക്കും. ഫലം: ഉയർന്ന വിലയ്ക്ക് വാങ്ങി, താഴ്ന്ന വിലയ്ക്ക് വിൽക്കൽ. പരിഹാരം: invest ചെയ്യുന്നതിന് മുമ്പ് ലക്ഷ്യവും നിയമങ്ങളും എഴുതി വെക്കൂ, ഓരോ മിനിറ്റിലും വില നോക്കരുത്, വികാരം വരുമ്പോൾ ഒരു ദിവസം കാത്തിരിക്കൂ.\n\nInvestor psychology: greed makes people buy when prices are rushing up and everyone is buying; fear makes them panic-sell when prices fall. The result is buying high and selling low. Write down your goal and rules before you invest, don't check prices every minute, and wait a day before acting on a strong emotion.\n\nSource: SEBI investor education (investor.sebi.gov.in), behavioural finance basics.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #investorpsychology #fearandgreed #stockmarketmalayalam #investorawareness #thestoicbull",
+ "tags": [
+  "fear and greed stock market malayalam",
+  "investor psychology malayalam",
+  "panic selling",
+  "fomo investing",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Fear* & Greed",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, വേണ്ട! ഡേ അമ്പത്തിയൊമ്പത്. നിങ്ങളെ നഷ്ടത്തിലാക്കുന്ന രണ്ട് വികാരങ്ങൾ.",
+   "card": {
+    "type": "title",
+    "text": "FEAR & GREED",
+    "sub": "Investor psychology"
+   }
+  },
+  {
+   "tag": "greed",
+   "text": "*Greed*: ആർത്തി",
+   "say": "ഗ്രീഡ്. വില കുതിക്കുമ്പോൾ, എല്ലാവരും വാങ്ങുന്നത് കണ്ട്, നമ്മളും ഉയർന്ന വിലയ്ക്ക് വാങ്ങും.",
+   "card": {
+    "type": "big",
+    "value": "🤑 GREED",
+    "label": "ഉയർന്ന വിലയ്ക്ക് വാങ്ങും"
+   }
+  },
+  {
+   "tag": "fear",
+   "text": "*Fear*: പേടി",
+   "say": "ഫിയർ. വില വീഴുമ്പോൾ പേടിച്ച്, താഴ്ന്ന വിലയ്ക്ക് വിറ്റ് ഒഴിയും.",
+   "card": {
+    "type": "big",
+    "value": "😨 FEAR",
+    "label": "താഴ്ന്ന വിലയ്ക്ക് വിൽക്കും"
+   }
+  },
+  {
+   "tag": "result",
+   "text": "ഉയർന്നതിൽ വാങ്ങി, *താഴ്ന്നതിൽ* വിൽക്കൽ",
+   "say": "ഫലം? ഉയർന്ന വിലയ്ക്ക് വാങ്ങി, താഴ്ന്ന വിലയ്ക്ക് വിൽക്കും. ഇതാണ് പലരുടെയും നഷ്ടത്തിന്റെ കാരണം.",
+   "card": {
+    "type": "compare",
+    "text": "Emotion vs Plan",
+    "lt": "Emotion",
+    "left": [
+     "High-ൽ വാങ്ങും",
+     "Low-ൽ വിൽക്കും"
+    ],
+    "rt": "Plan",
+    "right": [
+     "ലക്ഷ്യം എഴുതി",
+     "നിയമം പാലിക്കും"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*Plan* എഴുതി വെക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ലക്ഷ്യവും നിയമങ്ങളും എഴുതി വെക്കൂ, ഓരോ മിനിറ്റിലും വില നോക്കരുത്, വികാരം വന്നാൽ ഒരു ദിവസം കാത്തിരിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Plan എഴുതൂ",
+     "വില എപ്പോഴും നോക്കരുത്",
+     "ഒരു ദിവസം കാക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! എല്ലാവരും വാങ്ങുന്നത് കണ്ട് വാങ്ങുന്നത് ഏത് വികാരം? എ, ഫിയർ. ബി, ഗ്രീഡ്. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "എല്ലാവരെയും കണ്ട് വാങ്ങൽ?",
+    "options": [
+     "Fear",
+     "Greed"
+    ]
+   }
+  }
+ ]
+}

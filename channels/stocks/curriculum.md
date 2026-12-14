@@ -60,8 +60,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 55 What are F&O? (high risk warning)
 - [x] 56 Position sizing: never risk too much on one trade
 - [x] 57 Taxes on shares: STCG vs LTCG (cite Income Tax Dept; rates change, say "check current rates")
-- [ ] 58 Common beginner mistakes
-- [ ] 59 Investor psychology: fear and greed
+- [x] 58 Common beginner mistakes
+- [x] 59 Investor psychology: fear and greed
 - [ ] 60 MYTH vs FACT: "Experts are always right"
 - [ ] 61 How to spot stock market scams (SEBI warnings, guaranteed-return frauds)
 - [ ] 62 SCORES: how to complain to SEBI
