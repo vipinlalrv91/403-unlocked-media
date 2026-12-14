@@ -1,0 +1,84 @@
+{
+ "title": "Perplexity AI search with sources",
+ "language": "ml",
+ "label": "AI SEARCH",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Sources കാണിക്കുന്ന AI *search*!",
+   "step": "AI search",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Perplexity ഒരു AI search engine ആണ്, ചോദിച്ചാൽ ഉത്തരം *എഴുതി* തരും.",
+   "step": "Ask anything",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഓരോ ഉത്തരത്തിനൊപ്പം, എവിടുന്ന് എടുത്തു എന്ന *sources* links-ഉം കാണിക്കും.",
+   "step": "Shows sources",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Link തുറന്ന്, ശരിയാണോ എന്ന് നിങ്ങൾക്ക് തന്നെ *check* ചെയ്യാം.",
+   "step": "Check yourself",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Basic search free ആണ്, കൂടുതൽ features-ന് Pro *plan* വേണം.",
+   "step": "Free + Pro",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ AI-ക്കും തെറ്റാം, പ്രധാന കാര്യങ്ങൾ source തുറന്ന് *ഉറപ്പാക്കൂ*.",
+   "step": "AI can be wrong",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "പഠിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Perplexity answers with cited sources; free plan + paid Pro",
+   "url": "https://www.perplexity.ai/hub/faq"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "search",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "sources",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "check",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

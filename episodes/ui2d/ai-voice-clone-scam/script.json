@@ -1,0 +1,85 @@
+{
+ "title": "AI voice clone scam",
+ "language": "ml",
+ "label": "SCAM ALERT",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "അമ്മയുടെ ശബ്ദം, പക്ഷേ *scam*!",
+   "step": "Voice clone scam",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Social media-യിലെ ചെറിയ voice clip വെച്ച്, AI-ക്ക് ഒരാളുടെ ശബ്ദം *copy* ചെയ്യാം.",
+   "step": "AI copies voice",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "പിന്നെ, accident ആയി, പെട്ടെന്ന് പണം വേണം എന്ന് പറഞ്ഞ് *call* വരും.",
+   "step": "Panic call",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Call cut ചെയ്ത്, നിങ്ങളുടെ കയ്യിലുള്ള പഴയ number-ലേക്ക് *തിരിച്ചു* വിളിക്കൂ.",
+   "step": "Call back",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "വീട്ടുകാർക്ക് മാത്രം അറിയുന്ന ഒരു *code* word ഇപ്പോഴേ തീരുമാനിക്കൂ.",
+   "step": "Family code word",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പണം പോയാൽ ഉടനെ *1930*-ൽ വിളിക്കൂ, അല്ലെങ്കിൽ cybercrime.gov.in-ൽ complaint കൊടുക്കൂ.",
+   "step": "Report: 1930",
+   "scene": "",
+   "tts": "പണം പോയാൽ ഉടനെ one nine three zero-ൽ വിളിക്കൂ, അല്ലെങ്കിൽ cybercrime dot gov dot in-ൽ complaint കൊടുക്കൂ."
+  },
+  {
+   "id": "b7",
+   "say": "എല്ലാ വീട്ടുകാർക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "AI voice clone emergency scams; family code word; call back on known number; report 1930 / cybercrime.gov.in",
+   "url": "https://www.business-standard.com/finance/personal-finance/ai-based-financial-scams-set-a-family-code-word-for-emergency-requests-126011500832_1.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "scam",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "copy",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "code",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

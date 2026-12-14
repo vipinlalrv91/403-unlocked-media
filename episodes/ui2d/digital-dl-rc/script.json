@@ -1,0 +1,84 @@
+{
+ "title": "DL and RC in DigiLocker",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "DL, RC കയ്യിൽ ഇല്ലേ? *Tension* വേണ്ട!",
+   "step": "No card?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "DigiLocker-ലോ mParivahan app-ലോ ഉള്ള DL, RC *valid* ആണ്.",
+   "step": "Valid in apps",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "2018-ലെ കേന്ദ്ര റോഡ് ഗതാഗത മന്ത്രാലയത്തിന്റെ *advisory* ഇത് പറയുന്നു.",
+   "step": "Govt advisory",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ gallery-ലെ photo-യോ scan-ഓ പോരാ, app-ൽ *fetch* ചെയ്തത് തന്നെ കാണിക്കണം.",
+   "step": "Photo ≠ valid",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "DigiLocker-ൽ Driving Licence search ചെയ്ത്, DL number കൊടുത്ത് *add* ചെയ്യൂ.",
+   "step": "Fetch your DL",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Check ചെയ്യുന്ന രീതി ചിലയിടത്ത് മാറാം, original card-ഉം *കയ്യിൽ* വെക്കൂ.",
+   "step": "Keep card too",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Vehicle ഉള്ള കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "DL/RC in DigiLocker/mParivahan valid as per MoRTH advisory 8 Aug 2018; photo/scan not valid",
+   "url": "https://morth.nic.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Tension",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "valid",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "fetch",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Try Linux without installing",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Install ചെയ്യാതെ *Linux* try ചെയ്യാം!",
+   "step": "Try Linux",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു USB drive-ൽ Ubuntu ഇട്ട്, PC അതിൽ നിന്ന് *boot* ചെയ്യൂ.",
+   "step": "Boot from USB",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Menu-വിൽ *Try* Ubuntu എടുത്താൽ, install ചെയ്യാതെ തന്നെ Linux ഓടും.",
+   "step": "Choose Try",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "നിങ്ങളുടെ Windows-നും files-നും ഒരു *മാറ്റവും* വരില്ല.",
+   "step": "Nothing changes",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "USB-ൽ നിന്ന് boot ആകുന്നില്ലെങ്കിൽ, start ചെയ്യുമ്പോൾ boot *menu* key അമർത്തൂ, പല PC-കളിലും F12.",
+   "step": "Boot menu key",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "USB മാറ്റി restart ചെയ്താൽ Windows *തിരിച്ചു* വരും, പക്ഷേ try mode-ൽ save ചെയ്തത് പോകും.",
+   "step": "Back to Windows",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux try ചെയ്യാൻ ആഗ്രഹമുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Try Ubuntu from a USB without permanent changes; choose Try Ubuntu; changes not saved unless persistent USB; F12 boot menu on many PCs",
+   "url": "https://documentation.ubuntu.com/desktop/en/latest/tutorial/try-ubuntu-desktop"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Linux",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "boot",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "Try",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
