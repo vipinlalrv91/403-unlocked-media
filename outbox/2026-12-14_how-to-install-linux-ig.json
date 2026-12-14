@@ -1,0 +1,24 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-14T11:15:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-14_how-to-install-linux.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-14_how-to-install-linux_thumb.jpg",
+ "title": "Linux install ചെയ്യാം, step by step 🐧 Ubuntu #shorts",
+ "description": "Linux (Ubuntu) install ചെയ്യാം, step by step! 🐧\n\n0️⃣ ആദ്യം പ്രധാന files (documents, photos) external drive-ലോ cloud-ലോ backup ചെയ്യൂ.\n1️⃣ ubuntu.com/download-ൽ നിന്ന് Ubuntu Desktop (.iso) free ആയി download ചെയ്യൂ.\n2️⃣ Rufus (Windows) അല്ലെങ്കിൽ balenaEtcher വെച്ച് ആ .iso ഒരു USB drive-ലേക്ക് എഴുതൂ (12 GB-ൽ കൂടുതൽ ഉള്ളത് നല്ലത്; USB-യിലെ എല്ലാം മായും).\n3️⃣ USB കുത്തി restart ചെയ്ത്, boot menu key (F12 / F11 / Esc, PC അനുസരിച്ച്) അമർത്തി USB തിരഞ്ഞെടുക്കൂ.\n4️⃣ 'Install Ubuntu' → language, keyboard, Wi-Fi set ചെയ്യൂ.\n5️⃣ Disk: Windows-ഉം വേണമെങ്കിൽ 'Install alongside' (data നിലനിൽക്കും). 'Erase disk' disk-ലെ എല്ലാം മായ്ക്കും! BitLocker on ആണെങ്കിൽ ആദ്യം backup ചെയ്ത് Ubuntu docs നോക്കൂ.\n6️⃣ പേരും password-ഉം കൊടുത്ത് install ചെയ്യൂ, കഴിഞ്ഞാൽ USB മാറ്റി restart.\n💡 ആദ്യമായാണെങ്കിൽ install ചെയ്യുന്നതിന് മുമ്പ് 'Try Ubuntu' വെച്ച് നോക്കൂ (ഇന്നത്തെ ഞങ്ങളുടെ live USB video). ഏകദേശം 25 GB free space വേണം.\n\nHow to install Linux (Ubuntu) step by step: back up your files, download Ubuntu Desktop free from ubuntu.com, write it to a USB drive (12 GB+) with Rufus or balenaEtcher, boot from the USB (boot menu key such as F12), choose Install Ubuntu and set language, keyboard and Wi-Fi. Pick 'Install alongside' to keep Windows; 'Erase disk' deletes everything. If BitLocker is on, back up and check Ubuntu's docs first. Create your account, install, remove the USB and restart.\n\nSources: Ubuntu Desktop documentation ('Install Ubuntu Desktop', 'Create a bootable USB stick'); Ubuntu Handbook (26.04 installer options)\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #linux #ubuntu #installlinux #techmalayalam #403unlocked",
+ "caption": "Linux (Ubuntu) install ചെയ്യാം, step by step! 🐧\n\n0️⃣ ആദ്യം പ്രധാന files (documents, photos) external drive-ലോ cloud-ലോ backup ചെയ്യൂ.\n1️⃣ ubuntu.com/download-ൽ നിന്ന് Ubuntu Desktop (.iso) free ആയി download ചെയ്യൂ.\n2️⃣ Rufus (Windows) അല്ലെങ്കിൽ balenaEtcher വെച്ച് ആ .iso ഒരു USB drive-ലേക്ക് എഴുതൂ (12 GB-ൽ കൂടുതൽ ഉള്ളത് നല്ലത്; USB-യിലെ എല്ലാം മായും).\n3️⃣ USB കുത്തി restart ചെയ്ത്, boot menu key (F12 / F11 / Esc, PC അനുസരിച്ച്) അമർത്തി USB തിരഞ്ഞെടുക്കൂ.\n4️⃣ 'Install Ubuntu' → language, keyboard, Wi-Fi set ചെയ്യൂ.\n5️⃣ Disk: Windows-ഉം വേണമെങ്കിൽ 'Install alongside' (data നിലനിൽക്കും). 'Erase disk' disk-ലെ എല്ലാം മായ്ക്കും! BitLocker on ആണെങ്കിൽ ആദ്യം backup ചെയ്ത് Ubuntu docs നോക്കൂ.\n6️⃣ പേരും password-ഉം കൊടുത്ത് install ചെയ്യൂ, കഴിഞ്ഞാൽ USB മാറ്റി restart.\n💡 ആദ്യമായാണെങ്കിൽ install ചെയ്യുന്നതിന് മുമ്പ് 'Try Ubuntu' വെച്ച് നോക്കൂ (ഇന്നത്തെ ഞങ്ങളുടെ live USB video). ഏകദേശം 25 GB free space വേണം.\n\nHow to install Linux (Ubuntu) step by step: back up your files, download Ubuntu Desktop free from ubuntu.com, write it to a USB drive (12 GB+) with Rufus or balenaEtcher, boot from the USB (boot menu key such as F12), choose Install Ubuntu and set language, keyboard and Wi-Fi. Pick 'Install alongside' to keep Windows; 'Erase disk' deletes everything. If BitLocker is on, back up and check Ubuntu's docs first. Create your account, install, remove the USB and restart.\n\nSources: Ubuntu Desktop documentation ('Install Ubuntu Desktop', 'Create a bootable USB stick'); Ubuntu Handbook (26.04 installer options)\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #linux #ubuntu #installlinux #techmalayalam #403unlocked",
+ "tags": [
+  "how to install linux malayalam",
+  "ubuntu install malayalam",
+  "linux install step by step",
+  "dual boot ubuntu windows",
+  "rufus ubuntu usb",
+  "linux malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public",
+ "only": [
+  "instagram"
+ ],
+ "kick": "2026-12-14T05:49:03Z"
+}
