@@ -1,0 +1,84 @@
+{
+ "title": "How to install Linux",
+ "language": "ml",
+ "label": "LINUX INSTALL",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Linux install ചെയ്യാം, step by *step*!",
+   "step": "Install Linux",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ആദ്യം files backup ചെയ്യൂ, ubuntu.com-ൽ നിന്ന് Ubuntu free ആയി *download* ചെയ്യൂ.",
+   "step": "Backup + download",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Rufus അല്ലെങ്കിൽ balenaEtcher വെച്ച്, അത് ഒരു USB drive-ലേക്ക് *എഴുതൂ*.",
+   "step": "Make USB",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "USB-ൽ നിന്ന് boot ചെയ്ത്, Install Ubuntu അമർത്തി, language, keyboard, *Wi-Fi* set ചെയ്യൂ.",
+   "step": "Boot + Install",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Windows-ഉം വേണമെങ്കിൽ alongside എടുക്കൂ, Erase disk എല്ലാം *മായ്ക്കും*.",
+   "step": "Choose disk",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പേരും password-ഉം കൊടുത്ത് install ചെയ്ത്, USB മാറ്റി *restart* ചെയ്യൂ.",
+   "step": "Account + restart",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux പഠിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Install Ubuntu Desktop steps, bootable USB with Rufus/balenaEtcher, install alongside vs erase disk",
+   "url": "https://documentation.ubuntu.com/desktop/en/latest/tutorial/install-ubuntu-desktop/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "step",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "download",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "മായ്ക്കും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

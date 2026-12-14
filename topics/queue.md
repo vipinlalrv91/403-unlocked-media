@@ -121,3 +121,4 @@
 - [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)
+- [x] how-to-install-linux — How to install Linux (Ubuntu) step by step (posted 14 Dec, owner request)
