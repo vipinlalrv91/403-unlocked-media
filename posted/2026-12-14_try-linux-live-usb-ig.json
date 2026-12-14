@@ -20,5 +20,14 @@
  "only": [
   "instagram"
  ],
- "kick": "2026-12-14T05:49:03Z"
+ "kick": "2026-12-14T05:49:03Z",
+ "result": {
+  "posted_at": "2026-12-14T05:52:15.115744+00:00",
+  "instagram": {
+   "error": "Instagram API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AjajbC3IQlOXhv5c33mOCUs\"}}"
+  },
+  "youtube": {
+   "skipped": "no secrets"
+  }
+ }
 }
