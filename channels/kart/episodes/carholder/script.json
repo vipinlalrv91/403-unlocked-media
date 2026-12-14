@@ -1,0 +1,61 @@
+{
+ "title": "carholder",
+ "language": "ml",
+ "label": "Car phone holder 🚗",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "കാറിൽ map നോക്കാൻ *holder*!",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Portronics Clamp M2, dashboard-ലോ windshield-ലോ suction cup വെച്ച് *ഒട്ടിക്കാം*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഒരു button അമർത്തിയാൽ phone *release* ആകും, cradle മുന്നൂറ്റി അറുപത് ഡിഗ്രി കറങ്ങും.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഏകദേശം നാല് മുതൽ ആറ് inch phone-ന് *മാത്രം*, rough dashboard-ൽ suction പിടിക്കാതെ വരാം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *13*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "suction cup dashboard/windshield, one-push release, 360 cradle, fits ~4-6 inch phones",
+   "url": "https://www.amazon.in/dp/B0B6HM36Z8"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "holder",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "release",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മാത്രം",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

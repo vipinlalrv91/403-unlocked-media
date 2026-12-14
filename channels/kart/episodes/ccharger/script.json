@@ -1,0 +1,61 @@
+{
+ "title": "ccharger",
+ "language": "ml",
+ "label": "Car charger 🚗",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "കാറിൽ phone *charge* തീരുന്നോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Portronics-ന്റെ ഈ car charger-ൽ രണ്ട് *port* ഉണ്ട്, രണ്ട് phone ഒരുമിച്ച് charge ചെയ്യാം.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Type-C port-ൽ മുപ്പത്തിമൂന്ന് watt, USB port-ൽ പതിനെട്ട് *watt* വരെ.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ 12 volt car socket-ൽ *മാത്രം*, box-ൽ *cable* ഉണ്ടോ എന്ന് listing-ൽ നോക്കൂ.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *12*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "33W Type-C PD + 18W USB, two devices, 12V socket",
+   "url": "https://www.amazon.in/dp/B0C5QZZHP7"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "charge",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "port",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "cable",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
