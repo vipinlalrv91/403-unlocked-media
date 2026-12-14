@@ -281,9 +281,11 @@
    "Check if a cable is in box",
    "Fits 12V car socket only"
   ],
-  "pick": false,
+  "pick": true,
   "note": "33W Type-C PD plus 18W USB. ശ്രദ്ധിക്കൂ: Check if a cable is in box.",
-  "review": "Portronics-ന്റെ 51W Car Charger. പ്രധാന ഗുണങ്ങൾ: 33W Type-C PD plus 18W USB, Charges two devices at once. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check if a cable is in box."
+  "review": "Portronics-ന്റെ 51W Car Charger. പ്രധാന ഗുണങ്ങൾ: 33W Type-C PD plus 18W USB, Charges two devices at once. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Check if a cable is in box.",
+  "reel": true,
+  "added": "2026-12-14"
  },
  {
   "n": 13,
@@ -303,9 +305,11 @@
    "Fits phones of about 4 to 6 inches",
    "Suction may weaken on textured dashboards"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Suction cup for dashboard or windshield. ശ്രദ്ധിക്കൂ: Fits phones of about 4 to 6 inches.",
-  "review": "Portronics-ന്റെ Car Phone Holder. പ്രധാന ഗുണങ്ങൾ: Suction cup for dashboard or windshield, One-push button phone release. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits phones of about 4 to 6 inches."
+  "review": "Portronics-ന്റെ Car Phone Holder. പ്രധാന ഗുണങ്ങൾ: Suction cup for dashboard or windshield, One-push button phone release. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Fits phones of about 4 to 6 inches.",
+  "reel": true,
+  "added": "2026-12-14"
  },
  {
   "n": 14,
