@@ -16,5 +16,18 @@
   "403 unlocked"
  ],
  "categoryId": "28",
- "privacy": "public"
+ "privacy": "public",
+ "result": {
+  "posted_at": "2026-12-14T04:30:42.702621+00:00",
+  "instagram": {
+   "error": "Instagram API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AlWu0phEpHKvOMrexi7gOYz\"}}"
+  },
+  "youtube": {
+   "id": "C4it_ykud90",
+   "url": "https://www.youtube.com/shorts/C4it_ykud90",
+   "privacy": "public",
+   "channel_id": "UCeS13InBe6Upz3qgMcAwgDA",
+   "thumbnail": "set"
+  }
+ }
 }

@@ -19,5 +19,14 @@
  "privacy": "public",
  "only": [
   "instagram"
- ]
+ ],
+ "result": {
+  "posted_at": "2026-12-14T04:30:42.702621+00:00",
+  "instagram": {
+   "error": "Instagram API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AJiWMQtL0aUoYi2iapGRYfY\"}}"
+  },
+  "youtube": {
+   "skipped": "no secrets"
+  }
+ }
 }
