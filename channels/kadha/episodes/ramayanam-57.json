@@ -1,0 +1,151 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-57",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ധർമ്മവിജയം"
+ ],
+ "title": "രാമായണം 57 🏹 രാമനും രാവണനും: ധർമ്മത്തിന്റെ വിജയം | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 57: ഒടുവിൽ രാമനും രാവണനും നേർക്കുനേർ. അഗസ്ത്യ മുനി രാമന് ആദിത്യഹൃദയം ഉപദേശിച്ചു, ശാന്തമായ മനസ്സോടെ രാമൻ യുദ്ധം ചെയ്തു. ധർമ്മം ജയിച്ചു! 🏹\n\nRamayanam for kids in Malayalam, part 57: Rama and Ravana finally face each other. Sage Agastya teaches Rama the Aditya Hridayam prayer, and Rama fights with a calm mind. Dharma wins! Told gently for children, without violence.",
+ "tags": [
+  "ramayanam malayalam",
+  "rama ravana yudham kids",
+  "aditya hridayam story",
+  "dharma vijayam",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ധർമ്മവിജയം",
+   "icon": "🏹",
+   "mood": "adventure",
+   "narration": "മക്കളേ, ഇന്ന് ഏറ്റവും വലിയ ദിവസം! രാമനും രാവണനും നേർക്കുനേർ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka_palace_night",
+   "caption": "രാവണൻ യുദ്ധത്തിന്",
+   "mood": "serious",
+   "chars": [
+    {
+     "img": "ravana",
+     "h": 760,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.5,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "കുംഭകർണ്ണനും ഇന്ദ്രജിത്തും വീണപ്പോൾ, രാവണൻ തന്നെ തേരിൽ കയറി യുദ്ധത്തിന് ഇറങ്ങി."
+    },
+    {
+     "who": "ravana",
+     "text": "ഇനി ഞാൻ തന്നെ വരുന്നു! ആ രാമനെ ഞാൻ തോൽപ്പിക്കും!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "forest",
+   "caption": "അഗസ്ത്യന്റെ ഉപദേശം",
+   "mood": "calm",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "agastya",
+     "h": 700,
+     "label": "അഗസ്ത്യൻ",
+     "who": "agastya",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "യുദ്ധം നീണ്ടുപോയി. അപ്പോൾ അഗസ്ത്യ മുനി രാമന്റെ അടുത്തെത്തി."
+    },
+    {
+     "who": "agastya",
+     "text": "രാമാ, സൂര്യദേവനെ ധ്യാനിച്ച് ഈ ആദിത്യഹൃദയം ചൊല്ലൂ. മനസ്സ് ശാന്തമായാൽ വിജയം ഉറപ്പ്."
+    },
+    {
+     "who": "rama_forest",
+     "text": "ഗുരുവേ, അങ്ങയുടെ അനുഗ്രഹം മാത്രം മതി."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "ധർമ്മം ജയിച്ചു",
+   "mood": "adventure",
+   "chars": [
+    {
+     "img": "rama_forest_bow",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest_bow",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "ravana",
+     "h": 740,
+     "label": "രാവണൻ",
+     "who": "ravana",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ശാന്തമായ മനസ്സോടെ രാമൻ വില്ലെടുത്തു. ഒടുവിൽ രാമന്റെ ദിവ്യാസ്ത്രം രാവണനെ വീഴ്ത്തി."
+    },
+    {
+     "who": "narrator",
+     "text": "ദേവന്മാർ പുഷ്പവൃഷ്ടി നടത്തി. അഹങ്കാരം തോറ്റു, ധർമ്മം ജയിച്ചു!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "ശാന്തമായ മനസ്സ്",
+    "വിജയം തരും"
+   ],
+   "icon": "🏹",
+   "mood": "happy",
+   "narration": "മക്കളേ, ദേഷ്യം കൊണ്ടല്ല, ശാന്തമായ മനസ്സും നന്മയും കൊണ്ടാണ് രാമൻ ജയിച്ചത്. അഹങ്കാരം എന്നും തോൽക്കും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, രാമനും സീതയും വീണ്ടും ഒന്നിക്കുന്നു! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

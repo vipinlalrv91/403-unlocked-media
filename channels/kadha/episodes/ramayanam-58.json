@@ -1,0 +1,155 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-58",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told without violence for children",
+ "thumb_text": [
+  "രാമായണം",
+  "സീതയെ കണ്ടു"
+ ],
+ "title": "രാമായണം 58 👑 വിഭീഷണ പട്ടാഭിഷേകം, രാമനും സീതയും ഒന്നിക്കുന്നു | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 58: യുദ്ധം കഴിഞ്ഞു. രാമൻ വാക്ക് പാലിച്ച് വിഭീഷണനെ ലങ്കയുടെ രാജാവാക്കി. ഹനുമാൻ ഈ സന്തോഷവാർത്ത സീതയെ അറിയിച്ചു, രാമനും സീതയും വീണ്ടും ഒന്നിച്ചു. 👑\n\nRamayanam for kids in Malayalam, part 58: After the war, Rama keeps his promise and crowns Vibhishana king of Lanka. Hanuman takes the good news to Sita, and Rama and Sita are together again.",
+ "tags": [
+  "ramayanam malayalam",
+  "vibhishana pattabhishekam",
+  "rama sita reunion kids",
+  "hanuman sita",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "സീതയെ കണ്ടു",
+   "icon": "👑",
+   "mood": "happy",
+   "narration": "മക്കളേ, യുദ്ധം കഴിഞ്ഞു! ഇനി സന്തോഷത്തിന്റെ ദിവസങ്ങൾ!"
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "വിഭീഷണ പട്ടാഭിഷേകം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "vibhishana",
+     "h": 700,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമൻ മുമ്പ് കൊടുത്ത വാക്ക് പാലിച്ചു. ലക്ഷ്മണൻ വിഭീഷണനെ ലങ്കയുടെ രാജാവായി അഭിഷേകം ചെയ്തു."
+    },
+    {
+     "who": "vibhishana",
+     "text": "ധർമ്മം തെറ്റാതെ ഞാൻ ലങ്ക ഭരിക്കും. ശ്രീരാമന് നന്ദി!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashokavanam",
+   "caption": "സന്തോഷവാർത്ത",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita_forest",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "അമ്മേ, സന്തോഷവാർത്ത! ശ്രീരാമൻ ജയിച്ചു! അമ്മയെ കാണാൻ കാത്തിരിക്കുന്നു!"
+    },
+    {
+     "who": "sita_forest",
+     "text": "ഹനുമാനേ, ഈ വാർത്തയേക്കാൾ വലിയ സമ്മാനം എനിക്ക് കിട്ടാനില്ല!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "വീണ്ടും ഒന്നിച്ച്",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita_forest",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "വിഭീഷണൻ സീതയെ രാമന്റെ അടുത്തേക്ക് ആദരവോടെ കൊണ്ടുവന്നു. എല്ലാവരും സന്തോഷിച്ചു."
+    },
+    {
+     "who": "rama_forest",
+     "text": "സീതേ, എല്ലാവരുടെയും സഹായം കൊണ്ടാണ് നമ്മൾ വീണ്ടും ഒന്നിച്ചത്."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "കൊടുത്ത വാക്ക്",
+    "പാലിക്കണം"
+   ],
+   "icon": "👑",
+   "mood": "happy",
+   "narration": "മക്കളേ, രാമൻ വിഭീഷണന് കൊടുത്ത വാക്ക് പാലിച്ചു. നമ്മളും കൊടുക്കുന്ന വാക്ക് എപ്പോഴും പാലിക്കണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, പുഷ്പക വിമാനത്തിൽ അയോധ്യയിലേക്ക്! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
