@@ -1,0 +1,84 @@
+{
+ "title": "Aadhaar biometric lock",
+ "language": "ml",
+ "label": "AADHAAR",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ fingerprint ആരെങ്കിലും *misuse* ചെയ്താലോ?",
+   "step": "Fingerprint misuse?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Aadhaar biometrics *lock* ചെയ്യാം, free ആണ്.",
+   "step": "Lock it, free",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "UIDAI-യുടെ myAadhaar site-ലോ official app-ലോ *login* ചെയ്യൂ, OTP വരും.",
+   "step": "Login with OTP",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Lock/Unlock Biometrics തിരഞ്ഞെടുത്ത് *lock* ചെയ്യൂ.",
+   "step": "Lock biometrics",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Lock ആയാൽ fingerprint, iris വെച്ചുള്ള verification *നടക്കില്ല*.",
+   "step": "Blocks misuse",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ബാങ്കിലോ ration കടയിലോ വേണ്ടപ്പോൾ കുറച്ചു നേരത്തേക്ക് *unlock* ചെയ്യാം.",
+   "step": "Unlock when needed",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കുടുംബത്തിന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Lock/Unlock Biometrics via myAadhaar / mAadhaar with OTP, free; temporary unlock",
+   "url": "https://uidai.gov.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "misuse",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "lock",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "unlock",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Windows 11 December update",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Windows 11-ൽ പുതിയ *Search* വന്നു!",
+   "step": "New Search",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "December update-ൽ, search-ൽ നിന്ന് തന്നെ brightness, Bluetooth ഒക്കെ *മാറ്റാം*.",
+   "step": "Inline actions",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Win R അമർത്തുമ്പോൾ വരുന്ന Run box-നും പുതിയ *look* ഉണ്ട്, Settings-ൽ on ചെയ്യണം.",
+   "step": "New Run box",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഇരുട്ടത്ത് Windows Hello face login-ന് screen തനിയെ *തെളിയും*.",
+   "step": "Hello brightness",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Settings, Windows Update-ൽ പോയി updates *check* ചെയ്യൂ.",
+   "step": "Check updates",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "എല്ലാവർക്കും ഒരേ ദിവസം കിട്ടില്ല, പതുക്കെയാണ് *rollout*.",
+   "step": "Gradual rollout",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Windows ഉപയോഗിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "KB5135566 Dec 2026: Search inline actions, optional modern Run dialog, Windows Hello auto-brightness, gradual rollout",
+   "url": "https://www.windowslatest.com/2026/12/08/windows-11-kb5135566-is-out-with-modern-run-and-search-and-major-new-features-direct-download-links-for-offline-installer-msu/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Search",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "മാറ്റാം",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "check",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

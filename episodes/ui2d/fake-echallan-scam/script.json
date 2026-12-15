@@ -1,0 +1,84 @@
+{
+ "title": "Fake e-challan scam",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Challan SMS വന്നോ? *Click* ചെയ്യല്ലേ!",
+   "step": "Don't click",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Fake challan link-ഉം APK file-ഉം വഴി phone-ലെ *പണം* തട്ടും.",
+   "step": "Fake link + APK",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Police payment link WhatsApp-ൽ *അയക്കില്ല*.",
+   "step": "No WhatsApp links",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "echallan dot parivahan dot gov dot in എന്ന site നിങ്ങൾ തന്നെ *type* ചെയ്യൂ.",
+   "step": "Type the site",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Check Challan Status-ൽ vehicle number കൊടുത്ത് *ശരിക്കുള്ള* challan നോക്കൂ.",
+   "step": "Check status",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "APK install ചെയ്യരുത്. പണം പോയാൽ ഉടനെ one nine three zero *വിളിക്കൂ*.",
+   "step": "Call 1930",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Vehicle ഉള്ള എല്ലാവർക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Fake e-challan SMS/WhatsApp links and APKs; check only on echallan.parivahan.gov.in; 1930 helpline",
+   "url": "https://echallan.parivahan.gov.in"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Click",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "അയക്കില്ല",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ശരിക്കുള്ള",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

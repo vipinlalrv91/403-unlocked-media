@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-15T16:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-15_linux-terminal-basics.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-15_linux-terminal-basics_thumb.jpg",
+ "title": "Linux terminal പേടിക്കണ്ട! 5 commands 🐧 #shorts",
+ "description": "Linux terminal പേടിക്കണ്ട! 🐧 Beginners-ന് 5 commands:\n\n📍 pwd → നിങ്ങൾ ഇപ്പോൾ ഏത് folder-ൽ ആണ്.\n📂 ls → folder-ലെ files list.\n➡️ cd Downloads → വേറെ folder-ലേക്ക് പോകാം (cd .. തിരിച്ച്).\n🔄 sudo apt update → software list update ചെയ്യും (Ubuntu/Debian; password ചോദിക്കും).\n📖 man ls → ഏത് command-ന്റെയും help.\n⚠️ Internet-ൽ കണ്ട, മനസ്സിലാകാത്ത command ഒരിക്കലും copy-paste ചെയ്യരുത്, പ്രത്യേകിച്ച് sudo ഉള്ളത്.\n\nFive Linux terminal basics for beginners: pwd (where am I), ls (list files), cd (change folder), sudo apt update (refresh the package list on Ubuntu/Debian) and man (manual/help). Never paste commands you don't understand, especially ones with sudo.\n\nSource: Ubuntu tutorial 'The Linux command line for beginners' (ubuntu.com/tutorials)\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #linux #terminal #ubuntu #linuxcommands #techmalayalam #403unlocked",
+ "caption": "Linux terminal പേടിക്കണ്ട! 🐧 Beginners-ന് 5 commands:\n\n📍 pwd → നിങ്ങൾ ഇപ്പോൾ ഏത് folder-ൽ ആണ്.\n📂 ls → folder-ലെ files list.\n➡️ cd Downloads → വേറെ folder-ലേക്ക് പോകാം (cd .. തിരിച്ച്).\n🔄 sudo apt update → software list update ചെയ്യും (Ubuntu/Debian; password ചോദിക്കും).\n📖 man ls → ഏത് command-ന്റെയും help.\n⚠️ Internet-ൽ കണ്ട, മനസ്സിലാകാത്ത command ഒരിക്കലും copy-paste ചെയ്യരുത്, പ്രത്യേകിച്ച് sudo ഉള്ളത്.\n\nFive Linux terminal basics for beginners: pwd (where am I), ls (list files), cd (change folder), sudo apt update (refresh the package list on Ubuntu/Debian) and man (manual/help). Never paste commands you don't understand, especially ones with sudo.\n\nSource: Ubuntu tutorial 'The Linux command line for beginners' (ubuntu.com/tutorials)\n\n🔔 403 UNLOCKED Subscribe ചെയ്യൂ!\nBREAK THE LIMITS. EXPLORE THE FUTURE.\n\n#shorts #linux #terminal #ubuntu #linuxcommands #techmalayalam #403unlocked",
+ "tags": [
+  "linux terminal malayalam",
+  "linux commands for beginners malayalam",
+  "ubuntu terminal",
+  "linux basics",
+  "tech malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

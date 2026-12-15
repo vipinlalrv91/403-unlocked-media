@@ -1,0 +1,84 @@
+{
+ "title": "Linux terminal basics",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Linux terminal *പേടിക്കണ്ട*!",
+   "step": "Don't fear it",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "pwd: നിങ്ങൾ ഇപ്പോൾ ഏത് folder-ൽ ആണെന്ന് *കാണിക്കും*.",
+   "step": "pwd",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ls: ആ folder-ലെ files list *ചെയ്യും*.",
+   "step": "ls",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "cd: വേറെ folder-ലേക്ക് *പോകാം*, cd space Downloads.",
+   "step": "cd",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "sudo apt update: software list *update* ചെയ്യും, password ചോദിക്കും.",
+   "step": "sudo apt update",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "man എന്ന് type ചെയ്ത് command പേര് കൊടുത്താൽ *help* കിട്ടും. മനസ്സിലാകാത്ത command paste ചെയ്യരുത്!",
+   "step": "man + safety",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux പഠിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Basic commands pwd, ls, cd, sudo apt update, man",
+   "url": "https://ubuntu.com/tutorials/command-line-for-beginners"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പേടിക്കണ്ട",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "ചെയ്യും",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "help",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
