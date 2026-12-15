@@ -1,0 +1,189 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-60",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told for children",
+ "thumb_text": [
+  "രാമായണം",
+  "ദീപങ്ങൾ"
+ ],
+ "title": "രാമായണം 60 🪔 ഭരതനെ കാണുന്നു, അയോധ്യയിൽ ദീപങ്ങൾ | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 60: ഹനുമാൻ ഭരതനെ സന്തോഷവാർത്ത അറിയിക്കുന്നു. പതിനാല് വർഷം രാമന്റെ പാദുകം സിംഹാസനത്തിൽ വെച്ച് കാത്തിരുന്ന ഭരതൻ രാമനെ കെട്ടിപ്പിടിക്കുന്നു. അമ്മമാരെ കാണുന്നു, അയോധ്യ മുഴുവൻ ദീപങ്ങളാൽ തിളങ്ങുന്നു. 🪔\n\nRamayanam for kids in Malayalam, part 60: Hanuman brings the good news to Bharata, who had kept Rama's sandals on the throne for fourteen years. The brothers meet, Rama greets the mothers, and all of Ayodhya glows with lamps.",
+ "tags": [
+  "ramayanam malayalam",
+  "bharata meets rama",
+  "ayodhya lamps kids",
+  "rama paduka",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "ദീപങ്ങൾ",
+   "icon": "🪔",
+   "mood": "happy",
+   "narration": "മക്കളേ, പതിനാല് വർഷത്തെ കാത്തിരിപ്പ് ഇന്ന് തീരുന്നു!"
+  },
+  {
+   "type": "story",
+   "bgimg": "ashram",
+   "caption": "ഭരതൻ കാത്തിരിക്കുന്നു",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "bharata",
+     "h": 700,
+     "label": "ഭരതൻ",
+     "who": "bharata",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "hanuman",
+     "text": "ഭരതാ, സന്തോഷവാർത്ത! ശ്രീരാമൻ സീതയോടും ലക്ഷ്മണനോടും ഒപ്പം വരുന്നു!"
+    },
+    {
+     "who": "bharata",
+     "text": "ഹനുമാനേ, ഇതിലും വലിയ സന്തോഷം എനിക്ക് വേറെയില്ല!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "chariot_road",
+   "caption": "സഹോദരന്മാർ ഒന്നിച്ച്",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "bharata_kneel",
+     "h": 700,
+     "label": "ഭരതൻ",
+     "who": "bharata_kneel",
+     "x": 0.3,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഭരതൻ ഇത്ര കാലം രാമന്റെ പാദുകം സിംഹാസനത്തിൽ വെച്ചാണ് നാട് നോക്കിയത്."
+    },
+    {
+     "who": "bharata_kneel",
+     "text": "ജ്യേഷ്ഠാ, ഇതാ അങ്ങയുടെ പാദുകം. ഈ രാജ്യം അങ്ങയുടേതാണ്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "അമ്മമാരുടെ സന്തോഷം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "kausalya",
+     "h": 700,
+     "label": "കൗസല്യ",
+     "who": "kausalya",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "kausalya",
+     "text": "മകനേ, നിന്നെ കാണാൻ ഈ അമ്മ എത്ര കാത്തിരുന്നു!"
+    },
+    {
+     "who": "rama_forest",
+     "text": "അമ്മേ, ഞാൻ തിരിച്ചെത്തി. ഇനി എന്നും കൂടെയുണ്ട്."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ayodhya",
+   "caption": "അയോധ്യയിൽ ദീപങ്ങൾ",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana_forest",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana_forest",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "അയോധ്യയിലെ ജനങ്ങൾ വീടുകളിൽ ദീപങ്ങൾ തെളിച്ചു. നാട് മുഴുവൻ വെളിച്ചം കൊണ്ട് നിറഞ്ഞു."
+    },
+    {
+     "who": "sita_forest",
+     "text": "എത്ര സുന്ദരമാണ് നമ്മുടെ അയോധ്യ!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "സഹോദര സ്നേഹം",
+    "ഏറ്റവും വലുത്"
+   ],
+   "icon": "🪔",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഭരതൻ രാജ്യം ആഗ്രഹിച്ചില്ല, ജ്യേഷ്ഠനെയാണ് സ്നേഹിച്ചത്. സഹോദരങ്ങളെ നമ്മളും ഇതുപോലെ സ്നേഹിക്കണം."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ശ്രീരാമ പട്ടാഭിഷേകം, നമ്മുടെ കഥയുടെ അവസാന ഭാഗം! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-61",
+ "series": {
+  "day": 61,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: വേണം",
+ "thumb_text": [
+  "spot the",
+  "scam"
+ ],
+ "title": "\"Guaranteed return\" കേട്ടാൽ ഓടിക്കോ! 🚨 Stock market scams | Day 61 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 61! Stock market scam തിരിച്ചറിയാൻ 3 red flags: 1) 'Guaranteed return' / ഉറപ്പായ ലാഭം വാഗ്ദാനം. 2) WhatsApp / Telegram group-ൽ 'sure-shot tips', പെട്ടെന്ന് പണം അടയ്ക്കാൻ പറയൽ. 3) Fake trading app അല്ലെങ്കിൽ വ്യക്തിയുടെ account-ലേക്ക് പണം അയക്കാൻ പറയൽ. Stock market-ൽ ഒരു return-ഉം ഉറപ്പില്ല. Broker SEBI-registered ആണോ എന്ന് sebi.gov.in-ൽ നോക്കൂ, പണം എപ്പോഴും നിങ്ങളുടെ registered broker account വഴി മാത്രം. Fraud ആയാൽ 1930 വിളിക്കൂ / cybercrime.gov.in, SEBI SCORES-ലും complaint കൊടുക്കാം.\n\nThree red flags of stock market scams: promises of guaranteed returns; WhatsApp/Telegram 'sure-shot tip' groups that rush you; and requests to pay into a fake app or a personal account. No stock market return is guaranteed. Check that the broker is SEBI-registered, and move money only through your own registered broker account. If defrauded, call 1930 or report at cybercrime.gov.in; you can also complain on SEBI SCORES.\n\nSource: SEBI investor caution notices and investor education (sebi.gov.in, investor.sebi.gov.in); National Cyber Crime Reporting Portal.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #stockmarketscam #scamalert #sebi #stockmarketmalayalam #investorawareness #thestoicbull",
+ "tags": [
+  "stock market scam malayalam",
+  "guaranteed return fraud",
+  "whatsapp stock tips scam",
+  "sebi warning",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://www.sebi.gov.in/",
+  "https://investor.sebi.gov.in/",
+  "https://cybercrime.gov.in"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "*Scam* തിരിച്ചറിയാം",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, വേണം! ഡേ അറുപത്തിയൊന്ന്. സ്റ്റോക്ക് മാർക്കറ്റ് സ്കാം, മൂന്ന് റെഡ് ഫ്ലാഗ്സ്.",
+   "card": {
+    "type": "title",
+    "text": "SPOT THE SCAM",
+    "sub": "3 red flags"
+   }
+  },
+  {
+   "tag": "flag 1",
+   "text": "\"*Guaranteed* return\"",
+   "say": "ഒന്ന്. ഗ്യാരന്റീഡ് റിട്ടേൺ. സ്റ്റോക്ക് മാർക്കറ്റിൽ ഒരു ലാഭവും ഉറപ്പില്ല.",
+   "card": {
+    "type": "big",
+    "value": "🚩 1",
+    "label": "\"ഉറപ്പായ ലാഭം\""
+   }
+  },
+  {
+   "tag": "flag 2",
+   "text": "*Tip* groups",
+   "say": "രണ്ട്. വാട്സ്ആപ്പ്, ടെലിഗ്രാം ഗ്രൂപ്പുകളിൽ ഷുവർ ഷോട്ട് ടിപ്സ്, ഉടനെ പണം അടയ്ക്കാൻ തിടുക്കം.",
+   "card": {
+    "type": "big",
+    "value": "🚩 2",
+    "label": "WhatsApp / Telegram tips"
+   }
+  },
+  {
+   "tag": "flag 3",
+   "text": "Fake *app*, personal account",
+   "say": "മൂന്ന്. ഫേക്ക് ട്രേഡിംഗ് ആപ്പിലോ, ഒരാളുടെ സ്വന്തം അക്കൗണ്ടിലോ പണം അയക്കാൻ പറയും.",
+   "card": {
+    "type": "compare",
+    "text": "Scam vs Safe",
+    "lt": "Scam",
+    "left": [
+     "Fake app",
+     "Personal account"
+    ],
+    "rt": "Safe",
+    "right": [
+     "Registered broker",
+     "Own account"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*Check*, പിന്നെ report",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ബ്രോക്കർ സെബി രജിസ്റ്റേഡ് ആണോ എന്ന് നോക്കൂ. പണം പോയാൽ ഉടനെ ഒന്ന് ഒമ്പത് മൂന്ന് പൂജ്യം വിളിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "SEBI registration check",
+     "Own broker account only",
+     "Fraud? 1930"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഗ്യാരന്റീഡ് റിട്ടേൺ വാഗ്ദാനം കേട്ടാൽ? എ, നിക്ഷേപിക്കും. ബി, റെഡ് ഫ്ലാഗ്! കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "\"Guaranteed return\" കേട്ടാൽ?",
+    "options": [
+     "നിക്ഷേപിക്കും",
+     "Red flag!"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-59",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told for children",
+ "thumb_text": [
+  "രാമായണം",
+  "പുഷ്പക വിമാനം"
+ ],
+ "title": "രാമായണം 59 ✈️ പുഷ്പക വിമാനത്തിൽ മടക്കയാത്ര | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 59: വിഭീഷണൻ കൊടുത്ത പുഷ്പക വിമാനത്തിൽ രാമനും സീതയും ലക്ഷ്മണനും കൂട്ടുകാരും അയോധ്യയിലേക്ക് മടങ്ങുന്നു. വഴിയിൽ രാമൻ സീതയ്ക്ക് സേതുവും കിഷ്കിന്ധയും കാണിച്ചുകൊടുക്കുന്നു. ഭരതനെ അറിയിക്കാൻ ഹനുമാൻ മുന്നേ പോകുന്നു. ✈️\n\nRamayanam for kids in Malayalam, part 59: Rama, Sita, Lakshmana and their friends fly home to Ayodhya in the Pushpaka vimana. On the way Rama shows Sita the bridge and Kishkindha, and Hanuman goes ahead to tell Bharata.",
+ "tags": [
+  "ramayanam malayalam",
+  "pushpaka vimanam",
+  "rama returns ayodhya kids",
+  "hanuman bharata",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "പുഷ്പക വിമാനം",
+   "icon": "✈️",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഇന്ന് നമ്മൾ ആകാശത്തിലൂടെ പറക്കുന്നു! അയോധ്യയിലേക്ക്!"
+  },
+  {
+   "type": "story",
+   "bgimg": "lanka",
+   "caption": "പുഷ്പക വിമാനം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "vibhishana",
+     "h": 700,
+     "label": "വിഭീഷണൻ",
+     "who": "vibhishana",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "vibhishana",
+     "text": "ശ്രീരാമാ, ഈ പുഷ്പക വിമാനത്തിൽ വേഗം അയോധ്യയിൽ എത്താം."
+    },
+    {
+     "who": "rama_forest",
+     "text": "നന്ദി വിഭീഷണാ! സുഗ്രീവനും ഹനുമാനും കൂട്ടുകാരും നമ്മോടൊപ്പം വരട്ടെ."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "setu",
+   "caption": "വഴിയിലെ ഓർമ്മകൾ",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita_forest",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "വിമാനം കടലിന് മുകളിലൂടെ പറന്നു. താഴെ വാനരന്മാർ കെട്ടിയ പാലം കാണാമായിരുന്നു."
+    },
+    {
+     "who": "rama_forest",
+     "text": "സീതേ, നോക്കൂ! ഇതാണ് എല്ലാവരും ചേർന്ന് കെട്ടിയ സേതു."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "kishkindha",
+   "caption": "കൂട്ടുകാരുടെ നാട്",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sita_forest",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "sugriva",
+     "h": 700,
+     "label": "സുഗ്രീവൻ",
+     "who": "sugriva",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "പിന്നെ കിഷ്കിന്ധ കണ്ടു. അവിടെയാണ് രാമന് സുഗ്രീവനെന്ന കൂട്ടുകാരനെ കിട്ടിയത്."
+    },
+    {
+     "who": "sita_forest",
+     "text": "സുഗ്രീവാ, നിങ്ങളുടെ സ്നേഹം ഞാൻ ഒരിക്കലും മറക്കില്ല."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ashram",
+   "caption": "ഹനുമാൻ മുന്നേ",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "rama_forest",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama_forest",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama_forest",
+     "text": "ഹനുമാനേ, മുന്നേ പോയി ഭരതനോട് ഞങ്ങൾ വരുന്നു എന്ന് പറയൂ."
+    },
+    {
+     "who": "hanuman",
+     "text": "ഇപ്പോൾ തന്നെ പോകാം, പ്രഭോ!"
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "സഹായിച്ചവരെ",
+    "മറക്കരുത്"
+   ],
+   "icon": "🤝",
+   "mood": "happy",
+   "narration": "മക്കളേ, രാമനും സീതയും സഹായിച്ച കൂട്ടുകാരെ ഓർത്തു. നമ്മളെ സഹായിച്ചവരെ നമ്മളും ഒരിക്കലും മറക്കരുത്."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "അടുത്ത ഭാഗത്തിൽ, ഭരതനെ കാണുന്നു, അയോധ്യ ദീപങ്ങളാൽ തിളങ്ങുന്നു! കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}

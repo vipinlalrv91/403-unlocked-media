@@ -1,0 +1,111 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-60",
+ "series": {
+  "day": 60,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Greed",
+ "thumb_text": [
+  "experts",
+  "always right?"
+ ],
+ "title": "TV-യിലെ expert പറഞ്ഞാൽ വാങ്ങണോ? MYTH vs FACT 📺 | Day 60 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 60! MYTH: 'Experts എപ്പോഴും ശരിയാണ്.' FACT: TV-യിലെയും social media-യിലെയും 'experts'-നും തെറ്റാം. ചിലർക്ക് ആ stock-ൽ സ്വന്തം താൽപ്പര്യം ഉണ്ടാകാം. Investment advice തരാൻ SEBI registration (Investment Adviser / Research Analyst) വേണം; registration number ചോദിച്ച് SEBI website-ൽ check ചെയ്യൂ. ഏത് tip ആയാലും സ്വന്തമായി പഠിച്ച്, നിങ്ങളുടെ ലക്ഷ്യത്തിന് ചേരുമോ എന്ന് നോക്കിയിട്ട് മാത്രം തീരുമാനിക്കൂ.\n\nMyth vs fact: experts are not always right. TV and social-media 'experts' can be wrong and may have their own interest in a stock. Anyone giving investment advice must be SEBI-registered (Investment Adviser or Research Analyst); ask for the registration number and verify it on the SEBI website. Do your own study before acting on any tip.\n\nSource: SEBI investor education (investor.sebi.gov.in); SEBI registered intermediaries list (sebi.gov.in).\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #mythvsfact #stocktips #sebi #stockmarketmalayalam #investorawareness #thestoicbull",
+ "tags": [
+  "stock market myths malayalam",
+  "stock tips tv experts",
+  "sebi registered adviser",
+  "investor awareness malayalam",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/",
+  "https://www.sebi.gov.in/intermediaries.html"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Experts *എപ്പോഴും* ശരിയോ?",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, ഗ്രീഡ്! ഡേ അറുപത്. മിത്ത് വേഴ്സസ് ഫാക്ട്. എക്സ്പേർട്ട്സ് എപ്പോഴും ശരിയാണോ?",
+   "card": {
+    "type": "title",
+    "text": "MYTH vs FACT",
+    "sub": "\"Experts are always right\""
+   }
+  },
+  {
+   "tag": "myth",
+   "text": "*Myth*",
+   "say": "മിത്ത്. ടിവിയിലെ എക്സ്പേർട്ട് പറഞ്ഞാൽ, ആ സ്റ്റോക്ക് ഉറപ്പായും കയറും.",
+   "card": {
+    "type": "big",
+    "value": "❌ MYTH",
+    "label": "Expert പറഞ്ഞാൽ ഉറപ്പ്"
+   }
+  },
+  {
+   "tag": "fact",
+   "text": "*Fact*: അവർക്കും തെറ്റാം",
+   "say": "ഫാക്ട്. എക്സ്പേർട്ട്സിനും തെറ്റാം. ചിലർക്ക് ആ സ്റ്റോക്കിൽ സ്വന്തം താൽപ്പര്യവും ഉണ്ടാകാം.",
+   "card": {
+    "type": "big",
+    "value": "✅ FACT",
+    "label": "Experts-നും തെറ്റാം"
+   }
+  },
+  {
+   "tag": "check",
+   "text": "SEBI *registration* ഉണ്ടോ?",
+   "say": "ഉപദേശം തരാൻ സെബി രജിസ്ട്രേഷൻ വേണം. രജിസ്ട്രേഷൻ നമ്പർ ചോദിച്ച്, സെബി വെബ്സൈറ്റിൽ ചെക്ക് ചെയ്യൂ.",
+   "card": {
+    "type": "compare",
+    "text": "Tip vs Registered",
+    "lt": "Random tip",
+    "left": [
+     "Registration ഇല്ല",
+     "ഉത്തരവാദിത്തം ഇല്ല"
+    ],
+    "rt": "Registered",
+    "right": [
+     "SEBI number",
+     "Website-ൽ check"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*സ്വയം* പഠിക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ഏത് ടിപ്പ് ആയാലും, സ്വയം പഠിച്ച്, നിങ്ങളുടെ ലക്ഷ്യത്തിന് ചേരുമോ എന്ന് നോക്കിയിട്ട് മാത്രം തീരുമാനിക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Registration check",
+     "സ്വയം പഠിക്കൂ",
+     "ലക്ഷ്യം നോക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ഇൻവെസ്റ്റ്മെന്റ് ഉപദേശം തരാൻ സെബി രജിസ്ട്രേഷൻ വേണോ? എ, വേണം. ബി, വേണ്ട. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "Advice തരാൻ SEBI registration?",
+    "options": [
+     "വേണം",
+     "വേണ്ട"
+    ]
+   }
+  }
+ ]
+}
