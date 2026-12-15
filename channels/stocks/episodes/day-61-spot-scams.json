@@ -68,16 +68,16 @@
    "say": "മൂന്ന്. ഫേക്ക് ട്രേഡിംഗ് ആപ്പിലോ, ഒരാളുടെ സ്വന്തം അക്കൗണ്ടിലോ പണം അയക്കാൻ പറയും.",
    "card": {
     "type": "compare",
-    "text": "Scam vs Safe",
-    "lt": "Scam",
+    "text": "Safe vs Scam",
+    "lt": "Safe",
     "left": [
-     "Fake app",
-     "Personal account"
-    ],
-    "rt": "Safe",
-    "right": [
      "Registered broker",
      "Own account"
+    ],
+    "rt": "Scam",
+    "right": [
+     "Fake app",
+     "Personal account"
     ]
    }
   },

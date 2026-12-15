@@ -62,8 +62,8 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 57 Taxes on shares: STCG vs LTCG (cite Income Tax Dept; rates change, say "check current rates")
 - [x] 58 Common beginner mistakes
 - [x] 59 Investor psychology: fear and greed
-- [ ] 60 MYTH vs FACT: "Experts are always right"
-- [ ] 61 How to spot stock market scams (SEBI warnings, guaranteed-return frauds)
+- [x] 60 MYTH vs FACT: "Experts are always right"
+- [x] 61 How to spot stock market scams (SEBI warnings, guaranteed-return frauds)
 - [ ] 62 SCORES: how to complain to SEBI
 - [ ] 63 Your first investing plan checklist (goal, horizon, risk)
 - [ ] 64 Graduation: recap of the journey + what's next

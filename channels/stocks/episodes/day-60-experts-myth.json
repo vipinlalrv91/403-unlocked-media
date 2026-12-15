@@ -67,16 +67,16 @@
    "say": "ഉപദേശം തരാൻ സെബി രജിസ്ട്രേഷൻ വേണം. രജിസ്ട്രേഷൻ നമ്പർ ചോദിച്ച്, സെബി വെബ്സൈറ്റിൽ ചെക്ക് ചെയ്യൂ.",
    "card": {
     "type": "compare",
-    "text": "Tip vs Registered",
-    "lt": "Random tip",
+    "text": "Registered vs Tip",
+    "lt": "Registered",
     "left": [
-     "Registration ഇല്ല",
-     "ഉത്തരവാദിത്തം ഇല്ല"
-    ],
-    "rt": "Registered",
-    "right": [
      "SEBI number",
      "Website-ൽ check"
+    ],
+    "rt": "Random tip",
+    "right": [
+     "Registration ഇല്ല",
+     "ഉത്തരവാദിത്തം ഇല്ല"
     ]
    }
   },
