@@ -1,0 +1,61 @@
+{
+ "title": "tripod",
+ "language": "ml",
+ "label": "Phone tripod 📱",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Reels shoot ചെയ്യുമ്പോൾ phone *ഇളകുന്നോ*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Digitek-ന്റെ ഈ tripod-ന് aluminium legs, കാലിൽ rubber *grip*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഉയരം ഏകദേശം ഒന്നര അടി മുതൽ അഞ്ച് അടി വരെ, *pan* head-ഉം quick release plate-ഉം.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ഇത് selfie stick *അല്ല*, Bluetooth remote listing-ൽ *ഇല്ല*.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *14*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aluminium legs rubber feet, 1.64-4.92 ft, pan head QR plate; not selfie stick, no BT remote listed",
+   "url": "https://www.amazon.in/dp/B0FJ8VXQ55"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഇളകുന്നോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "grip",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

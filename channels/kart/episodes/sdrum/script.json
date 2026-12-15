@@ -1,0 +1,61 @@
+{
+ "title": "sdrum",
+ "language": "ml",
+ "label": "BT speaker 🔊",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Room-ൽ നല്ല *sound* വേണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Portronics SoundDrum, പന്ത്രണ്ട് watt, *360* degree sound.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Bluetooth five point three, USB drive-ൽ നിന്ന് MP3-യും *play* ചെയ്യും.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ waterproof rating listing-ൽ *ഇല്ല*, room-ന് *പറ്റും*, outdoor party-ക്ക് അല്ല.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *15*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "12W 360 sound, BT 5.3, USB MP3; no waterproof rating in key features",
+   "url": "https://www.amazon.in/dp/B095HBHKHB"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "sound",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "360",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
