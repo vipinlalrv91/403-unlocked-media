@@ -441,6 +441,6 @@ if __name__ == "__main__":
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes((mix * 32767).astype(np.int16).tobytes())
     out = os.path.join(WD, "story-003-simhavum-eliyum.mp4")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(WD, "frames", "%04d.png"), "-i", os.path.join(WD, "mix.wav"),
-                    "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+                    "-c:v", "libx264", "-crf", "22", "-maxrate", "6M", "-bufsize", "12M", "-movflags", "+faststart", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
                     "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", out], check=True)
     print("done", out)
