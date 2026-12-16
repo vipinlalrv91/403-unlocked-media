@@ -1,0 +1,61 @@
+{
+ "title": "hvac",
+ "language": "ml",
+ "label": "Handheld vacuum 🧹",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Sofa-യിലും car-ലും *പൊടി*?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "AGARO Regal handheld vacuum, 800 watt motor, 6.5 kPa *suction*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇടുങ്ങിയ മൂലകൾക്ക് crevice *nozzle*, 0.8 litre dust container.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ dry vacuum മാത്രം, വെള്ളം *വലിക്കില്ല*. Corded ആണ്, *cable* നീളം വരെ മാത്രം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *21*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "800W, 6.5 kPa suction, crevice nozzle, 0.8L container; dry only; corded",
+   "url": "https://www.amazon.in/dp/B07SRM58TP"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പൊടി",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "suction",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "cable",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}

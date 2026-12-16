@@ -1,0 +1,61 @@
+{
+ "title": "vfan",
+ "language": "ml",
+ "label": "Table fan 🌀",
+ "style": {
+  "accent": "#F5BC3A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Study table-ൽ ഒരു ചെറിയ *fan* വേണോ?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "V-Guard Spinny Pro, table-ലും വെക്കാം, wall-ലും *തൂക്കാം*.",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Copper motor, thermal overload protection, രണ്ട് വർഷം *warranty*.",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ 180 mm ചെറിയ fan ആണ്, ഒരാൾക്ക് *മാത്രം*. Wall-ൽ വെക്കാൻ *drill* ചെയ്യണം.",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Link bio-യിൽ, product number *19*. Malayalikart follow ചെയ്യൂ!",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Table or wall fan, copper motor, thermal overload protection, 2-year warranty; 180mm personal; wall mount needs drilling",
+   "url": "https://www.amazon.in/dp/B0D31RPCJ6"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "fan",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "തൂക്കാം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "drill",
+   "kind": "tick",
+   "db": -12
+  }
+ ]
+}
