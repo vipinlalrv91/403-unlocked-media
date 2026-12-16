@@ -120,3 +120,17 @@ Free plan: add "🎙️ Voices: ElevenLabs (elevenlabs.io)" to every caption.
 Update (9 Dec 2026, later): owner upgraded to ElevenLabs Starter. make_short.py checks the plan (el_tier()) and uses the
 ORIGINAL library voices from voices.json (narrator Solly Rajan) on a paid plan; FREE_EL only applies on the free plan.
 No ElevenLabs credit line needed in captions on a paid plan.
+
+## STYLE "storyflat" (owner, 16 Dec 2026, latest; replaces inkcel for all upcoming stories from 008)
+Owner sent a reference reel (flat-vector cinematic explainer) and said: use this video style for upcoming Kadha Petti videos.
+We copy the LOOK only, never its content (the reference is a real true-crime case; nothing of it belongs on a kids channel).
+Look: soft-gradient flat shapes, blurred background layers (depth of field), round friendly characters with big eyes,
+slow camera push per beat, soft dissolves, warm vignette, word-by-word captions in the lower middle (spoken words white,
+coming words dim). Kid version: warm and bright, no dark or scary mood.
+- Renderer: pipeline/storyflat (README there). Code-drawn 2D canvas, no AI images, no WebGL. Light on memory, but uses
+  blur so a 70 s story takes about 15-20 min. Can run alongside a 2D render; not alongside a Kadha make_short render.
+- Per story: episodes in channels/kadha/stories/<NNN-slug>/ (script.json with per-beat "voice", scenes.js).
+- Voices: ElevenLabs (owner rule 9 Dec), one per beat: narrator n4fEDQwxuAjplyp0aJy4, small/young animal
+  AA6iXlJYcLQWoTQnJw8E, big/old animal F6apuaOciIF8axVr21FB. VOICE_CHANNEL=kadha python3 pipeline/beat_voice.py <dir>.
+- 60-80 s, 10-12 beats, title card on beat 1, "ഗുണപാഠം" moral card + SUBSCRIBE on the last beat.
+- First story in this style: 008 കുരങ്ങനും മുതലയും.
