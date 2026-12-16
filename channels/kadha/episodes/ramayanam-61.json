@@ -1,0 +1,189 @@
+{
+ "theme": "kids",
+ "brand": "KADHA PETTI",
+ "tagline": "കുട്ടികളുടെ രാമായണം",
+ "madeForKids": true,
+ "music": "indian",
+ "voice_id": "n4fEDQwxuAjplyp0aJy4",
+ "cinematic": true,
+ "remotion": true,
+ "hashtags": "#shorts #ramayanam #ramayana #malayalamstories #kidsstories #sreerama #kadhapetti",
+ "slug": "ramayanam-61",
+ "source_note": "Retold from Valmiki Ramayana, Yuddha Kanda (public domain); told for children",
+ "thumb_text": [
+  "രാമായണം",
+  "പട്ടാഭിഷേകം"
+ ],
+ "title": "രാമായണം 61 👑 ശ്രീരാമ പട്ടാഭിഷേകം, രാമരാജ്യം (അവസാന ഭാഗം) | Ramayanam for Kids Malayalam #shorts",
+ "caption": "കുട്ടികളുടെ രാമായണം, ഭാഗം 61, അവസാന ഭാഗം: വസിഷ്ഠ മഹർഷി ശ്രീരാമനെ അയോധ്യയുടെ രാജാവായി അഭിഷേകം ചെയ്യുന്നു. സഹായിച്ച എല്ലാവർക്കും രാമൻ നന്ദി പറയുന്നു. എല്ലാവരും സന്തോഷത്തോടെ, നീതിയോടെ ജീവിക്കുന്ന രാമരാജ്യം തുടങ്ങുന്നു. 👑 ഇത്രയും ദിവസം കൂടെ നിന്ന എല്ലാ കുട്ടികൾക്കും നന്ദി! നാളെ മുതൽ കഥപ്പെട്ടിയിൽ പുതിയ ഗുണപാഠ കഥകൾ.\n\nRamayanam for kids in Malayalam, part 61, the finale: Sage Vasishtha crowns Rama king of Ayodhya. Rama thanks everyone who helped him, and Rama Rajya, a time of fairness and happiness, begins. Thank you for following the whole story! From tomorrow, new moral stories on Kadha Petti.",
+ "tags": [
+  "ramayanam malayalam",
+  "sreerama pattabhishekam",
+  "rama rajya kids",
+  "ramayanam finale",
+  "malayalam kids stories",
+  "kadhapetti"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "രാമായണം",
+   "sub": "പട്ടാഭിഷേകം",
+   "icon": "👑",
+   "mood": "happy",
+   "narration": "മക്കളേ, ഇന്ന് നമ്മുടെ കഥയുടെ ഏറ്റവും സന്തോഷമുള്ള ദിവസം!"
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "പട്ടാഭിഷേകം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "vasishtha",
+     "h": 700,
+     "label": "വസിഷ്ഠൻ",
+     "who": "vasishtha",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "rama",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "വസിഷ്ഠ മഹർഷി ശ്രീരാമനെ അയോധ്യയുടെ രാജാവായി അഭിഷേകം ചെയ്തു. സീത അരികിൽ ഇരുന്നു."
+    },
+    {
+     "who": "vasishtha",
+     "text": "ധർമ്മം കാത്ത്, എല്ലാവരെയും സ്നേഹിച്ച് ഭരിക്കൂ, ശ്രീരാമാ!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "സഹോദരന്മാർ",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "bharata",
+     "h": 700,
+     "label": "ഭരതൻ",
+     "who": "bharata",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "lakshmana",
+     "h": 700,
+     "label": "ലക്ഷ്മണൻ",
+     "who": "lakshmana",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ഭരതനും ലക്ഷ്മണനും ശത്രുഘ്നനും സന്തോഷത്തോടെ ജ്യേഷ്ഠന്റെ അരികിൽ നിന്നു."
+    },
+    {
+     "who": "bharata",
+     "text": "ഇന്നാണ് അയോധ്യയുടെ ഏറ്റവും നല്ല ദിവസം!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "palace_hall",
+   "caption": "കൂട്ടുകാർക്ക് നന്ദി",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "rama",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "hanuman",
+     "h": 700,
+     "label": "ഹനുമാൻ",
+     "who": "hanuman",
+     "x": 0.74,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "rama",
+     "text": "സുഗ്രീവാ, വിഭീഷണാ, ഹനുമാനേ, നിങ്ങളുടെ സഹായം ഇല്ലായിരുന്നെങ്കിൽ ഇതൊന്നും നടക്കില്ലായിരുന്നു."
+    },
+    {
+     "who": "hanuman",
+     "text": "പ്രഭോ, അങ്ങയുടെ കൂടെ നിൽക്കാൻ കഴിഞ്ഞതാണ് എന്റെ ഭാഗ്യം."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "bgimg": "ayodhya",
+   "caption": "രാമരാജ്യം",
+   "mood": "happy",
+   "chars": [
+    {
+     "img": "sita",
+     "h": 700,
+     "label": "സീത",
+     "who": "sita",
+     "x": 0.28,
+     "y": 0.8
+    },
+    {
+     "img": "rama",
+     "h": 700,
+     "label": "രാമൻ",
+     "who": "rama",
+     "x": 0.72,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "രാമന്റെ ഭരണത്തിൽ എല്ലാവരും സന്തോഷത്തോടെ, നീതിയോടെ ജീവിച്ചു. അതിനെ ആളുകൾ രാമരാജ്യം എന്ന് വിളിച്ചു."
+    },
+    {
+     "who": "sita",
+     "text": "എല്ലാവരും സന്തോഷമായിരിക്കുന്നതാണ് ഏറ്റവും വലിയ സമ്പത്ത്."
+    }
+   ]
+  },
+  {
+   "type": "moral",
+   "heading": "ഗുണപാഠം",
+   "lines": [
+    "നന്മയും സത്യവും",
+    "എന്നും ജയിക്കും"
+   ],
+   "icon": "👑",
+   "mood": "happy",
+   "narration": "മക്കളേ, രാമായണം നമ്മെ പഠിപ്പിക്കുന്നത് ഇതാണ്: വാക്ക് പാലിക്കൂ, എല്ലാവരെയും സ്നേഹിക്കൂ, നന്മ എന്നും ജയിക്കും."
+  },
+  {
+   "type": "cta",
+   "mood": "calm",
+   "narration": "രാമായണം ഇവിടെ പൂർണ്ണമായി. കൂടെ നിന്നതിന് നന്ദി! നാളെ മുതൽ പുതിയ ഗുണപാഠ കഥകൾ. കഥപ്പെട്ടി സബ്സ്ക്രൈബ് ചെയ്യൂ!"
+  }
+ ]
+}
