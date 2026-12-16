@@ -129,3 +129,10 @@ Save each 403 project's script.json + scenes.js to episodes/ui2d/<slug>/.
 
 ## BRAND NAME IN VOICE (owner 13 Dec 2026)
 The voice must say the channel name in ENGLISH: "Four-oh-three Unlocked", never "നാല്പത്തിമൂന്ന്" / "40 മൂന്ന്". pipeline/beat_voice.py does this automatically for "403 UNLOCKED" in any beat; captions on screen still show 403 UNLOCKED. Never put "403" alone in a "tts" override.
+
+## NETWORKING TOPICS (owner 16 Dec 2026)
+Owner: add networking topics (HTTPS, VPN, proxy server, cache, ...). 25 topics added at the end of topics/queue.md (net-*).
+RULE: exactly ONE networking video per day among the 4, the next unchecked net-* line in order. With the existing rules
+(at least 1 OS video, exactly 1 vehicle video) that leaves one slot for AI tools / phone tricks / safety. Simple analogies
+on ui2d cards/diagrams, generic screens only (no ISP/router brands or their menus). Never attack steps, "hack Wi-Fi",
+firewall/VPN bypass or "watch blocked sites" hooks. Verify on official/standards sources and name them in the caption.

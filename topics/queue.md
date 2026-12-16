@@ -122,3 +122,33 @@
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)
 - [x] how-to-install-linux — How to install Linux (Ubuntu) step by step (posted 14 Dec, owner request)
+
+# OWNER 16 Dec 2026: NETWORKING topics. RULE: exactly ONE networking video per day among the 4 (take the next unchecked line
+# below, in order). Explain with simple analogies (UI cards/diagrams), generic screens only (no ISP/router brand logos or menus).
+# Never show attack steps, "hack Wi-Fi", firewall/VPN bypass, or "free VPN to watch blocked sites". Verify on official/standards
+# sources (MDN, Cloudflare Learning Center, Microsoft/Android help, IETF/RFC, CERT-In, TRAI/DoT) and name them in the caption.
+- [ ] net-http-vs-https | Network: HTTP vs HTTPS: what the padlock means, why "Not secure" matters | verify MDN + Cloudflare Learning (what is HTTPS)
+- [ ] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
+- [ ] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
+- [ ] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
+- [ ] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
+- [ ] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
+- [ ] net-ip-address | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
+- [ ] net-what-happens-url | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
+- [ ] net-router-modem-ont | Network/Home: router vs modem vs ONT (the fibre box): what each box at home does | verify generic sources (Cloudflare/Microsoft); no ISP brands
+- [ ] net-bandwidth-latency | Network: bandwidth vs speed vs latency (ping): why 100 Mbps can still lag in games | verify Cloudflare Learning (latency, bandwidth)
+- [ ] net-upload-vs-download | Network: upload vs download speed: why video calls freeze when Netflix works | verify generic sources; TRAI MySpeed
+- [ ] net-proxy-vs-vpn | Network: proxy server vs VPN, the difference in one picture | verify Cloudflare Learning (what is a proxy server)
+- [ ] net-firewall | Network/PC: what is a firewall, Windows Firewall = the security guard at your PC's door | verify support.microsoft.com Windows Firewall
+- [ ] net-cookies | Network/Privacy: cookies: what websites remember about you, how to clear them | verify MDN cookies + Chrome help
+- [ ] net-incognito-limits | Network/Privacy: what incognito mode does NOT hide (ISP, office/school network, sites you sign in to) | verify Chrome incognito help page
+- [ ] net-2fa-vs-otp | Network/Safety: two-step verification vs SMS OTP: why SMS is the weakest, use an authenticator app or passkey | verify CERT-In / Google/Microsoft account help
+- [ ] net-wifi-24-vs-5ghz | Network/Home: 2.4 GHz vs 5 GHz Wi-Fi: which to use in which room | verify Microsoft/Android help + generic sources
+- [ ] net-router-default-password | Network/Home: change your router's default admin and Wi-Fi password (generic steps) | verify CERT-In advisories; no router brands
+- [ ] net-who-is-on-my-wifi | Network/Home: who's using my Wi-Fi? check connected devices on the router page (generic) | verify generic sources; no brands
+- [ ] net-speed-test-right | Network: run a speed test the right way (cable vs Wi-Fi, which number matters) | verify TRAI MySpeed + generic sources
+- [ ] net-mesh-vs-extender | Network/Home: mesh Wi-Fi vs extender for dead zones | verify generic sources; no brands
+- [ ] net-change-dns | Network: change DNS (1.1.1.1 / 8.8.8.8) for speed and safety, and when it helps | verify 1.1.1.1 + Google Public DNS docs + Windows/Android Private DNS help
+- [ ] net-4g-vs-5g | Network/Mobile: 4G vs 5G: what actually changes (speed, latency, battery) | verify DoT/TRAI + generic sources
+- [ ] net-volte-vowifi | Network/Mobile: VoLTE and VoWiFi: why calls work in no-signal rooms (Wi-Fi Calling video already done; this is the "why") | verify generic sources + Android help
+- [ ] net-hotspot-safety | Network/Mobile: mobile hotspot safety: strong password, auto-off, data limit | verify Android/iPhone help
