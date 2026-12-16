@@ -24,9 +24,13 @@ export default (k) => {
   };
   return {
     b1(k, t, d) {
-      const seat = bank(t);
-      k.monkey(seat.sitX, seat.sitY, 0.95, { t, wave: t > 1.2, mood: 'happy' });
-      k.title('കുരങ്ങനും മുതലയും', 'പഞ്ചതന്ത്രം കഥ', t, 0.1, 1000);
+      const tilt = 1 - prog(t, 0.3, 2.4, E.inOut);   // opening move: camera tilts down from the treetop and pulls back
+      k.with({ scale: 1 + 1.3 * tilt, cx: 420, cy: 420 }, () => {
+        const seat = bank(t);
+        k.birds(t, 3, 120, 260);
+        k.monkey(seat.sitX, seat.sitY, 0.95, { t, wave: true, mood: 'happy' });
+      });
+      k.title('കുരങ്ങനും മുതലയും', 'പഞ്ചതന്ത്രം കഥ', t, -1, 1000);
     },
     b2(k, t, d) {
       const seat = bank(t);

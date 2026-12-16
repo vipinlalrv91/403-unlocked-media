@@ -9,7 +9,11 @@ const W = 1080, H = 1920;
 const dsf = Number(new URLSearchParams(location.search).get('dsf') || 1);
 const cv = document.getElementById('c');
 cv.width = W * dsf; cv.height = H * dsf;
-const ctx = cv.getContext('2d');
+const mainCtx = cv.getContext('2d');
+let ctx = mainCtx;
+// low-res offscreen for blurred depth layers (draw small, blur a little, scale up: same look, far faster)
+const LQ = 0.25; const low = document.createElement('canvas'); low.width = Math.ceil(W * LQ * dsf); low.height = Math.ceil(H * LQ * dsf); const lowCtx = low.getContext('2d');
+const low2 = document.createElement('canvas'); low2.width = low.width; low2.height = low.height; const low2Ctx = low2.getContext('2d');
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const E = {
@@ -50,7 +54,19 @@ function makeKit() {
     fn(); ctx.restore();
   };
   // depth layer: blur = depth of field, par = parallax amount against the slow camera drift
-  k.layer = (blur, par, t, fn) => k.with({ blur, x: Math.sin(t * 0.35) * 10 * par }, fn);
+  k.layer = (blur, par, t, fn) => {
+    const dx = Math.sin(t * 0.35) * 10 * par;
+    if (blur < 2 || ctx !== mainCtx) return k.with({ blur, x: dx }, fn);
+    const m = mainCtx.getTransform(), a0 = mainCtx.globalAlpha;
+    lowCtx.setTransform(1, 0, 0, 1, 0, 0); lowCtx.clearRect(0, 0, low.width, low.height);
+    lowCtx.setTransform(m.a * LQ, m.b * LQ, m.c * LQ, m.d * LQ, m.e * LQ, m.f * LQ); lowCtx.globalAlpha = 1; lowCtx.filter = 'none';
+    ctx = lowCtx; k.ctx = lowCtx;
+    try { lowCtx.translate(dx, 0); fn(); } finally { ctx = mainCtx; k.ctx = mainCtx; }
+    mainCtx.save(); mainCtx.setTransform(1, 0, 0, 1, 0, 0); mainCtx.globalAlpha = a0; mainCtx.imageSmoothingQuality = 'high';
+    low2Ctx.setTransform(1, 0, 0, 1, 0, 0); low2Ctx.clearRect(0, 0, low2.width, low2.height);
+    low2Ctx.filter = `blur(${Math.max(0.5, blur * dsf * LQ).toFixed(2)}px)`; low2Ctx.drawImage(low, 0, 0); low2Ctx.filter = 'none';
+    mainCtx.drawImage(low2, 0, 0, low2.width, low2.height, 0, 0, cv.width, cv.height); mainCtx.restore();
+  };
   k.blink = (t, seed = 0) => { const p = (t + seed * 1.37) % 3.4; return p > 3.25 ? 1 - Math.abs(p - 3.325) / 0.075 : 0; };
 
   // ---------- scenery ----------
@@ -102,6 +118,9 @@ function makeKit() {
     ctx.fillStyle = '#4f6a9a'; [-160, 110].forEach((dx) => ctx.fillRect(x + dx * s, y - 190 * s, 50 * s, 80 * s));
     ctx.fillStyle = '#a8433a'; ctx.fillRect(x - 260 * s, y, 520 * s, 26 * s);
   };
+  k.birds = (t, n = 3, y = 200, speed = 220) => { ctx.strokeStyle = '#5a4636'; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    for (let i = 0; i < n; i++) { const x = ((t * speed + i * 140 + rnd(i) * 200) % (W + 300)) - 150, yy = y + i * 50 + Math.sin(t * 3 + i) * 12, f = Math.sin(t * 14 + i * 2) * 14;
+      ctx.beginPath(); ctx.moveTo(x - 26, yy - f); ctx.quadraticCurveTo(x - 10, yy - 12, x, yy); ctx.quadraticCurveTo(x + 10, yy - 12, x + 26, yy - f); ctx.stroke(); } };
   k.lotus = (x, y, s = 1) => { fillE(x, y + 8 * s, 34 * s, 10 * s, '#5f8f5a'); [-0.6, 0, 0.6].forEach((a) => { ctx.save(); ctx.translate(x, y); ctx.rotate(a); fillE(0, -14 * s, 10 * s, 22 * s, '#f2a7bd'); ctx.restore(); }); };
 
   // ---------- characters (all face right; use k.with({flip:true, cx}) to face left) ----------
@@ -264,7 +283,6 @@ async function main() {
     vignette((script.style && script.style.vignette) || 0.45, capY);
     captions(t, timing.chunks, capY);
     const fin = timing.duration - t; if (fin < 0.5) { ctx.fillStyle = `rgba(20,10,4,${(1 - fin / 0.5) * 0.9})`; ctx.fillRect(0, 0, W, H); }
-    if (t < 0.25) { ctx.fillStyle = `rgba(20,10,4,${(1 - t / 0.25) * 0.6})`; ctx.fillRect(0, 0, W, H); }
   };
   window.seek(0);
   window.__ready = true;
