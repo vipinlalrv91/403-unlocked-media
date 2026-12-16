@@ -1,0 +1,84 @@
+{
+ "title": "Kali vs Parrot",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Kali or Parrot, ഏതാണ് *നല്ലത്*?",
+   "step": "Kali or Parrot?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "രണ്ടും Debian അടിസ്ഥാനമാക്കിയ, security പഠിക്കാനുള്ള *Linux* ആണ്.",
+   "step": "Both Debian Linux",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Kali: professionals-ന്റെ *testing* tools നിറഞ്ഞ distro.",
+   "step": "Kali: pro toolkit",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Parrot: ഭാരം കുറവ്, privacy, ദിവസ ഉപയോഗത്തിന് Home *edition*.",
+   "step": "Parrot: light + Home",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Beginners, സ്വന്തം PC-യിലെ virtual machine-ൽ *തുടങ്ങൂ*, home lab-ലോ CTF-ലോ practice ചെയ്യൂ.",
+   "step": "Start in a VM",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അനുവാദമില്ലാതെ മറ്റൊരാളുടെ system test ചെയ്താൽ IT Act പ്രകാരം *കുറ്റം*!",
+   "step": "Permission only",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Cyber security പഠിക്കുന്നവർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kali (OffSec) and Parrot both Debian-based security distros; Parrot lighter/privacy, Home edition; unauthorised access crime under IT Act s.43/66",
+   "url": "https://www.kali.org/docs/ ; https://parrotsec.org/docs/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "നല്ലത്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "testing",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "കുറ്റം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

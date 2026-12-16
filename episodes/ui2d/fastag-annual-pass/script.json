@@ -1,0 +1,84 @@
+{
+ "title": "FASTag Annual Pass",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Toll-ന് ഒരു വർഷത്തെ *pass*!",
+   "step": "1-year pass",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "FASTag Annual Pass: ഒരു വർഷം, അല്ലെങ്കിൽ ഇരുനൂറ് toll *crossing*, ഏതാണോ ആദ്യം.",
+   "step": "1 year / 200 trips",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇപ്പോഴത്തെ വില മൂവായിരത്തി എഴുപത്തിയഞ്ച് രൂപ, വാങ്ങും മുമ്പ് *check* ചെയ്യൂ.",
+   "step": "₹3,075 now",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Private car, jeep, van-ന് മാത്രം, National Highway toll plaza-കളിൽ *മാത്രം*.",
+   "step": "NH plazas only",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "State road toll-ന് സാധാരണ പോലെ *പണം* പോകും.",
+   "step": "State tolls: pay",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Rajmargyatra app-ലോ NHAI site-ലോ *activate* ചെയ്യാം, പുതിയ tag വേണ്ട.",
+   "step": "Rajmargyatra app",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Car ഉള്ള കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Annual Pass ₹3,075 from 1 Apr 2026, 1 year or 200 crossings, private non-commercial cars/jeeps/vans, NH/NE plazas only, Rajmargyatra/NHAI",
+   "url": "https://www.autocarindia.com/fastag/annual-pass"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "pass",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "crossing",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മാത്രം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

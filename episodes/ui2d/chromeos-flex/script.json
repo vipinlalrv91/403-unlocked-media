@@ -1,0 +1,84 @@
+{
+ "title": "ChromeOS Flex",
+ "language": "ml",
+ "label": "OS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പഴയ laptop *slow* ആണോ?",
+   "step": "Old laptop slow?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Google-ന്റെ ChromeOS Flex, free ആയി *install* ചെയ്യാം.",
+   "step": "ChromeOS Flex, free",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വേണ്ടത്: 4 GB RAM, 16 GB storage, 8 GB-ന്റെ ഒരു *USB*.",
+   "step": "4GB RAM · 8GB USB",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "USB-ൽ installer ഉണ്ടാക്കി, ആദ്യം *Try* it first നോക്കൂ, ഒന്നും മായില്ല.",
+   "step": "Try it first",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Install ചെയ്താൽ disk മുഴുവൻ *മായ്ക്കും*, files backup ചെയ്യൂ.",
+   "step": "Install = erase",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ model certified list-ൽ ഉണ്ടോ എന്ന് *നോക്കൂ*.",
+   "step": "Check certified",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "പഴയ laptop ഉള്ളവർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "ChromeOS Flex free; min x86-64, 4GB RAM, 16GB storage, 8GB USB; Try it first; install erases disk; certified models list",
+   "url": "https://support.google.com/chromeosflex/answer/11552352"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "slow",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "USB",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "മായ്ക്കും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

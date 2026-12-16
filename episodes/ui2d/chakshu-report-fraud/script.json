@@ -1,0 +1,84 @@
+{
+ "title": "Report fraud on Chakshu",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Fraud call വന്നോ? *Report* ചെയ്യൂ!",
+   "step": "Report it",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Sanchar Saathi-യിലെ Chakshu-ൽ fraud call, SMS, WhatsApp *report* ചെയ്യാം.",
+   "step": "Chakshu",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Site-ൽ Citizen Centric Services, പിന്നെ *Chakshu* തിരഞ്ഞെടുക്കൂ.",
+   "step": "Open Chakshu",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഏത് വഴി വന്നു, ഏത് number, എന്ത് പറഞ്ഞു എന്ന് *കൊടുക്കൂ*.",
+   "step": "Fill details",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "നിങ്ങളുടെ number OTP വെച്ച് verify ചെയ്ത് *submit* ചെയ്യൂ.",
+   "step": "OTP + submit",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പണം പോയെങ്കിൽ Chakshu അല്ല, ഉടനെ one nine three zero *വിളിക്കൂ*.",
+   "step": "Money lost? 1930",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "എല്ലാവർക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Chakshu on sancharsaathi.gov.in for suspected fraud calls/SMS/WhatsApp; not for completed fraud -> 1930/cybercrime.gov.in",
+   "url": "https://sancharsaathi.gov.in/sfc/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Report",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "Chakshu",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "വിളിക്കൂ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

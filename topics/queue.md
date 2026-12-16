@@ -98,18 +98,18 @@
 - [x] ai-voice-clone-scam | posted 14 Dec | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
 - [ ] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
 - [x] linux-terminal-basics | Linux: 5 terminal commands every beginner should know (ls, cd, pwd, sudo apt update, man) + never paste commands you don't understand | verify Ubuntu docs
-- [ ] fastag-annual-pass | Vehicle: FASTag Annual Pass, ₹3,075 (from 1 Apr 2026), 200 toll crossings or 1 year, private non-commercial vehicles, NH/NE plazas only (state roads still charge), activate on Rajmargyatra app / NHAI site, no new tag needed | verified 13 Dec: NHAI press release 15 Mar 2026, NHAI FAQ, Business Today; re-check price before posting
+- [x] fastag-annual-pass | Vehicle: FASTag Annual Pass, ₹3,075 (from 1 Apr 2026), 200 toll crossings or 1 year, private non-commercial vehicles, NH/NE plazas only (state roads still charge), activate on Rajmargyatra app / NHAI site, no new tag needed | verified 13 Dec: NHAI press release 15 Mar 2026, NHAI FAQ, Business Today; re-check price before posting
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
 - [ ] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
-- [ ] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
+- [x] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
 - [ ] cashless-accident-treatment | Vehicle/Safety: any road-accident victim gets cashless treatment up to ₹1.5 lakh for 7 days at designated hospitals (scheme notified 5 May 2025, MV Act s.162) | verified 13 Dec: Lok Sabha answer Aug 2025, PTI/ThePrint; non-designated hospital = stabilisation only
 - [x] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
-- [ ] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
+- [x] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
 - [ ] good-samaritan-law | Vehicle/Safety: helping an accident victim? you are protected (Good Samaritan, MV Act s.134A), no questioning/detention, need not give name | verify morth.gov.in / MV Amendment Act 2019 before writing
 - [ ] phone-link-pc | PC/Hidden: use your Android phone's messages, calls and photos from your PC (Phone Link) | verify support.microsoft.com Phone Link
 - [ ] windows-file-extensions | Windows/Safety: show file extensions to spot fake 'photo.jpg.exe' files | verify support.microsoft.com
-- [ ] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [x] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] mparivahan-vehicle-check | Vehicle: before buying a used bike/car, check RC status, insurance and fitness validity in mParivahan / Parivahan 'Know your vehicle details' | verify parivahan.gov.in; show only a demo number, never a real person's plate
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
 - [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
