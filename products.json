@@ -449,9 +449,11 @@
    "Small 180mm sweep; personal fan",
    "Wall mounting needs drilling"
   ],
-  "pick": false,
+  "pick": true,
   "note": "Works as table or wall fan. ശ്രദ്ധിക്കൂ: Small 180mm sweep; personal fan.",
-  "review": "V-Guard-ന്റെ Table & Wall Fan. പ്രധാന ഗുണങ്ങൾ: Works as table or wall fan, Copper motor with thermal overload protection. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Small 180mm sweep; personal fan."
+  "review": "V-Guard-ന്റെ Table & Wall Fan. പ്രധാന ഗുണങ്ങൾ: Works as table or wall fan, Copper motor with thermal overload protection. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Small 180mm sweep; personal fan.",
+  "reel": true,
+  "added": "2026-12-16"
  },
  {
   "n": 20,
@@ -495,9 +497,11 @@
    "Dry vacuuming only, not for water",
    "Corded; range limited by cable"
   ],
-  "pick": false,
+  "pick": true,
   "note": "800W motor with 6.5 kPa suction. ശ്രദ്ധിക്കൂ: Dry vacuuming only, not for water.",
-  "review": "AGARO-ന്റെ Handheld Vacuum. പ്രധാന ഗുണങ്ങൾ: 800W motor with 6.5 kPa suction, Crevice nozzle for tight corners. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Dry vacuuming only, not for water."
+  "review": "AGARO-ന്റെ Handheld Vacuum. പ്രധാന ഗുണങ്ങൾ: 800W motor with 6.5 kPa suction, Crevice nozzle for tight corners. വാങ്ങുന്നതിന് മുൻപ് ശ്രദ്ധിക്കൂ: Dry vacuuming only, not for water.",
+  "reel": true,
+  "added": "2026-12-16"
  },
  {
   "n": 22,
