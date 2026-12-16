@@ -71,7 +71,7 @@ DETAIL (owner, 19 Nov 2026): tell each part in MORE detail: 4-5 story scenes per
 - [x] 58 വിഭീഷണ പട്ടാഭിഷേകം; സീതയുമായി ഒത്തുചേരൽ
 - [x] 59 പുഷ്പക വിമാനത്തിൽ മടക്കയാത്ര: വഴിയിലെ ഓർമ്മകൾ
 - [x] 60 ഭരതനുമായുള്ള കണ്ടുമുട്ടൽ: അയോധ്യയിൽ ദീപങ്ങൾ
-- [ ] 61 ശ്രീരാമ പട്ടാഭിഷേകം: രാമരാജ്യം (series finale)
+- [x] 61 ശ്രീരാമ പട്ടാഭിഷേകം: രാമരാജ്യം (series finale)
 
 
 ## RAMAYANAM voice (owner, 19 Nov 2026), overrides the all-channel voice for Ramayanam only
