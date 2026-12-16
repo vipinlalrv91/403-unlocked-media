@@ -1,0 +1,106 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-62",
+ "series": {
+  "day": 62,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: Red flag!",
+ "thumb_text": [
+  "complain",
+  "to SEBI"
+ ],
+ "title": "Broker പ്രശ്നം തീർക്കുന്നില്ലേ? SEBI SCORES 📝 | Day 62 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 62! Broker, mutual fund, company പോലുള്ള SEBI-registered entity-യോട് പരാതി ഉണ്ടെങ്കിൽ: 1) ആദ്യം ആ entity-യോട് തന്നെ എഴുതി പരാതിപ്പെടൂ (email / grievance cell). 2) പരിഹാരം കിട്ടിയില്ലെങ്കിൽ SEBI-യുടെ SCORES portal-ൽ (scores.sebi.gov.in) complaint കൊടുക്കൂ; SCORES 2.0-ൽ entity 21 calendar days-നുള്ളിൽ മറുപടി നൽകണം. 3) അതിലും തൃപ്തിയില്ലെങ്കിൽ review ചോദിക്കാം, പിന്നെ SMART ODR (online conciliation / arbitration). ശ്രദ്ധിക്കൂ: SMART ODR-ൽ ഫയൽ ചെയ്ത അതേ പരാതി പിന്നെ SCORES-ൽ കൊടുക്കാൻ പറ്റില്ല. Screenshots, contract notes, emails എല്ലാം സൂക്ഷിക്കൂ.\n\nHave a complaint against a SEBI-registered entity such as a broker? First complain to the entity in writing. If it isn't resolved, file on SEBI's SCORES portal (scores.sebi.gov.in); under SCORES 2.0 the entity must respond within 21 calendar days. If still unhappy, ask for a review or use SMART ODR (online conciliation, then arbitration). Note: a dispute filed on SMART ODR can't later be filed on SCORES. Keep all screenshots, contract notes and emails.\n\nSource: SEBI SCORES FAQs (scores.sebi.gov.in), SEBI investor education (investor.sebi.gov.in), SEBI circular on SCORES 2.0.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #sebi #scores #investorcomplaint #stockmarketmalayalam #investorawareness #thestoicbull",
+ "tags": [
+  "sebi scores complaint malayalam",
+  "how to complain against broker",
+  "smart odr",
+  "investor grievance india",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://scores.sebi.gov.in/faqs",
+  "https://investor.sebi.gov.in/sebi_scores.html"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "SEBI-യോട് *പരാതി*",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, റെഡ് ഫ്ലാഗ്! ഡേ അറുപത്തിരണ്ട്. ബ്രോക്കർ പ്രശ്നം തീർക്കുന്നില്ലേ? സെബിയോട് പരാതിപ്പെടാം.",
+   "card": {
+    "type": "title",
+    "text": "SEBI SCORES",
+    "sub": "How to complain"
+   }
+  },
+  {
+   "tag": "step 1",
+   "text": "ആദ്യം *broker*-നോട്",
+   "say": "സ്റ്റെപ്പ് ഒന്ന്. ആദ്യം ബ്രോക്കറോടോ കമ്പനിയോടോ തന്നെ എഴുതി പരാതിപ്പെടൂ.",
+   "card": {
+    "type": "big",
+    "value": "STEP 1",
+    "label": "Entity-യോട് എഴുതി പരാതി"
+   }
+  },
+  {
+   "tag": "step 2",
+   "text": "*SCORES* portal",
+   "say": "സ്റ്റെപ്പ് രണ്ട്. പരിഹാരം കിട്ടിയില്ലെങ്കിൽ, സെബിയുടെ സ്കോർസ് പോർട്ടലിൽ പരാതി കൊടുക്കൂ.",
+   "card": {
+    "type": "big",
+    "value": "STEP 2",
+    "label": "scores.sebi.gov.in"
+   }
+  },
+  {
+   "tag": "timeline",
+   "text": "*21* ദിവസം",
+   "say": "സ്കോർസ് ടു പോയിന്റ് ഓ പ്രകാരം, ഇരുപത്തിയൊന്ന് ദിവസത്തിനുള്ളിൽ അവർ മറുപടി നൽകണം. തൃപ്തിയില്ലെങ്കിൽ റിവ്യൂ, പിന്നെ ഓൺലൈൻ ഡിസ്പ്യൂട്ട് റെസല്യൂഷൻ.",
+   "card": {
+    "type": "steps",
+    "text": "AFTER FILING",
+    "items": [
+     "21 days: reply",
+     "Review ചോദിക്കാം",
+     "SMART ODR"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*തെളിവ്* സൂക്ഷിക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. സ്ക്രീൻഷോട്ട്, കോൺട്രാക്ട് നോട്ട്, ഇമെയിൽ, എല്ലാം സൂക്ഷിച്ചു വെക്കൂ. തെളിവാണ് നിങ്ങളുടെ ശക്തി.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "Screenshots",
+     "Contract notes",
+     "Emails"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ആദ്യം പരാതിപ്പെടേണ്ടത് ആരോട്? എ, ബ്രോക്കറോട്. ബി, നേരെ കോടതിയിൽ. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "ആദ്യം പരാതി ആരോട്?",
+    "options": [
+     "Broker / entity",
+     "നേരെ കോടതി"
+    ]
+   }
+  }
+ ]
+}

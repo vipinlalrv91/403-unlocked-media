@@ -1,0 +1,110 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-63",
+ "series": {
+  "day": 63,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "A: Broker / entity",
+ "thumb_text": [
+  "your first",
+  "plan"
+ ],
+ "title": "Invest ചെയ്യും മുമ്പ് ഈ 3 കാര്യം എഴുതൂ ✍️ | Day 63 #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 63! ആദ്യമായി invest ചെയ്യുന്നതിന് മുമ്പ് ഒരു ചെറിയ plan എഴുതൂ: 1) ലക്ഷ്യം (Goal): എന്തിന് വേണ്ടി, എത്ര തുക. 2) കാലാവധി (Horizon): എത്ര വർഷം കഴിഞ്ഞ് പണം വേണം; ചെറിയ കാലത്തേക്ക് വേണ്ട പണം stock market-ൽ ഇടുന്നത് risk ആണ്. 3) Risk: വില താഴേക്ക് പോയാൽ നിങ്ങൾക്ക് എത്ര സഹിക്കാം. ഇതിന് മുമ്പ്: emergency fund, ആവശ്യത്തിന് insurance, ഉയർന്ന പലിശയുള്ള കടം തീർക്കൽ. Plan ഒരു പേപ്പറിൽ എഴുതി, വർഷത്തിൽ ഒരിക്കൽ നോക്കൂ.\n\nBefore your first investment, write a simple plan: goal (what for and how much), horizon (when you need the money; money needed soon shouldn't be in stocks), and risk (how big a fall you can stomach). Before that: an emergency fund, adequate insurance, and clearing high-interest debt. Write it down and review it once a year.\n\nSource: SEBI investor education (investor.sebi.gov.in), NISM financial education material.\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #investingplan #financialplanning #stockmarketmalayalam #investorawareness #thestoicbull",
+ "tags": [
+  "first investment plan malayalam",
+  "goal horizon risk",
+  "financial planning malayalam",
+  "beginner investing",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "ആദ്യ *plan*",
+   "say": "ഇന്നലത്തെ ഉത്തരം, എ, ബ്രോക്കറോട്! ഡേ അറുപത്തിമൂന്ന്. ഇൻവെസ്റ്റ് ചെയ്യും മുമ്പ് ഈ മൂന്ന് കാര്യം എഴുതൂ.",
+   "card": {
+    "type": "title",
+    "text": "YOUR FIRST PLAN",
+    "sub": "Goal · Horizon · Risk"
+   }
+  },
+  {
+   "tag": "goal",
+   "text": "*Goal*: ലക്ഷ്യം",
+   "say": "ഒന്ന്, ഗോൾ. എന്തിന് വേണ്ടി, എത്ര തുക വേണം?",
+   "card": {
+    "type": "big",
+    "value": "GOAL",
+    "label": "എന്തിന്, എത്ര?"
+   }
+  },
+  {
+   "tag": "horizon",
+   "text": "*Horizon*: കാലാവധി",
+   "say": "രണ്ട്, ഹൊറൈസൺ. എത്ര വർഷം കഴിഞ്ഞ് പണം വേണം? പെട്ടെന്ന് വേണ്ട പണം സ്റ്റോക്കിൽ ഇടരുത്.",
+   "card": {
+    "type": "big",
+    "value": "HORIZON",
+    "label": "എത്ര വർഷം?"
+   }
+  },
+  {
+   "tag": "risk",
+   "text": "*Risk*: എത്ര സഹിക്കാം",
+   "say": "മൂന്ന്, റിസ്ക്. വില താഴേക്ക് പോയാൽ നിങ്ങൾക്ക് എത്ര സഹിക്കാം?",
+   "card": {
+    "type": "compare",
+    "text": "Before vs After",
+    "lt": "First",
+    "left": [
+     "Emergency fund",
+     "Insurance"
+    ],
+    "rt": "Then",
+    "right": [
+     "Goal plan",
+     "Invest"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*എഴുതി* വെക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. ഈ പ്ലാൻ ഒരു പേപ്പറിൽ എഴുതി, വർഷത്തിൽ ഒരിക്കൽ നോക്കൂ. ഇമോഷൻ വരുമ്പോൾ പ്ലാൻ നോക്കൂ.",
+   "card": {
+    "type": "steps",
+    "text": "STOIC TIP",
+    "items": [
+     "പേപ്പറിൽ എഴുതൂ",
+     "വർഷത്തിൽ ഒരിക്കൽ നോക്കൂ",
+     "Plan പാലിക്കൂ"
+    ]
+   }
+  },
+  {
+   "tag": "quiz",
+   "text": "ഇന്നത്തെ *ക്വിസ്*!",
+   "say": "ക്വിസ്! ആറ് മാസത്തിനുള്ളിൽ വേണ്ട പണം സ്റ്റോക്കിൽ ഇടണോ? എ, വേണം. ബി, വേണ്ട. കമന്റ് ചെയ്യൂ! ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "quiz",
+    "question": "6 മാസത്തിൽ വേണ്ട പണം stock-ൽ?",
+    "options": [
+     "വേണം",
+     "വേണ്ട"
+    ]
+   }
+  }
+ ]
+}
