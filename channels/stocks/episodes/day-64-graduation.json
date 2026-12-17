@@ -1,0 +1,111 @@
+{
+ "style": "explainer",
+ "theme": "stocks",
+ "brand": "THE STOIC BULL",
+ "handle": "@THESTOICBULL",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "disclaimer": "Educational only · Not investment advice",
+ "slug": "stocks-day-64",
+ "series": {
+  "day": 64,
+  "total": 64,
+  "name": "ZERO TO HERO"
+ },
+ "quiz_answer": "B: വേണ്ട",
+ "thumb_text": [
+  "day 64",
+  "graduation"
+ ],
+ "title": "64 ദിവസം, Zero to Hero 🎓 | Day 64 Graduation #shorts",
+ "caption": "The Stoic Bull | Stock Market Zero to Hero, Day 64, Graduation! 64 ദിവസം കൊണ്ട് നമ്മൾ പഠിച്ചത്: share, stock exchange, demat account തുടങ്ങിയ അടിസ്ഥാനങ്ങൾ; index, IPO, mutual fund; risk, diversification, long term; scams തിരിച്ചറിയാൻ, SEBI SCORES-ൽ പരാതി നൽകാൻ; ആദ്യത്തെ investing plan. ഇനി: SEBI investor website-ൽ പഠനം തുടരൂ, ചെറുതായി plan അനുസരിച്ച് തുടങ്ങൂ, guaranteed return വാഗ്ദാനങ്ങൾ ഒഴിവാക്കൂ.\n\nIn 64 days we covered the basics (shares, exchanges, demat), indices, IPOs and mutual funds, risk and diversification, spotting scams, complaining on SEBI SCORES, and a first investing plan. Next: keep learning from SEBI's investor education site, start small with a written plan, and stay away from 'guaranteed return' offers.\n\nSource: SEBI investor education (investor.sebi.gov.in).\n\n⚠️ Educational content only. Not investment advice. We are not SEBI-registered advisers.",
+ "hashtags": "#shorts #stockmarketmalayalam #investorawareness #financialliteracy #thestoicbull",
+ "tags": [
+  "stock market malayalam",
+  "stock market basics malayalam",
+  "zero to hero",
+  "investor awareness",
+  "the stoic bull"
+ ],
+ "sources": [
+  "https://investor.sebi.gov.in/"
+ ],
+ "scenes": [
+  {
+   "tag": "hook",
+   "text": "Day 64: *Graduation*",
+   "say": "ഇന്നലത്തെ ഉത്തരം, ബി, വേണ്ട! ഡേ അറുപത്തിനാല്. ഇന്ന് നമ്മുടെ ഗ്രാജുവേഷൻ!",
+   "card": {
+    "type": "title",
+    "text": "GRADUATION",
+    "sub": "Zero to Hero · 64 days"
+   }
+  },
+  {
+   "tag": "basics",
+   "text": "നമ്മൾ *പഠിച്ചത്*",
+   "say": "അറുപത്തിനാല് ദിവസം. ഷെയർ, എക്സ്ചേഞ്ച്, ഡീമാറ്റ്, ഇൻഡക്സ്, മ്യൂച്വൽ ഫണ്ട്. എല്ലാം അടിസ്ഥാനത്തിൽ നിന്ന്.",
+   "card": {
+    "type": "steps",
+    "text": "WE LEARNED",
+    "items": [
+     "Share, Exchange, Demat",
+     "Index, IPO, Mutual fund",
+     "Risk, Diversification"
+    ]
+   }
+  },
+  {
+   "tag": "safety",
+   "text": "*Safe* ആയിരിക്കാൻ",
+   "say": "സ്കാം എങ്ങനെ തിരിച്ചറിയാം, സെബി സ്കോർസിൽ എങ്ങനെ പരാതി നൽകാം, അതും പഠിച്ചു.",
+   "card": {
+    "type": "compare",
+    "text": "Safe vs Scam",
+    "lt": "Safe",
+    "left": [
+     "SEBI registered",
+     "Written plan"
+    ],
+    "rt": "Scam",
+    "right": [
+     "Guaranteed return",
+     "Tips on WhatsApp"
+    ]
+   }
+  },
+  {
+   "tag": "next",
+   "text": "ഇനി *എന്ത്*?",
+   "say": "ഇനി എന്ത്? സെബിയുടെ ഇൻവെസ്റ്റർ വെബ്സൈറ്റിൽ പഠനം തുടരൂ. എഴുതിയ പ്ലാനോടെ ചെറുതായി തുടങ്ങൂ.",
+   "card": {
+    "type": "steps",
+    "text": "WHAT NEXT",
+    "items": [
+     "പഠനം തുടരൂ",
+     "Plan എഴുതൂ",
+     "ചെറുതായി തുടങ്ങൂ"
+    ]
+   }
+  },
+  {
+   "tag": "stoic tip",
+   "text": "*Stoic* ആയിരിക്കൂ",
+   "say": "സ്റ്റോയിക് ടിപ്പ്. മാർക്കറ്റ് കയറും, ഇറങ്ങും. ക്ഷമയും പ്ലാനും ആണ് നിങ്ങളുടെ ശക്തി.",
+   "card": {
+    "type": "big",
+    "value": "PATIENCE",
+    "label": "ക്ഷമ + plan"
+   }
+  },
+  {
+   "tag": "thanks",
+   "text": "*നന്ദി*!",
+   "say": "കൂടെ ഉണ്ടായതിന് നന്ദി! ഈ വീഡിയോ ഒരു കൂട്ടുകാരന് ഷെയർ ചെയ്യൂ. ദ സ്റ്റോയിക് ബുൾ ഫോളോ ചെയ്യൂ!",
+   "card": {
+    "type": "title",
+    "text": "THANK YOU",
+    "sub": "Share with a friend"
+   }
+  }
+ ]
+}

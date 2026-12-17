@@ -66,4 +66,4 @@ Each episode ends with a quiz; the next episode's hook shows yesterday's answer.
 - [x] 61 How to spot stock market scams (SEBI warnings, guaranteed-return frauds)
 - [x] 62 SCORES: how to complain to SEBI
 - [x] 63 Your first investing plan checklist (goal, horizon, risk)
-- [ ] 64 Graduation: recap of the journey + what's next
+- [x] 64 Graduation: recap of the journey + what's next
