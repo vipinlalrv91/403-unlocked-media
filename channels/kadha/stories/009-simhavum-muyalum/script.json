@@ -1,0 +1,110 @@
+{
+ "title": "സിംഹവും മുയലും",
+ "label": "സിംഹവും മുയലും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു വലിയ കാട്ടിൽ ഭാസുരകൻ എന്ന് പേരുള്ള ഒരു അഹങ്കാരി സിംഹം ഉണ്ടായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അവൻ ദിവസവും ഒരുപാട് മൃഗങ്ങളെ വേട്ടയാടി. കാട്ടിലെ എല്ലാവർക്കും പേടിയായി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മൃഗങ്ങൾ സിംഹത്തോട് പറഞ്ഞു: ദിവസവും ഞങ്ങളിൽ ഒരാൾ അങ്ങയുടെ അടുത്ത് വരാം. ബാക്കി എല്ലാവരെയും വെറുതെ വിടണം.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഒരു ദിവസം ഒരു കുഞ്ഞ് മുയലിന്റെ ഊഴം വന്നു. മുയൽ പതുക്കെ, ഒരുപാട് വൈകിയാണ് ചെന്നത്.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "എന്താ ഇത്ര വൈകിയത്? എനിക്ക് നല്ല വിശപ്പുണ്ട്!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "രാജാവേ, വഴിയിൽ വേറൊരു സിംഹം എന്നെ തടഞ്ഞു. ഈ കാട്ടിലെ രാജാവ് അവനാണെന്ന് പറഞ്ഞു!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "എന്ത്? എന്നെക്കാൾ വലിയ രാജാവോ? എവിടെ അവൻ? കാണിച്ചു താ!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "മുയൽ സിംഹത്തെ ഒരു പഴയ കിണറിന്റെ അടുത്തേക്ക് കൊണ്ടുപോയി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അവൻ ഈ കിണറ്റിനുള്ളിൽ ഉണ്ട്, രാജാവേ! ഒന്ന് നോക്കൂ.",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "സിംഹം കിണറ്റിലേക്ക് നോക്കി. വെള്ളത്തിൽ സ്വന്തം രൂപം കണ്ട്, അത് വേറൊരു സിംഹമാണെന്ന് കരുതി അവൻ ഗർജ്ജിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "ദേഷ്യം വന്ന സിംഹം കിണറ്റിലേക്ക് ചാടി! പിന്നെ ഒരിക്കലും അവൻ കാട്ടിലെ മൃഗങ്ങളെ ഉപദ്രവിച്ചില്ല.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "ശക്തിയേക്കാൾ വലുതാണ് ബുദ്ധി. ആപത്തിൽ ശാന്തമായി ചിന്തിക്കൂ. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Panchatantra: the Lion and the clever Rabbit (public domain), retold in our own words",
+   "url": "https://en.wikipedia.org/wiki/Panchatantra"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b7",
+   "word": "എവിടെ",
+   "kind": "thump",
+   "db": -10
+  },
+  {
+   "beat": "b11",
+   "word": "ചാടി",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

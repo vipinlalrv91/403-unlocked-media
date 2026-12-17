@@ -12,7 +12,7 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [ ] 006 Uruvum Pravum (Ant and the Dove, Aesop) | help each other
 - [ ] 007 Chennayum Idayabalanum (Boy who cried wolf, Aesop) | always tell the truth
 - [x] 008 Kurangum Muthalayum (Monkey and the Crocodile, Panchatantra) | quick thinking, choose friends wisely
-- [ ] 009 Simhavum Muyalum (Lion and the clever Rabbit, Panchatantra) | brains beat strength
+- [x] 009 Simhavum Muyalum (Lion and the clever Rabbit, Panchatantra) | brains beat strength
 - [ ] 010 Aamayum Randu Arayannangalum (Talkative Tortoise, Panchatantra) | know when to stay quiet
 - [ ] 011 Kaakkayum Kurukkanum (Fox and the Crow, Aesop) | don't fall for flattery
 - [ ] 012 Uruvum Pulchaadiyum (Ant and the Grasshopper, Aesop) | work hard, plan ahead

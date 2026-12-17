@@ -196,6 +196,60 @@ function makeKit() {
     ctx.restore();
   };
 
+  k.lion = (x, y, s, o = {}) => { // (x,y) = ground under the sitting lion, faces right. o.roar = 0..1 wide roar
+    const t = o.t || 0, fur = '#e0a64a', mane = '#a8622a', light = '#f6d79b', m = o.mood || 'happy', bob = Math.sin(t * 1.8) * 4 * s;
+    ctx.save(); ctx.translate(x, y + bob); ctx.scale(s, s);
+    // tail with tuft
+    ctx.strokeStyle = shade(fur, -0.08); ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-70, -40); ctx.bezierCurveTo(-190, -30, -180, -170, -150 + Math.sin(t * 1.4) * 12, -190); ctx.stroke();
+    ball(-150 + Math.sin(t * 1.4) * 12, -195, 24, 30, mane);
+    // body, legs, paws
+    ball(-10, -120, 110, 120, fur); ball(20, -95, 58, 80, light);
+    ball(-70, -18, 58, 26, shade(fur, -0.05)); ball(60, -60, 26, 70, fur); ball(110, -60, 26, 70, fur);
+    ball(66, -8, 32, 18, light); ball(116, -8, 32, 18, light);
+    // head
+    const hx = 60, hy = -300;
+    for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2 + Math.sin(t * 0.8) * 0.03; ball(hx + Math.cos(a) * 118, hy + Math.sin(a) * 112, 52, 52, i % 2 ? mane : shade(mane, 0.08)); }
+    ball(hx, hy, 132, 124, mane);
+    ball(hx - 72, hy - 84, 26, 26, fur); ball(hx + 72, hy - 84, 26, 26, fur);
+    ball(hx, hy, 98, 94, fur);
+    ball(hx, hy + 42, 56, 40, light);
+    const bl = o.blink === undefined ? k.blink(t, x + 2) : o.blink;
+    eye(hx - 36, hy - 18, 17, o.look || 0, bl, m); eye(hx + 36, hy - 18, 17, o.look || 0, bl, m);
+    if (m !== 'happy' && m !== 'idea') { brow(hx - 36, hy - 18, 17, m, -1); brow(hx + 36, hy - 18, 17, m, 1); }
+    ctx.fillStyle = '#6b3a2a'; ctx.beginPath(); ctx.moveTo(hx - 18, hy + 18); ctx.lineTo(hx + 18, hy + 18); ctx.lineTo(hx, hy + 36); ctx.closePath(); ctx.fill();
+    const op = Math.max(o.mouth || 0, o.roar || 0);
+    if (o.roar > 0.1) { fillE(hx, hy + 66, 34, 30 * o.roar + 6, '#6b2a22'); ctx.fillStyle = '#fff'; [-14, 14].forEach((dx) => { ctx.beginPath(); ctx.moveTo(hx + dx - 7, hy + 46); ctx.lineTo(hx + dx, hy + 60); ctx.lineTo(hx + dx + 7, hy + 46); ctx.fill(); }); }
+    else mouth(hx, hy + 52, 44, op, m);
+    ctx.restore();
+  };
+  k.rabbit = (x, y, s, o = {}) => { // (x,y) = ground, faces right. o.hop = 0..1 lifts it
+    const t = o.t || 0, fur = '#e9e4dc', inner = '#f3b6c2', m = o.mood || 'happy', hop = (o.hop || 0) * 60;
+    ctx.save(); ctx.translate(x, y - hop + Math.sin(t * 2.4) * 3 * s); ctx.scale(s, s);
+    ball(-70, -60, 26, 26, '#ffffff');
+    ball(0, -80, 78, 82, fur); ball(18, -66, 42, 52, '#ffffff');
+    ball(-40, -10, 42, 20, shade(fur, -0.06)); ball(50, -12, 26, 16, '#ffffff');
+    const hx = 20, hy = -200, ew = Math.sin(t * 1.7) * 0.08;
+    [[-30, -0.18], [24, 0.16]].forEach(([dx, r]) => { ctx.save(); ctx.translate(hx + dx, hy - 50); ctx.rotate(r + ew + (m === 'scared' ? (dx < 0 ? -0.5 : 0.5) : 0)); ball(0, -80, 24, 84, fur); fillE(0, -78, 11, 62, inner); ctx.restore(); });
+    ball(hx, hy, 72, 66, fur);
+    const bl = o.blink === undefined ? k.blink(t, x + 3) : o.blink;
+    eye(hx - 26, hy - 6, 15, o.look || 0, bl, m); eye(hx + 26, hy - 6, 15, o.look || 0, bl, m);
+    if (m !== 'happy' && m !== 'idea') { brow(hx - 26, hy - 6, 15, m, -1); brow(hx + 26, hy - 6, 15, m, 1); }
+    fillE(hx, hy + 20, 9, 7, '#e07b8c');
+    mouth(hx, hy + 34, 30, o.mouth || 0, m);
+    fillE(hx - 46, hy + 22, 12, 8, 'rgba(230,120,130,0.35)'); fillE(hx + 46, hy + 22, 12, 8, 'rgba(230,120,130,0.35)');
+    ctx.restore();
+  };
+  k.well = (x, y, s, o = {}) => { // old stone well, (x,y) = ground centre. o.reflect(cx, cy) draws inside the water
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    ctx.fillStyle = vgrad(-200, 0, ['#a39785', '#7f7363']); ctx.beginPath(); ctx.ellipse(0, -200, 230, 60, 0, Math.PI, 0); ctx.lineTo(230, 0); ctx.ellipse(0, 0, 230, 60, 0, 0, Math.PI); ctx.closePath(); ctx.fill();
+    for (let r = 0; r < 4; r++) for (let i = 0; i < 6; i++) { const bx = -200 + i * 80 + (r % 2) * 40, by = -160 + r * 45; ctx.strokeStyle = 'rgba(70,60,50,0.35)'; ctx.lineWidth = 3; ctx.strokeRect(bx, by, 76, 40); }
+    fillE(0, -200, 230, 60, '#8e8270'); fillE(0, -200, 190, 46, '#3d5560');
+    if (o.reflect) { ctx.save(); ell(0, -200, 186, 43); ctx.clip(); ctx.globalAlpha = 0.75; o.reflect(0, -200); ctx.restore(); }
+    ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 3; ell(0, -196, 120, 22); ctx.stroke();
+    ctx.restore();
+  };
+  k.splash = (x, y, p, s = 1) => { if (p <= 0 || p >= 1) return; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i - 4.5) * 0.25, d = p * 220 * s; fillE(x + Math.cos(a) * d, y + Math.sin(a) * d + p * p * 260 * s, 14 * s * (1 - p), 18 * s * (1 - p), '#9fd0e0'); } };
+
   // ---------- cards ----------
   k.title = (s, sub, t, t0 = 0, y = 760) => {
     const a = prog(t, t0, t0 + 0.6);
