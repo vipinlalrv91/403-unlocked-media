@@ -1,0 +1,85 @@
+{
+ "title": "*#06# IMEI",
+ "language": "ml",
+ "label": "PHONE TRICK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "*#06# ഒന്ന് *dial* ചെയ്യൂ!",
+   "step": "Dial *#06#",
+   "scene": "",
+   "tts": "സ്റ്റാർ ഹാഷ് സീറോ സിക്സ് ഹാഷ് ഒന്ന് dial ചെയ്യൂ!"
+  },
+  {
+   "id": "b2",
+   "say": "Phone-ന്റെ *IMEI* number ഉടനെ കാണാം.",
+   "step": "Your IMEI",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "IMEI പതിനഞ്ച് അക്ക number ആണ്, ഓരോ phone-നും *വ്യത്യസ്തം*.",
+   "step": "15 digits, unique",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Dual SIM phone ആണെങ്കിൽ *രണ്ട്* IMEI ഉണ്ടാകും.",
+   "step": "Dual SIM = 2",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Phone നഷ്ടപ്പെട്ടാൽ complaint-നും block ചെയ്യാനും ഇത് *വേണം*.",
+   "step": "Lost phone",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Screenshot എടുത്ത്, phone-ന് പുറത്ത് എവിടെയെങ്കിലും *സൂക്ഷിക്കൂ*.",
+   "step": "Save it outside",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "*#06# shows the IMEI on any GSM phone; IMEI is 15 digits; dual-SIM phones have two IMEIs; needed to block a lost phone",
+   "url": "https://www.gsma.com/solutions-and-impact/industry-services/device-services/imei-database/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "dial",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "IMEI",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "രണ്ട്",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

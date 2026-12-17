@@ -1,0 +1,88 @@
+{
+ "title": "Cashless accident care",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Accident: പണമില്ലെങ്കിലും *ചികിത്സ*!",
+   "step": "Cashless care",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Motor vehicle accident-ൽ പെട്ട ആർക്കും ഒന്നര ലക്ഷം രൂപ വരെ cashless *ചികിത്സ*.",
+   "step": "Up to ₹1.5 lakh",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Accident നടന്ന ദിവസം മുതൽ ഏഴ് ദിവസം *വരെ*.",
+   "step": "7 days",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Designated hospital-കളിൽ ആണ് ഇത്; മറ്റ് hospital-ൽ stabilisation *മാത്രം*.",
+   "step": "Designated hospitals",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "2025 മെയ് മുതൽ രാജ്യം *മുഴുവൻ* ഈ scheme ഉണ്ട്.",
+   "step": "All India, May 2025",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Rules മാറാം, ഇപ്പോഴത്തെ details official site-ൽ *check* ചെയ്യൂ.",
+   "step": "Check current rules",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Cashless Treatment of Road Accident Victims Scheme, 2025: notified S.O. 2015(E) 5 May 2025; up to ₹1.5 lakh per victim, max 7 days from accident, designated hospitals; other hospitals stabilisation only",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/2985655/1/AS243_LocbDY.pdf"
+  },
+  {
+   "claim": "News: scheme notified nationwide",
+   "url": "https://theprint.in/economy/govt-notifies-cashless-treatment-scheme-for-road-accident-victims-nationwide/2616815"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ചികിത്സ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "വരെ",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "മാത്രം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

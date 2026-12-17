@@ -93,7 +93,7 @@
 - [x] digital-dl-rc | posted 14 Dec | Vehicle: DL + RC in DigiLocker / mParivahan are accepted as valid (MoRTH advisory 8 Aug 2018, Motor Vehicles Act/IT Act); a photo/scan is NOT enough, must be fetched in the app | verified 13 Dec: morth.gov.in advisory, Business Standard/Scroll; say enforcement can vary, carry the card as backup
 - [x] perplexity-free-search | posted 14 Dec | AI: Perplexity, an AI search that shows its sources | verify free plan + India (Airtel offer status) on official pages
 - [x] try-linux-live-usb | posted 14 Dec | Linux: try Linux without installing (live USB), nothing changes on your PC until you install | verify ubuntu.com 'try Ubuntu' tutorial
-- [ ] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
+- [x] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
 - [x] fake-echallan-scam | Vehicle/Safety: fake traffic e-challan SMS/WhatsApp links + APKs; check only on echallan.parivahan.gov.in (Check Challan Status, vehicle/challan number); police don't send payment links | verified 13 Dec: Sanchar Saathi fake-challan advisory PDF, Onmanorama (Kerala MVD warning), Business Today
 - [x] ai-voice-clone-scam | posted 14 Dec | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
 - [ ] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
@@ -102,7 +102,7 @@
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
 - [ ] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
 - [x] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
-- [ ] cashless-accident-treatment | Vehicle/Safety: any road-accident victim gets cashless treatment up to ₹1.5 lakh for 7 days at designated hospitals (scheme notified 5 May 2025, MV Act s.162) | verified 13 Dec: Lok Sabha answer Aug 2025, PTI/ThePrint; non-designated hospital = stabilisation only
+- [x] cashless-accident-treatment | Vehicle/Safety: any road-accident victim gets cashless treatment up to ₹1.5 lakh for 7 days at designated hospitals (scheme notified 5 May 2025, MV Act s.162) | verified 13 Dec: Lok Sabha answer Aug 2025, PTI/ThePrint; non-designated hospital = stabilisation only
 - [x] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
 - [x] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
@@ -116,7 +116,7 @@
 - [ ] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] dl-renewal-online | Vehicle: renew driving licence online on Sarathi (parivahan.gov.in), what needs RTO visit | verify sarathi.parivahan.gov.in; rules differ by state, say so
 - [ ] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
-- [ ] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
+- [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
 - [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
@@ -127,7 +127,7 @@
 # below, in order). Explain with simple analogies (UI cards/diagrams), generic screens only (no ISP/router brand logos or menus).
 # Never show attack steps, "hack Wi-Fi", firewall/VPN bypass, or "free VPN to watch blocked sites". Verify on official/standards
 # sources (MDN, Cloudflare Learning Center, Microsoft/Android help, IETF/RFC, CERT-In, TRAI/DoT) and name them in the caption.
-- [ ] net-http-vs-https | Network: HTTP vs HTTPS: what the padlock means, why "Not secure" matters | verify MDN + Cloudflare Learning (what is HTTPS)
+- [x] net-http-vs-https | Network: HTTP vs HTTPS: what the padlock means, why "Not secure" matters | verify MDN + Cloudflare Learning (what is HTTPS)
 - [ ] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
 - [ ] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
 - [ ] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help

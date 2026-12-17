@@ -1,0 +1,88 @@
+{
+ "title": "HTTP vs HTTPS",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "URL-ലെ ഈ *padlock* എന്താണ്?",
+   "step": "The padlock",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "HTTP-യിൽ നിങ്ങൾ type ചെയ്യുന്നത് തുറന്ന *postcard* പോലെ പോകും.",
+   "step": "HTTP = postcard",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "HTTPS-ൽ data *lock* ചെയ്ത കവറിൽ, encrypted ആയി പോകും.",
+   "step": "HTTPS = sealed",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Password, OTP, card number HTTP site-ൽ ഒരിക്കലും *type* ചെയ്യരുത്.",
+   "step": "Never on HTTP",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ padlock ഉണ്ടെന്ന് വെച്ച് site *സത്യം* ആകണമെന്നില്ല, fake site-നും HTTPS കിട്ടും.",
+   "step": "Padlock ≠ trusted",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Padlock-ഉം ശരിയായ website *പേരും* നോക്കൂ.",
+   "step": "Check the name",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "HTTPS encrypts traffic with TLS; padlock = encrypted connection, not that the site is honest; phishing sites can use HTTPS",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS"
+  },
+  {
+   "claim": "What is HTTPS",
+   "url": "https://www.cloudflare.com/learning/ssl/what-is-https/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "padlock",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "lock",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "സത്യം",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

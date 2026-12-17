@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-17T10:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-17_net-http-vs-https.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-17_net-http-vs-https_thumb.jpg",
+ "title": "URL-ലെ 🔒 padlock എന്താണ്? HTTP vs HTTPS #shorts",
+ "description": "URL-ലെ padlock എന്താണ്? 🔒\n\n📮 HTTP: നിങ്ങൾ type ചെയ്യുന്നത് തുറന്ന postcard പോലെ പോകും.\n✉️ HTTPS: data encrypted (TLS) ആയി, lock ചെയ്ത കവറിൽ പോകും.\n🚫 Password, OTP, card number HTTP site-ൽ ഒരിക്കലും type ചെയ്യരുത്.\n⚠️ Padlock ഉണ്ടെന്ന് വെച്ച് site സത്യം ആകണമെന്നില്ല; fake site-നും HTTPS കിട്ടും. Website-ന്റെ പേരും നോക്കൂ.\n\nThe padlock means the connection is encrypted (HTTPS/TLS), not that the site is honest: phishing sites can use HTTPS too. Never type passwords, OTPs or card numbers on plain HTTP pages, and always check the site name.\n\nSources: MDN Web Docs (HTTPS), Cloudflare Learning Center (What is HTTPS).\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #https #cybersecurity #techmalayalam #onlinesafety #403unlocked",
+ "caption": "URL-ലെ padlock എന്താണ്? 🔒\n\n📮 HTTP: നിങ്ങൾ type ചെയ്യുന്നത് തുറന്ന postcard പോലെ പോകും.\n✉️ HTTPS: data encrypted (TLS) ആയി, lock ചെയ്ത കവറിൽ പോകും.\n🚫 Password, OTP, card number HTTP site-ൽ ഒരിക്കലും type ചെയ്യരുത്.\n⚠️ Padlock ഉണ്ടെന്ന് വെച്ച് site സത്യം ആകണമെന്നില്ല; fake site-നും HTTPS കിട്ടും. Website-ന്റെ പേരും നോക്കൂ.\n\nThe padlock means the connection is encrypted (HTTPS/TLS), not that the site is honest: phishing sites can use HTTPS too. Never type passwords, OTPs or card numbers on plain HTTP pages, and always check the site name.\n\nSources: MDN Web Docs (HTTPS), Cloudflare Learning Center (What is HTTPS).\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #https #cybersecurity #techmalayalam #onlinesafety #403unlocked",
+ "tags": [
+  "http vs https malayalam",
+  "https padlock meaning",
+  "what is https",
+  "online safety malayalam",
+  "tech malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

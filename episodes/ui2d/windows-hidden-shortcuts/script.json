@@ -1,0 +1,88 @@
+{
+ "title": "Windows shortcuts",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഈ Windows *shortcuts* അറിയാമോ?",
+   "step": "5 shortcuts",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Windows + V: copy ചെയ്തതെല്ലാം കാണാം, clipboard *history*. ആദ്യം ഒരിക്കൽ on ചെയ്യണം.",
+   "step": "Win + V",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Windows + Shift + S: screen-ന്റെ ഒരു ഭാഗം മാത്രം *screenshot*.",
+   "step": "Win + Shift + S",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Windows + dot: *emoji* panel തുറക്കും.",
+   "step": "Win + .",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Screen hang ആയോ? Windows + Ctrl + Shift + B, display driver *restart* ആകും.",
+   "step": "Win+Ctrl+Shift+B",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Windows + L: എഴുന്നേൽക്കുമ്പോൾ PC പെട്ടെന്ന് *lock* ചെയ്യൂ.",
+   "step": "Win + L",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Win+V clipboard history, Win+Shift+S snip, Win+. emoji, Win+L lock: Windows keyboard shortcuts",
+   "url": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+  },
+  {
+   "claim": "Win+Ctrl+Shift+B restarts the graphics driver",
+   "url": "https://www.howtogeek.com/351164/secret-windows-hotkey-restarts-your-graphics-card-drivers/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "shortcuts",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "history",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "restart",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
