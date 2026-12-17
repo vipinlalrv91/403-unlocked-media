@@ -55,3 +55,7 @@ Also append each new product (and fill the "Reel link" column after posting) in 
 "Malayalikart WhatsApp posts" (id 1f82xmJwqS5vH2jcSFX0XxaAUPR18eX4cxEGzZlKq8PI, tab "WhatsApp posts"; columns:
 No. | Product | Category | Amazon link | WhatsApp post | Reel link | Posted on WhatsApp (date)) with the Google Sheets
 connector (append to the same file; never create a new sheet). Leave column G for the owner.
+
+## STOPPED (owner, 17 Dec 2026)
+Owner: "Stop posting in malayalikart". No Kart reels, nothing queued for channel MALAYALI, weekly products reminder disabled.
+The store website (gh-pages) and existing posts stay as they are. Only the owner can restart Kart.
