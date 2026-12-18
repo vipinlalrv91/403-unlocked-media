@@ -1,0 +1,116 @@
+{
+ "title": "ആമയും അരയന്നങ്ങളും",
+ "label": "ആമയും അരയന്നങ്ങളും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു കുളത്തിൽ കംബുഗ്രീവൻ എന്ന ഒരു ആമ ഉണ്ടായിരുന്നു. അവന് എപ്പോഴും സംസാരിക്കണം!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അവന്റെ കൂട്ടുകാർ രണ്ട് അരയന്നങ്ങൾ ആയിരുന്നു. ഒരു വേനലിൽ ആ കുളം വറ്റിപ്പോയി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ദൂരെ ഒരു വലിയ തടാകം ഉണ്ട്. ഞങ്ങൾ അങ്ങോട്ട് പറക്കുകയാണ്.",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "എന്നെയും കൊണ്ടുപോകൂ! എനിക്ക് പറക്കാൻ അറിയില്ലല്ലോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഈ വടിയുടെ നടുവിൽ നീ മുറുകെ കടിച്ചു പിടിക്കണം. എന്ത് സംഭവിച്ചാലും വായ തുറക്കരുത്!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അരയന്നങ്ങൾ വടിയുടെ രണ്ട് അറ്റവും പിടിച്ച് പറന്നുയർന്നു. ആമ വടിയിൽ തൂങ്ങി ആകാശത്തിലൂടെ പോയി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "താഴെ ഒരു കൂട്ടം കുരങ്ങന്മാർ അത് കണ്ട് ചിരിച്ചു: അയ്യോ, പറക്കുന്ന ആമ! എന്തൊരു തമാശ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ആമയ്ക്ക് ദേഷ്യം വന്നു. മറുപടി പറയാൻ അവൻ വായ തുറന്നു!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "നിങ്ങൾക്കെന്താ... അയ്യോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ആമ താഴേക്ക് വീണു. ഭാഗ്യത്തിന് ഒരു വൈക്കോൽ കൂനയിലേക്ക്! അവന് ഒന്നും പറ്റിയില്ല, പക്ഷേ കൂട്ടുകാർ ദൂരെ പോയിക്കഴിഞ്ഞിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "അന്ന് ആമ ഒരു പാഠം പഠിച്ചു: ചിലപ്പോൾ മിണ്ടാതിരിക്കുന്നതാണ് ബുദ്ധി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "സംസാരിക്കേണ്ട സമയം അറിയണം, മിണ്ടാതിരിക്കേണ്ട സമയവും. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Panchatantra: the Talkative Tortoise (public domain), retold in our own words; gentle ending (lands in hay, unhurt)",
+   "url": "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Birds"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b6",
+   "word": "പറന്നുയർന്നു",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b9",
+   "word": "അയ്യോ",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b10",
+   "word": "വൈക്കോൽ",
+   "kind": "thump",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

@@ -250,6 +250,53 @@ function makeKit() {
   };
   k.splash = (x, y, p, s = 1) => { if (p <= 0 || p >= 1) return; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i - 4.5) * 0.25, d = p * 220 * s; fillE(x + Math.cos(a) * d, y + Math.sin(a) * d + p * p * 260 * s, 14 * s * (1 - p), 18 * s * (1 - p), '#9fd0e0'); } };
 
+  k.tortoise = (x, y, s, o = {}) => { // (x,y) = ground under the shell, faces right. o.hang = true: hanging from a stick by the mouth (head up)
+    const t = o.t || 0, shell = '#7a9a4a', skin = '#b9c97a', m = o.mood || 'happy';
+    ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 3 * s); ctx.scale(s, s);
+    const leg = (lx, ph) => { ctx.save(); ctx.translate(lx, -20); ctx.rotate(Math.sin(t * (o.walk ? 6 : 1.5) + ph) * (o.walk ? 0.3 : 0.08) + (o.hang ? 0.6 : 0)); ball(0, 22, 26, 34, skin); ctx.restore(); };
+    leg(-80, 0); leg(70, 1.6);
+    ctx.save(); ctx.translate(-150, -40); ctx.rotate(-0.4); ball(0, 0, 26, 14, skin); ctx.restore();
+    const hx = o.hang ? 60 : 160, hy = o.hang ? -260 : -110;
+    ctx.strokeStyle = skin; ctx.lineWidth = 46; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(80, -60); ctx.quadraticCurveTo(o.hang ? 90 : 140, o.hang ? -160 : -70, hx, hy); ctx.stroke();
+    ctx.fillStyle = vgrad(-190, 0, [shade(shell, 0.12), shade(shell, -0.15)]); ctx.beginPath(); ctx.ellipse(0, -30, 150, 150, 0, Math.PI, 0); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = shade(shell, -0.3); ctx.lineWidth = 6;
+    [[-75, -90], [0, -125], [75, -90], [-40, -50], [40, -50]].forEach(([cx, cy]) => { ctx.beginPath(); for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI * 2; ctx[i ? 'lineTo' : 'moveTo'](cx + Math.cos(a) * 34, cy + Math.sin(a) * 30); } ctx.stroke(); });
+    ctx.fillStyle = shade(shell, -0.2); ctx.fillRect(-155, -36, 310, 16);
+    ball(hx, hy, 58, 52, skin);
+    const bl = o.blink === undefined ? k.blink(t, x + 4) : o.blink;
+    eye(hx + 6, hy - 14, 15, o.look || 0.3, bl, m); if (m !== 'happy' && m !== 'idea') brow(hx + 6, hy - 14, 15, m, 1);
+    if (o.bite) { ctx.fillStyle = '#4a2a1e'; ctx.fillRect(hx - 10, hy + 22, 40, 6); }
+    else mouth(hx + 10, hy + 24, 30, o.mouth || 0, m);
+    ctx.restore();
+  };
+  k.swan = (x, y, s, o = {}) => { // (x,y) = body centre, faces right. o.fly = true: wings flapping
+    const t = o.t || 0, flap = o.fly ? Math.sin(t * 9 + (o.ph || 0)) : 0.2, m = o.mood || 'happy';
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    if (o.fly) { ctx.save(); ctx.translate(-10, -20); ctx.rotate(-0.6 - flap * 0.7); ball(-60, 0, 110, 34, '#eef1f4'); ctx.restore(); }
+    ball(0, 0, 120, 66, '#ffffff'); ball(-110, -20, 40, 26, '#f4f6f8');
+    if (!o.fly) ball(-10, -10, 80, 40, '#eef1f4');
+    ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 34; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(80, -20);
+    if (o.fly) ctx.quadraticCurveTo(150, -40, 200, -60); else ctx.bezierCurveTo(150, -40, 90, -130, 120, -190); ctx.stroke();
+    const hx = o.fly ? 210 : 130, hy = o.fly ? -70 : -200;
+    ball(hx, hy, 38, 32, '#ffffff');
+    ctx.fillStyle = '#f29a3a'; ctx.beginPath(); ctx.moveTo(hx + 26, hy - 8); ctx.lineTo(hx + 72, hy + 4); ctx.lineTo(hx + 26, hy + 14); ctx.closePath(); ctx.fill();
+    if (o.stick) { ctx.fillStyle = '#7a5236'; }
+    const bl = o.blink === undefined ? k.blink(t, x + 5) : o.blink;
+    eye(hx + 4, hy - 8, 11, o.look || 0.4, bl, m);
+    if (o.mouth > 0.1) fillE(hx + 46, hy + 10, 14, 6 * o.mouth, '#6b2a22');
+    if (!o.fly) { ctx.save(); ctx.translate(-10, -10); ctx.rotate(flap * 0.1); ctx.restore(); }
+    ctx.restore();
+  };
+  k.stick = (x1, y1, x2, y2, w = 16) => { ctx.strokeStyle = '#7a5236'; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,0.18)'; ctx.lineWidth = w * 0.3; ctx.beginPath(); ctx.moveTo(x1, y1 - w * 0.2); ctx.lineTo(x2, y2 - w * 0.2); ctx.stroke(); };
+  k.pond = (x, y, rx, ry, dry = 0, t = 0) => { // dry 0 = full blue water, 1 = cracked mud
+    fillE(x, y, rx + 20, ry + 10, '#8d7a5a');
+    fillE(x, y, rx, ry, dry > 0.5 ? '#b49a6a' : '#6fa9b0');
+    if (dry < 0.5) { ctx.globalAlpha = 1 - dry * 2; ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 4; for (let i = 0; i < 5; i++) { const px = x - rx * 0.6 + ((i * 97 + t * 30) % (rx * 1.2)); ctx.beginPath(); ctx.moveTo(px, y - ry * 0.3 + i * 12); ctx.lineTo(px + 50, y - ry * 0.3 + i * 12); ctx.stroke(); } ctx.globalAlpha = 1; }
+    else { ctx.strokeStyle = '#8c7448'; ctx.lineWidth = 5; for (let i = 0; i < 7; i++) { const a = i * 0.9, r0 = rnd(i) * rx * 0.3; ctx.beginPath(); ctx.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0 * ry / rx); ctx.lineTo(x + Math.cos(a) * rx * 0.85, y + Math.sin(a) * ry * 0.85); ctx.stroke(); } }
+  };
+  k.hay = (x, y, s = 1) => { ctx.fillStyle = vgrad(y - 220 * s, y, ['#f2d27a', '#d4a944']); ctx.beginPath(); ctx.moveTo(x - 220 * s, y); ctx.quadraticCurveTo(x - 200 * s, y - 230 * s, x, y - 240 * s); ctx.quadraticCurveTo(x + 200 * s, y - 230 * s, x + 220 * s, y); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(150,110,30,0.5)'; ctx.lineWidth = 4; for (let i = 0; i < 14; i++) { const hx = x - 170 * s + i * 25 * s; ctx.beginPath(); ctx.moveTo(hx, y - 20 * s); ctx.lineTo(hx + 12 * s, y - (120 + (i % 3) * 40) * s); ctx.stroke(); } };
+
   // ---------- cards ----------
   k.title = (s, sub, t, t0 = 0, y = 760) => {
     const a = prog(t, t0, t0 + 0.6);
