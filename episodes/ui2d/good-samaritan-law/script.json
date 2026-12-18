@@ -1,0 +1,88 @@
+{
+ "title": "Good Samaritan law",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Accident കണ്ടാൽ *പേടിക്കേണ്ട*!",
+   "step": "Help without fear",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Accident-ൽ പെട്ടവരെ സഹായിക്കുന്നവർ Good *Samaritan* ആണ്, നിയമം അവരെ സംരക്ഷിക്കും.",
+   "step": "Good Samaritan",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Motor Vehicles Act section 134A: നല്ല മനസ്സോടെ സഹായിച്ചാൽ civil, criminal കേസ് *ഇല്ല*.",
+   "step": "No case: S.134A",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Police-ഓ മറ്റാരെങ്കിലുമോ നിങ്ങളുടെ പേരും വിലാസവും പറയാൻ *നിർബന്ധിക്കരുത്*.",
+   "step": "Name not compulsory",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Hospital-ൽ എത്തിച്ചാൽ നിങ്ങൾക്ക് ഉടനെ *പോകാം*.",
+   "step": "Free to leave",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ആദ്യം 112-ലോ ambulance-ലോ *വിളിക്കൂ*, ഓരോ minute-ഉം വിലപ്പെട്ടതാണ്.",
+   "step": "Call 112",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "MV Act s.134A (2019): a good samaritan is not liable for civil or criminal action for injury or death of the victim from negligence while giving emergency help in good faith",
+   "url": "https://lawx.in/acts/section/46/465/4423"
+  },
+  {
+   "claim": "Good Samaritan Rules 2020: no one may compel disclosure of name or address; helper may leave the hospital immediately",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1660551"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പേടിക്കേണ്ട",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "ഇല്ല",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "വിളിക്കൂ",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

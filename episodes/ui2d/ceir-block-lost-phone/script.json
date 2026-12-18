@@ -1,0 +1,88 @@
+{
+ "title": "Block a lost phone",
+ "language": "ml",
+ "label": "GOV",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Phone പോയോ? ഉടനെ *block* ചെയ്യൂ!",
+   "step": "Block it",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ആദ്യം police-ൽ ഒരു complaint *കൊടുക്കൂ*.",
+   "step": "Police complaint",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "പിന്നെ Sanchar Saathi site-ൽ, Block your lost or stolen *mobile*.",
+   "step": "Sanchar Saathi",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "IMEI, complaint number, OTP കിട്ടാൻ ഒരു mobile *number* കൊടുക്കണം.",
+   "step": "IMEI + complaint",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Block ആയാൽ ആ phone India-യിലെ ഒരു network-ലും *പ്രവർത്തിക്കില്ല*.",
+   "step": "Blocked on all networks",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Phone തിരികെ കിട്ടിയാൽ, police-നെ അറിയിച്ച് site-ൽ തന്നെ *unblock* ചെയ്യാം.",
+   "step": "Unblock when found",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "CEIR on Sanchar Saathi (DoT): file a police complaint, then block with IMEI, complaint details and an OTP number; blocked phones cannot be used on any Indian network; unblock after informing police when found",
+   "url": "https://www.sancharsaathi.gov.in/"
+  },
+  {
+   "claim": "CEIR user manual",
+   "url": "https://ceir.sancharsaathi.gov.in/HelpDocuments/English/CEIR_Mobile_User_Manual_English_v02.pdf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "block",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "number",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "പ്രവർത്തിക്കില്ല",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

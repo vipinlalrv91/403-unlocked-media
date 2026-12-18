@@ -1,0 +1,88 @@
+{
+ "title": "Android safe mode",
+ "language": "ml",
+ "label": "ANDROID",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Phone hang? ഈ *mode* നോക്കൂ!",
+   "step": "Safe mode",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Power button അമർത്തി, Power off-ൽ കുറച്ച് നേരം *അമർത്തി* പിടിക്കൂ.",
+   "step": "Hold Power off",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Safe mode-ൽ *restart* ചെയ്യാൻ ചോദിക്കും, OK കൊടുക്കൂ.",
+   "step": "Reboot to safe mode",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Safe mode-ൽ നിങ്ങൾ download ചെയ്ത apps *off* ആയിരിക്കും.",
+   "step": "Your apps paused",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പ്രശ്നം മാറിയാൽ, കാരണം ഒരു *app* ആണ്; പുതിയ apps ഓരോന്നായി മാറ്റി നോക്കൂ.",
+   "step": "Remove new apps",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പുറത്ത് വരാൻ സാധാരണ പോലെ *restart*. Samsung പോലുള്ള phone-ൽ steps അല്പം മാറാം.",
+   "step": "Restart to exit",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Android safe mode: hold power, touch and hold Power off, reboot to safe mode; downloaded apps disabled; remove recent apps one by one; restart to exit; steps vary by maker",
+   "url": "https://support.google.com/android/answer/7665064"
+  },
+  {
+   "claim": "Samsung safe mode steps",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-start-my-galaxy-device-in-safe-mode/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "mode",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "restart",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "app",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

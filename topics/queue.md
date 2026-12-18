@@ -106,14 +106,15 @@
 - [x] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
 - [x] chromeos-flex | OS/PC: turn an old laptop into a Chromebook with ChromeOS Flex (free) | verify support.google.com/chromeosflex (if unreachable, WebSearch + name sources); check certified-models note
 - [ ] copilot-free-image | AI: Microsoft Copilot free image creation | verify Microsoft support pages for free tier
-- [ ] good-samaritan-law | Vehicle/Safety: helping an accident victim? you are protected (Good Samaritan, MV Act s.134A), no questioning/detention, need not give name | verify morth.gov.in / MV Amendment Act 2019 before writing
+- [x] good-samaritan-law | Vehicle/Safety: helping an accident victim? you are protected (Good Samaritan, MV Act s.134A), no questioning/detention, need not give name | verify morth.gov.in / MV Amendment Act 2019 before writing
 - [ ] phone-link-pc | PC/Hidden: use your Android phone's messages, calls and photos from your PC (Phone Link) | verify support.microsoft.com Phone Link
 - [ ] windows-file-extensions | Windows/Safety: show file extensions to spot fake 'photo.jpg.exe' files | verify support.microsoft.com
 - [x] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [ ] mparivahan-vehicle-check | Vehicle: before buying a used bike/car, check RC status, insurance and fitness validity in mParivahan / Parivahan 'Know your vehicle details' | verify parivahan.gov.in; show only a demo number, never a real person's plate
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
 - [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
-- [ ] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [x] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
+- [x] android-safe-mode | OS/Android: phone hang or pop-up ads? safe mode turns off downloaded apps to find the bad one | verified support.google.com/android/answer/7665064 + Samsung (posted 18 Dec)
 - [ ] dl-renewal-online | Vehicle: renew driving licence online on Sarathi (parivahan.gov.in), what needs RTO visit | verify sarathi.parivahan.gov.in; rules differ by state, say so
 - [ ] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
 - [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
@@ -128,7 +129,7 @@
 # Never show attack steps, "hack Wi-Fi", firewall/VPN bypass, or "free VPN to watch blocked sites". Verify on official/standards
 # sources (MDN, Cloudflare Learning Center, Microsoft/Android help, IETF/RFC, CERT-In, TRAI/DoT) and name them in the caption.
 - [x] net-http-vs-https | Network: HTTP vs HTTPS: what the padlock means, why "Not secure" matters | verify MDN + Cloudflare Learning (what is HTTPS)
-- [ ] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
+- [x] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
 - [ ] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
 - [ ] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
 - [ ] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
