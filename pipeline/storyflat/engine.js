@@ -297,6 +297,51 @@ function makeKit() {
   k.hay = (x, y, s = 1) => { ctx.fillStyle = vgrad(y - 220 * s, y, ['#f2d27a', '#d4a944']); ctx.beginPath(); ctx.moveTo(x - 220 * s, y); ctx.quadraticCurveTo(x - 200 * s, y - 230 * s, x, y - 240 * s); ctx.quadraticCurveTo(x + 200 * s, y - 230 * s, x + 220 * s, y); ctx.closePath(); ctx.fill();
     ctx.strokeStyle = 'rgba(150,110,30,0.5)'; ctx.lineWidth = 4; for (let i = 0; i < 14; i++) { const hx = x - 170 * s + i * 25 * s; ctx.beginPath(); ctx.moveTo(hx, y - 20 * s); ctx.lineTo(hx + 12 * s, y - (120 + (i % 3) * 40) * s); ctx.stroke(); } };
 
+  k.axe = (x, y, s = 1, kind = 'iron', rot = 0) => { // (x,y) = bottom of the handle
+    const head = { iron: '#6b7079', silver: '#dfe3e8', gold: '#f2c14e' }[kind] || '#6b7079';
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+    ctx.strokeStyle = '#8a5a34'; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -190); ctx.stroke();
+    ctx.fillStyle = vgrad(-200, -120, [shade(head, 0.25), shade(head, -0.15)]);
+    ctx.beginPath(); ctx.moveTo(-6, -195); ctx.lineTo(60, -215); ctx.quadraticCurveTo(80, -170, 60, -125); ctx.lineTo(-6, -145); ctx.closePath(); ctx.fill();
+    if (kind !== 'iron') { ctx.fillStyle = 'rgba(255,255,255,0.7)'; ctx.beginPath(); ctx.moveTo(40, -200); ctx.lineTo(52, -205); ctx.lineTo(46, -150); ctx.closePath(); ctx.fill(); }
+    ctx.restore();
+  };
+  k.glow = (x, y, r, col = '#fff2b0', a = 0.8) => { const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, hexA(col.length === 7 ? col : '#fff2b0', a)); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2); };
+  k.person = (x, y, s, o = {}) => { // (x,y) = feet, faces the viewer, turned slightly by o.look. o.goddess: crown, long hair, glow, upper body only when o.half
+    const t = o.t || 0, skin = o.skin || '#b57a52', m = o.mood || 'happy', g = !!o.goddess;
+    const top = o.top || (g ? '#e86f9a' : '#d98a3a'), lower = o.lower || (g ? '#f4c4d6' : '#f4efe4');
+    ctx.save(); ctx.translate(x, y + Math.sin(t * 1.8) * 3 * s); ctx.scale(s, s);
+    if (g) k.glow(0, -330, 360, '#fff2b0', 0.55);
+    if (!o.half) { // legs + mundu
+      ball(-34, -40, 26, 50, shade(skin, -0.05)); ball(34, -40, 26, 50, shade(skin, -0.05));
+      ctx.fillStyle = vgrad(-260, -60, [lower, shade(lower, -0.1)]); ctx.beginPath(); ctx.moveTo(-95, -250); ctx.lineTo(95, -250); ctx.lineTo(105, -70); ctx.lineTo(-105, -70); ctx.closePath(); ctx.fill();
+      if (!g) { ctx.fillStyle = '#c99a3a'; ctx.fillRect(-105, -84, 210, 10); }
+    }
+    ball(0, -330, 110, 120, top); // torso
+    if (o.towel) { ctx.strokeStyle = '#f4efe4'; ctx.lineWidth = 26; ctx.beginPath(); ctx.moveTo(-60, -430); ctx.quadraticCurveTo(10, -330, 70, -240); ctx.stroke(); }
+    // arms (o.armsUp raises both, o.hold puts the right hand forward)
+    const up = o.armsUp ? 1 : 0, ra = o.armR ?? (o.hold ? -0.9 : 0.15), la = o.armL ?? 0.15;
+    [[-1, la], [1, ra]].forEach(([sd, a]) => { ctx.save(); ctx.translate(sd * 95, -410); ctx.rotate(sd * (a - up * 2.4)); ball(0, 70, 26, 80, sd < 0 || !o.sleeve ? (g ? top : skin) : top); ball(0, 150, 24, 22, skin); ctx.restore(); });
+    // head
+    const hx = (o.look || 0) * 10, hy = -540;
+    ball(hx, hy + 70, 30, 30, skin); // neck
+    if (g) { ball(hx, hy + 40, 120, 150, '#2b1d16'); } // long hair behind
+    ball(hx, hy, 96, 104, skin);
+    ctx.fillStyle = '#2b1d16'; ctx.beginPath(); ctx.ellipse(hx, hy - 52, 96, 58, 0, Math.PI, 0); ctx.fill();
+    if (!g) { ctx.beginPath(); ctx.ellipse(hx - 70, hy - 30, 26, 40, 0.3, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.ellipse(hx + 70, hy - 30, 26, 40, -0.3, 0, Math.PI * 2); ctx.fill(); }
+    const bl = o.blink === undefined ? k.blink(t, x + 6) : o.blink;
+    eye(hx - 34, hy + 4, 15, o.look || 0, bl, m); eye(hx + 34, hy + 4, 15, o.look || 0, bl, m);
+    if (m !== 'happy' && m !== 'idea') { brow(hx - 34, hy + 4, 15, m, -1); brow(hx + 34, hy + 4, 15, m, 1); }
+    fillE(hx, hy + 30, 9, 7, shade(skin, -0.2));
+    if (!g && o.mustache !== false) { ctx.fillStyle = '#2b1d16'; ctx.beginPath(); ctx.ellipse(hx - 16, hy + 46, 18, 7, 0.2, 0, Math.PI * 2); ctx.ellipse(hx + 16, hy + 46, 18, 7, -0.2, 0, Math.PI * 2); ctx.fill(); }
+    mouth(hx, hy + 62, 34, o.mouth || 0, m);
+    if (g) { fillE(hx, hy - 34, 7, 7, '#d9342b'); // bindi + crown
+      ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.moveTo(hx - 80, hy - 70); for (let i = 0; i <= 4; i++) { ctx.lineTo(hx - 80 + i * 40, hy - (i % 2 ? 130 : 150)); ctx.lineTo(hx - 60 + i * 40, hy - 80); } ctx.lineTo(hx + 80, hy - 70); ctx.closePath(); ctx.fill();
+      fillE(hx, hy - 120, 10, 10, '#d9342b'); }
+    if (o.axe) k.axe(o.hold ? 150 : 120, o.hold ? -290 : -250, 0.9, o.axe, o.axeRot ?? (o.hold ? 0.25 : 0.1));
+    ctx.restore();
+  };
+
   // ---------- cards ----------
   k.title = (s, sub, t, t0 = 0, y = 760) => {
     const a = prog(t, t0, t0 + 0.6);

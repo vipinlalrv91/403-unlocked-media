@@ -1,0 +1,116 @@
+{
+ "title": "മരംവെട്ടുകാരനും ജലദേവതയും",
+ "label": "മരംവെട്ടുകാരനും ജലദേവതയും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ഗ്രാമത്തിൽ ദാമു എന്ന ഒരു പാവം മരംവെട്ടുകാരൻ ഉണ്ടായിരുന്നു. അവന്റെ ആകെയുള്ള സമ്പാദ്യം ഒരു ഇരുമ്പ് മഴു ആയിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം പുഴക്കരയിലെ മരം വെട്ടുമ്പോൾ, മഴു കൈയിൽ നിന്ന് വഴുതി പുഴയിൽ വീണു!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അയ്യോ! എന്റെ മഴു! ഇനി ഞാൻ എങ്ങനെ ജോലി ചെയ്യും?",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അപ്പോൾ പുഴയിൽ നിന്ന് ഒരു ജലദേവത പ്രത്യക്ഷപ്പെട്ടു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "എന്തിനാണ് കരയുന്നത്? ഇതാണോ നിന്റെ മഴു?",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അല്ല, ദേവീ. ഇത് സ്വർണ്ണ മഴുവാണ്. എന്റേതല്ല.",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ദേവത വീണ്ടും മുങ്ങി ഒരു വെള്ളി മഴുവുമായി വന്നു. അതും തന്റേതല്ലെന്ന് ദാമു സത്യം പറഞ്ഞു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "മൂന്നാമത് ദേവത ഒരു പഴയ ഇരുമ്പ് മഴു കാണിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അതെ! അതാണ് എന്റെ മഴു! നന്ദി, ദേവീ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "നിന്റെ സത്യസന്ധത എനിക്ക് ഇഷ്ടപ്പെട്ടു. ഈ മൂന്ന് മഴുവും നീ എടുത്തോളൂ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "സന്തോഷത്തോടെ ദാമു മൂന്ന് മഴുവുമായി വീട്ടിലേക്ക് മടങ്ങി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "സത്യസന്ധതയ്ക്ക് എപ്പോഴും സമ്മാനം കിട്ടും. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Honest Woodcutter / Mercury and the Woodman (public domain), retold in our own words with a Kerala setting",
+   "url": "https://en.wikipedia.org/wiki/The_Honest_Woodcutter"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "വീണു!",
+   "kind": "thump",
+   "db": -10
+  },
+  {
+   "beat": "b4",
+   "word": "പ്രത്യക്ഷപ്പെട്ടു.",
+   "kind": "chime",
+   "db": -12
+  },
+  {
+   "beat": "b10",
+   "word": "എടുത്തോളൂ!",
+   "kind": "chime",
+   "db": -12
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}
