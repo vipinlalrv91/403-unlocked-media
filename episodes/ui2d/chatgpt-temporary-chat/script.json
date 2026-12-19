@@ -1,0 +1,84 @@
+{
+ "title": "ChatGPT Temporary Chat",
+ "language": "ml",
+ "label": "AI PRIVACY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ChatGPT എല്ലാം *ഓർക്കുന്നുണ്ടോ*?",
+   "step": "Does it remember?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Temporary Chat on ചെയ്താൽ ആ chat history-യിൽ *വരില്ല*.",
+   "step": "Not in history",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ആ chat memory ഉണ്ടാക്കില്ല, model training-ന് *ഉപയോഗിക്കില്ല*.",
+   "step": "No memory, no training",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ safety-ക്കായി മുപ്പത് ദിവസം വരെ OpenAI ഒരു copy *സൂക്ഷിക്കാം*.",
+   "step": "Kept up to 30 days",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Memory മുഴുവനായി വേണ്ടെങ്കിൽ Settings, Personalization-ൽ *off* ചെയ്യാം.",
+   "step": "Turn memory off",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "എന്തായാലും password-ഓ OTP-ഓ bank details-ഓ AI-യോട് *പറയരുത്*.",
+   "step": "Never share secrets",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Temporary Chat: not in history, does not create memories, not used to improve models; OpenAI may keep a copy up to 30 days for safety",
+   "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഓർക്കുന്നുണ്ടോ",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "വരില്ല",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "off",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

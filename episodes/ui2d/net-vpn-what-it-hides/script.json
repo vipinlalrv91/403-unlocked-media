@@ -1,0 +1,84 @@
+{
+ "title": "What a VPN hides",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "VPN നിങ്ങളെ *invisible* ആക്കുമോ?",
+   "step": "VPN = invisible?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "VPN നിങ്ങളുടെ data-ക്ക് ഒരു lock ചെയ്ത *tunnel* ഉണ്ടാക്കുന്നു.",
+   "step": "Encrypted tunnel",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Public Wi-Fi-ലെ ആളുകൾക്കും നിങ്ങളുടെ ISP-ക്കും നിങ്ങൾ എന്ത് ചെയ്യുന്നു എന്ന് *കാണാൻ* പ്രയാസം.",
+   "step": "Hidden from Wi-Fi/ISP",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Websites കാണുന്നത് VPN server-ന്റെ IP, നിങ്ങളുടേതല്ല.",
+   "step": "Site sees VPN IP",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ VPN company-ക്ക് നിങ്ങളുടെ traffic *കാണാം*. നല്ല service നോക്കി തിരഞ്ഞെടുക്കൂ.",
+   "step": "VPN company sees",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Login ചെയ്ത site-കൾക്ക് നിങ്ങളെ അറിയാം. Virus-ൽ നിന്നും fake link-ൽ നിന്നും VPN *രക്ഷിക്കില്ല*.",
+   "step": "Not full privacy",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A VPN encrypts traffic between your device and the VPN server and hides your IP from websites; the VPN provider can see your traffic; it does not stop tracking by sites you log in to, malware or phishing",
+   "url": "https://www.cloudflare.com/learning/access-management/what-is-a-vpn/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "invisible",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "tunnel",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കാണാം",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

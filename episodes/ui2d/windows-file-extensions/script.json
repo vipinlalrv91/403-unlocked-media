@@ -1,0 +1,88 @@
+{
+ "title": "Show file extensions",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഈ photo ശരിക്കും *photo* ആണോ?",
+   "step": "Real photo?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Windows സാധാരണ file-ന്റെ extension *മറയ്ക്കും*.",
+   "step": "Extensions hidden",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അതുകൊണ്ട് photo.jpg.exe എന്ന file, photo.jpg ആയി *കാണും*. അത് ഒരു program ആണ്!",
+   "step": "Fake .jpg.exe",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "File Explorer തുറന്ന്, View, പിന്നെ Show, File name extensions *tick* ചെയ്യൂ.",
+   "step": "View > Show",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഇനി ഓരോ file-ന്റെയും ശരിയായ type *കാണാം*: jpg, pdf, exe.",
+   "step": "See real type",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Photo-യോ PDF-ഓ എന്ന് പറഞ്ഞ് exe വന്നാൽ *തുറക്കരുത്*.",
+   "step": "Never open .exe",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Windows 11 File Explorer: View > Show > File name extensions; double extensions like .jpg.exe hide programs",
+   "url": "https://www.howtogeek.com/205086/beginner-how-to-make-windows-show-file-extensions"
+  },
+  {
+   "claim": "Show file extensions in Windows 11",
+   "url": "https://pureinfotech.com/show-file-extensions-windows-11/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "photo",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "കാണും",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "tick",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

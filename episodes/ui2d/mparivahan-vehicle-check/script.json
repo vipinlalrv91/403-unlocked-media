@@ -1,0 +1,88 @@
+{
+ "title": "Check a used vehicle",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Second hand വണ്ടി വാങ്ങും *മുമ്പ്*!",
+   "step": "Before you buy",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Parivahan site-ൽ Know Your Vehicle *Details* തുറക്കൂ.",
+   "step": "Know Your Vehicle",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Registration number type ചെയ്ത്, *search* ചെയ്യൂ. mParivahan app-ലും ഇതുപോലെ നോക്കാം.",
+   "step": "Enter reg number",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Registration date, model, fuel, insurance *validity* എന്നിവ കാണാം.",
+   "step": "See validity",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Seller പറയുന്ന model-ഉം year-ഉം ഇതിനോട് *ചേരുന്നുണ്ടോ* എന്ന് നോക്കൂ.",
+   "step": "Match the details",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ ഇത് വണ്ടിയുടെ condition പറയില്ല; mechanic-നെ കൊണ്ട് *check* ചെയ്യിക്കൂ.",
+   "step": "Still inspect",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി വാങ്ങാൻ നോക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Parivahan \"Know Your Vehicle Details\" (Informational Services) shows registration date, class, fuel, model and insurance details by registration number; mParivahan app similar; does not show condition",
+   "url": "https://www.bajajfinserv.in/insurance/mparivahan"
+  },
+  {
+   "claim": "Parivahan Sewa services",
+   "url": "https://cleartax.in/s/parivahan-sewa-portal"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "മുമ്പ്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "search",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ചേരുന്നുണ്ടോ",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
