@@ -120,6 +120,9 @@
 - [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
 - [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
+- [ ] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
+- [ ] third-party-insurance-mandatory | Vehicle: driving without third-party insurance is an offence (MV Act s.146); what third-party vs own-damage covers | verify MV Act + IRDAI consumer pages; no insurer brands, no premiums
+- [ ] hsrp-number-plate | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)
 - [x] how-to-install-linux — How to install Linux (Ubuntu) step by step (posted 14 Dec, owner request)
