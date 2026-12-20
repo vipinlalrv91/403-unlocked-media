@@ -120,7 +120,9 @@
 - [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
 - [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
-- [ ] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
+- [x] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
+- [x] android-privacy-dashboard | OS/Android: privacy dashboard: which apps used camera/mic/location in 24 h; green dot | verified android.com privacy page (posted 20 Dec)
+- [x] upi-pin-receive-scam | Safety: UPI PIN is never needed to receive money; QR only to pay; 1930 | verified NPCI UPI Safety Shield (posted 20 Dec)
 - [ ] third-party-insurance-mandatory | Vehicle: driving without third-party insurance is an offence (MV Act s.146); what third-party vs own-damage covers | verify MV Act + IRDAI consumer pages; no insurer brands, no premiums
 - [ ] hsrp-number-plate | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
@@ -134,7 +136,7 @@
 - [x] net-http-vs-https | Network: HTTP vs HTTPS: what the padlock means, why "Not secure" matters | verify MDN + Cloudflare Learning (what is HTTPS)
 - [x] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
 - [x] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
-- [ ] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
+- [x] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
 - [ ] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
 - [ ] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
 - [ ] net-ip-address | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918

@@ -1,0 +1,88 @@
+{
+ "title": "UPI PIN scam",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പണം കിട്ടാൻ PIN *വേണ്ട*!",
+   "step": "No PIN to receive",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "\"ഞാൻ പണം അയക്കാം, PIN അടിച്ചാൽ മതി\" എന്ന് പറഞ്ഞാൽ, അത് *scam* ആണ്.",
+   "step": "Classic scam",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "UPI PIN അടിക്കുന്നത് പണം *പോകാൻ* മാത്രമാണ്.",
+   "step": "PIN = money out",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പണം കിട്ടാൻ QR scan ചെയ്യുകയോ PIN അടിക്കുകയോ *വേണ്ട*.",
+   "step": "No QR, no PIN",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "PIN screen-ൽ കാണുന്ന amount, പോകുന്ന പണം ആണ്; നന്നായി *വായിക്കൂ*.",
+   "step": "Read the screen",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പറ്റിക്കപ്പെട്ടാൽ ഉടനെ 1930-ൽ *വിളിക്കൂ*.",
+   "step": "Call 1930",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "NPCI UPI Safety Shield: enter UPI PIN only to deduct money; UPI PIN is not required for receiving money; scan QR only to pay; report to 1930",
+   "url": "https://npci.org.in/what-we-do/upi/upi-safety-shield"
+  },
+  {
+   "claim": "NPCI clarification on request-money misuse (Jan 2025)",
+   "url": "https://npci.org.in/PDF/npci/press-releases/2025/NPCI-Press-Release-Clarification-on-the-Jumped-Deposit-Scam-dated-13-January-2025.pdf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വേണ്ട!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "scam",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "പോകാൻ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

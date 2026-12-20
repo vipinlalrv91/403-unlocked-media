@@ -1,0 +1,88 @@
+{
+ "title": "Public Wi-Fi safety",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Free Wi-Fi ശരിക്കും *free* ആണോ?",
+   "step": "Free Wi-Fi?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Railway, cafe Wi-Fi-ൽ password ഇല്ലെങ്കിൽ, അതേ network-ലുള്ള ആർക്കും *നോക്കാൻ* ശ്രമിക്കാം.",
+   "step": "Open = shared",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഒരേ പേരിൽ fake Wi-Fi ഉണ്ടാക്കി data *പിടിക്കാനും* പറ്റും.",
+   "step": "Fake hotspots",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Public Wi-Fi-ൽ banking-ഉം online payment-ഉം *ഒഴിവാക്കൂ*. CERT-In-ഉം ഇത് പറയുന്നു.",
+   "step": "No banking",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "തുറക്കുന്ന site-ൽ HTTPS padlock ഉണ്ടോ എന്ന് *നോക്കൂ*.",
+   "step": "Check HTTPS",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പണമിടപാടിന് സ്വന്തം mobile data ആണ് *സുരക്ഷിതം*.",
+   "step": "Use mobile data",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "CERT-In advisory (2025): avoid banking/shopping on public Wi-Fi; check HTTPS; use a secure connection or VPN",
+   "url": "https://www.freepressjournal.in/india/government-warns-against-using-public-wi-fi-for-financial-transactions-to-prevent-cyber-risks"
+  },
+  {
+   "claim": "CERT-In NCSAM 2025 booklet: safe banking tips",
+   "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "free",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "പിടിക്കാനും",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഒഴിവാക്കൂ.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

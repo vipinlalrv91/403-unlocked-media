@@ -1,0 +1,88 @@
+{
+ "title": "Kids on two-wheelers",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Bike-ൽ കുഞ്ഞുണ്ടോ? ഈ *നിയമം*!",
+   "step": "Kids on bikes",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "നാല് വയസ്സിൽ താഴെയുള്ള കുട്ടിക്ക് പാകത്തിനുള്ള crash *helmet* വേണം.",
+   "step": "Crash helmet",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "കുട്ടിയെ ഓടിക്കുന്ന ആളോട് ചേർത്ത് കെട്ടുന്ന safety *harness* വേണം.",
+   "step": "Safety harness",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "കുട്ടി പുറകിൽ ഉള്ളപ്പോൾ speed നാൽപ്പത് km/h-ൽ *കൂടരുത്*.",
+   "step": "Max 40 km/h",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "2022-ലെ Central Motor Vehicles Rules amendment ആണ് ഇത്; ഇപ്പോഴത്തെ rules *check* ചെയ്യൂ.",
+   "step": "MoRTH rule, 2022",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിയമം മാത്രമല്ല, കുഞ്ഞിന്റെ ജീവന്റെ *സുരക്ഷ* ആണ്.",
+   "step": "Safety first",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കുട്ടികളുള്ള കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "CMVR Rule 138 amendment (MoRTH notification 15 Feb 2022): child below 4 years on a motorcycle must wear a fitting crash helmet and a safety harness attached to the rider; speed max 40 km/h",
+   "url": "https://www.autocarpro.in/news-national/children-below-4-years-old-on-twowheelers-need-crash-helmet-safety-harness-morth-80316"
+  },
+  {
+   "claim": "ThePrint report on the notification",
+   "url": "https://theprint.in/economy/now-crash-helmet-safety-harness-to-be-mandatory-for-children-below-4-yrs-on-motorcycles/834115/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "നിയമം!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "helmet",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "കൂടരുത്.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

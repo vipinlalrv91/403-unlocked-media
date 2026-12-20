@@ -1,0 +1,88 @@
+{
+ "title": "Android privacy dashboard",
+ "language": "ml",
+ "label": "ANDROID",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഏത് app നിങ്ങളെ *കേൾക്കുന്നു*?",
+   "step": "Who is listening?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Android-ൽ Privacy *dashboard* ഉണ്ട്. Settings-ൽ search ചെയ്താൽ കിട്ടും.",
+   "step": "Privacy dashboard",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "കഴിഞ്ഞ ഇരുപത്തിനാല് മണിക്കൂറിൽ camera, mic, location ഉപയോഗിച്ച apps *കാണാം*.",
+   "step": "Last 24 hours",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ആവശ്യമില്ലാത്ത app-ന്റെ permission അവിടെ നിന്ന് തന്നെ *മാറ്റാം*.",
+   "step": "Remove permission",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Screen-ന്റെ മുകളിൽ പച്ച *dot* കണ്ടാൽ, ഇപ്പോൾ camera-യോ mic-ഓ on ആണ്.",
+   "step": "Green dot = on",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Phone brand അനുസരിച്ച് menu പേര് അല്പം *മാറാം*.",
+   "step": "Names vary",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Android privacy dashboard (Android 12+): which apps accessed camera, microphone and location in the last 24 hours, change permissions; green indicator when camera/mic in use",
+   "url": "https://www.android.com/intl/en_in/safety/privacy/"
+  },
+  {
+   "claim": "Android 12 privacy features",
+   "url": "https://android-developers.googleblog.com/2021/05/android-security-and-privacy-recap.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കേൾക്കുന്നു",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "കാണാം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "dot",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
