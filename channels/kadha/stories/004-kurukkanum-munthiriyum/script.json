@@ -1,0 +1,116 @@
+{
+ "title": "കുറുക്കനും മുന്തിരിയും",
+ "label": "കുറുക്കനും മുന്തിരിയും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ചൂടുള്ള ഉച്ചയ്ക്ക്, വിശന്നു വലഞ്ഞ ഒരു കുറുക്കൻ കാട്ടിലൂടെ നടക്കുകയായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അപ്പോൾ ഒരു പന്തലിൽ, പഴുത്ത് തൂങ്ങിക്കിടക്കുന്ന മുന്തിരിക്കുലകൾ കണ്ടു!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഹായ്! എന്ത് നല്ല മുന്തിരി! ഇത് ഞാൻ ഇപ്പോൾ തിന്നും!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "കുറുക്കൻ ഉയർന്നു ചാടി. പക്ഷേ മുന്തിരി എത്തിയില്ല.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അവൻ കുറച്ച് പുറകോട്ട് പോയി, ഓടിവന്ന് വീണ്ടും ചാടി. എന്നിട്ടും കിട്ടിയില്ല!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഒരു പാറയുടെ മുകളിൽ കയറി ചാടി നോക്കി. ഇത്തവണ അവൻ താഴെ വീണു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ക്ഷീണിച്ച് വിയർത്ത കുറുക്കൻ മുന്തിരിയിലേക്ക് ഒന്ന് നോക്കി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ഹും! ആ മുന്തിരി പുളിയാണ്. എനിക്ക് അത് വേണ്ടേ വേണ്ട!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അത് പറഞ്ഞ് അവൻ തലയുയർത്തി നടന്നുപോയി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "മുന്തിരി പുളിയല്ല, കുറുക്കച്ചാ! കിട്ടാത്തതുകൊണ്ടല്ലേ അങ്ങനെ പറയുന്നത്!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "കിട്ടാത്ത കാര്യത്തെ കുറ്റം പറയാൻ എളുപ്പമാണ്. പക്ഷേ അത് സത്യമല്ല.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "പരാജയം വന്നാൽ ഒഴികഴിവ് പറയരുത്. വീണ്ടും ശ്രമിക്കൂ, അല്ലെങ്കിൽ സത്യം സമ്മതിക്കൂ. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Fox and the Grapes (public domain), retold in our own words",
+   "url": "https://en.wikipedia.org/wiki/The_Fox_and_the_Grapes"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b4",
+   "word": "ചാടി.",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "വീണു.",
+   "kind": "thump",
+   "db": -10
+  },
+  {
+   "beat": "b8",
+   "word": "ഹും!",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

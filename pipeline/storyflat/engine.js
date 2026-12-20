@@ -342,6 +342,38 @@ function makeKit() {
     ctx.restore();
   };
 
+  k.fox = (x, y, s, o = {}) => { // (x,y) = ground under the fox, side view facing right. o.jump 0..1 (stretch up), o.fall
+    const t = o.t || 0, fur = '#e07a2e', light = '#fbe7cf', dark = '#4a2a1e', m = o.mood || 'happy';
+    const lift = (o.jump || 0) * 220, str = (o.jump || 0);
+    ctx.save(); ctx.translate(x, y - lift + Math.sin(t * 2) * 3 * s); ctx.scale(s, s); if (o.fall) ctx.rotate(-0.5);
+    // tail
+    ctx.save(); ctx.translate(-120, -90); ctx.rotate(-0.6 + Math.sin(t * 2.5) * 0.15 - str * 0.5); ball(-70, 0, 90, 38, fur); ball(-140, 0, 30, 26, light); ctx.restore();
+    // legs
+    const legA = str ? 0.6 : Math.sin(t * (o.walk ? 8 : 0)) * 0.3;
+    [[-70, legA], [-40, -legA], [60, -legA], [90, legA]].forEach(([lx, a]) => { ctx.save(); ctx.translate(lx, -70); ctx.rotate(a + (str ? (lx > 0 ? -0.7 : 0.5) : 0)); ball(0, 40, 16, 48, fur); ball(0, 84, 16, 10, dark); ctx.restore(); });
+    ctx.save(); ctx.rotate(-str * 0.5); ball(0, -110, 130, 66, fur); ball(70, -95, 52, 44, light);
+    // head
+    const hx = 150, hy = -190;
+    [[-34, 0.15], [24, -0.1]].forEach(([dx, r]) => { ctx.save(); ctx.translate(hx + dx, hy - 50); ctx.rotate(r); ctx.fillStyle = fur; ctx.beginPath(); ctx.moveTo(-26, 10); ctx.lineTo(0, -64); ctx.lineTo(26, 10); ctx.closePath(); ctx.fill(); ctx.fillStyle = dark; ctx.beginPath(); ctx.moveTo(-12, 0); ctx.lineTo(0, -40); ctx.lineTo(12, 0); ctx.closePath(); ctx.fill(); ctx.restore(); });
+    ball(hx, hy, 72, 62, fur);
+    ctx.fillStyle = light; ctx.beginPath(); ctx.moveTo(hx + 10, hy + 6); ctx.quadraticCurveTo(hx + 100, hy + 10, hx + 120, hy + 26); ctx.quadraticCurveTo(hx + 60, hy + 60, hx - 10, hy + 46); ctx.closePath(); ctx.fill();
+    fillE(hx + 118, hy + 22, 11, 9, dark);
+    const bl = o.blink === undefined ? k.blink(t, x + 7) : o.blink;
+    eye(hx + 18, hy - 14, 15, o.look ?? 0.4, bl, m); if (m !== 'happy' && m !== 'idea') brow(hx + 18, hy - 14, 15, m, 1);
+    if ((o.mouth || 0) > 0.08) fillE(hx + 70, hy + 40, 22, 14 * o.mouth + 3, '#6b2a22'); else { ctx.strokeStyle = dark; ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(hx + 40, hy + 40); ctx.quadraticCurveTo(hx + 70, hy + (m === 'sad' || m === 'angry' ? 30 : 50), hx + 96, hy + 38); ctx.stroke(); }
+    ctx.restore();
+    if (o.sweat) { ctx.fillStyle = '#8fd0f0'; [[100, -300], [190, -320]].forEach(([dx, dy], i) => { const p = (t * 0.8 + i * 0.5) % 1; ctx.globalAlpha = 1 - p; ctx.beginPath(); ctx.ellipse(dx, dy + p * 60, 8, 12, 0, 0, Math.PI * 2); ctx.fill(); }); ctx.globalAlpha = 1; }
+    ctx.restore();
+  };
+  k.vine = (x1, x2, y, t = 0, bunches = 5) => { // grape pandal: two posts, a beam, leaves and hanging purple bunches
+    ctx.fillStyle = '#7a5236'; ctx.fillRect(x1 - 14, y, 28, 1300 - y); ctx.fillRect(x2 - 14, y, 28, 1300 - y);
+    ctx.fillRect(x1 - 30, y - 16, x2 - x1 + 60, 26);
+    for (let i = 0; i < 16; i++) { const lx = x1 + (x2 - x1) * (i / 15), ly = y - 10 + Math.sin(i * 1.7) * 18; ball(lx, ly, 46, 34, i % 2 ? '#5f8f4a' : '#6f9f55', i * 0.5, 0.08); }
+    for (let b = 0; b < bunches; b++) { const bx = x1 + 60 + (x2 - x1 - 120) * (b / Math.max(1, bunches - 1)), sw = Math.sin(t * 1.5 + b) * 6;
+      for (let r = 0; r < 5; r++) for (let c = 0; c <= 4 - r; c++) { const gx = bx + sw + (c - (4 - r) / 2) * 22, gy = y + 40 + r * 22; ball(gx, gy, 13, 14, '#6a2f86', 0, 0.2); fillE(gx - 4, gy - 5, 3, 4, 'rgba(255,255,255,0.5)'); } }
+  };
+  k.rock = (x, y, w = 160) => { ball(x, y - w * 0.25, w * 0.6, w * 0.32, '#9b9284', 0, 0.15); };
+
   // ---------- cards ----------
   k.title = (s, sub, t, t0 = 0, y = 760) => {
     const a = prog(t, t0, t0 + 0.6);

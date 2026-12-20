@@ -7,7 +7,7 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [x] 001 Muyalum Aamayum (Tortoise and the Hare, Aesop) | slow and steady, no pride
 - [x] 002 Daahicha Kaakka (The Thirsty Crow, Aesop) | think, don't give up
 - [x] 003 Simhavum Eliyum (Lion and the Mouse, Aesop) | small friends matter, kindness returns
-- [ ] 004 Kurukkanum Munthiriyum (Fox and the Grapes, Aesop) | don't make excuses
+- [x] 004 Kurukkanum Munthiriyum (Fox and the Grapes, Aesop) | don't make excuses
 - [ ] 005 Swarnamutta idunna Tharavu (Goose that laid golden eggs, Aesop) | greed loses everything
 - [ ] 006 Uruvum Pravum (Ant and the Dove, Aesop) | help each other
 - [ ] 007 Chennayum Idayabalanum (Boy who cried wolf, Aesop) | always tell the truth
