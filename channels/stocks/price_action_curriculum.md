@@ -1,6 +1,11 @@
 # The Stoic Bull: PRICE ACTION series (owner, 21 Dec 2026)
 Owner: "New videos need to be based on the pdf topic" = The Stoic Bull Price Action Handbook (130 pages, 16 chapters).
-Rules: one concept per Short, explainer style, our own words (never copy handbook text or images), illustrative charts only
+OWNER 21 Dec 2026: "I am selling the PDF, so no problem, use the content from this PDF." -> Follow the handbook's content,
+definitions, examples and rules closely (read it with: pdftotext -layout <pdf> - ; path below). Do NOT commit the PDF or its
+full text to this repo: the repo is public and the handbook is the owner's paid product.
+Handbook: /root/.claude/uploads/cafab827-a156-53bf-b3bb-a86f25d15ce3/84ae4732-TheStoicBull_Price_Action_Handbook_1.pdf
+(if missing after a reset, use the episode notes below and ask the owner to upload it again).
+Rules: one concept per Short, explainer style, illustrative charts only
 (no real stock names, no prices from the last 3 months, no tips, no "buy/sell this", no profit or accuracy claims).
 Education only, SEBI-safe; every caption carries the disclaimer. Day 1 hook starts the series; later hooks start with
 yesterday's quiz answer as before. Chapter I (market basics, SEBI, NSE/BSE) is skipped: already covered in Zero to Hero.
@@ -96,7 +101,7 @@ Mark done with [x].
 - [ ] 77 Candlestick cheat sheet recap
 - [ ] 78 Graduation: the price-action trader's mindset (discipline, patience, risk first)
 
-## Episode notes (our own words; the handbook itself is a personal licensed copy and must NOT be put in this public repo)
+## Episode notes (quick reference; the handbook is the main source)
 - 61-64 Risk: risk only 1-2% of capital per trade; stop-loss is decided BEFORE entry (technical = beyond support/resistance,
   or a fixed %), never moved out of fear or hope; risk-reward = possible reward / risk (e.g. risk 500, target 1,500 = 1:3);
   daily loss limit about 2-3% of capital, then stop for the day; drawdown (fall from the capital peak): if it passes your
