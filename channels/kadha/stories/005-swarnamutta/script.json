@@ -1,0 +1,110 @@
+{
+ "title": "സ്വർണ്ണമുട്ടയിടുന്ന താറാവ്",
+ "label": "സ്വർണ്ണമുട്ടയിടുന്ന താറാവ്",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ഗ്രാമത്തിൽ രാമു എന്ന ഒരു കർഷകന് ഒരു വെളുത്ത താറാവ് ഉണ്ടായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം രാവിലെ, താറാവിന്റെ കൂട്ടിൽ ഒരു തിളങ്ങുന്ന സ്വർണ്ണമുട്ട!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "സ്വർണ്ണം! ശരിക്കും സ്വർണ്ണം! ഞാൻ പണക്കാരനായി!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "എല്ലാ ദിവസവും താറാവ് ഒരു സ്വർണ്ണമുട്ട ഇട്ടു. രാമു അത് വിറ്റ് സുഖമായി ജീവിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ പതുക്കെ രാമുവിന് അത്യാഗ്രഹം കൂടി. ദിവസം ഒരു മുട്ട മതിയാകില്ല എന്ന് അവന് തോന്നി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നീ ഇന്ന് തന്നെ എനിക്ക് പത്ത് മുട്ട തരണം! വേഗം! വേഗം!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അവൻ താറാവിനെ ഓടിച്ചു, ഉറക്കെ ഒച്ചയിട്ടു, പേടിപ്പിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "പേടിച്ചുപോയ താറാവ് ചിറകടിച്ച് ദൂരേക്ക് പറന്നുപോയി. പിന്നെ ഒരിക്കലും തിരിച്ചു വന്നില്ല.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അയ്യോ! എന്റെ താറാവ്! ഇനി ഒരു മുട്ട പോലും കിട്ടില്ലല്ലോ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഉണ്ടായിരുന്ന സ്വർണ്ണവും രാമു വേഗം ചെലവാക്കി. അവൻ വീണ്ടും പാവപ്പെട്ടവനായി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "ഉള്ളതിൽ സന്തോഷിച്ചിരുന്നെങ്കിൽ, എല്ലാ ദിവസവും ഒരു സ്വർണ്ണമുട്ട കിട്ടുമായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "അത്യാഗ്രഹം ഉള്ളതെല്ലാം നഷ്ടപ്പെടുത്തും. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Goose that Laid the Golden Eggs (public domain), retold in our own words; gentle version (the bird flies away, no harm)",
+   "url": "https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "സ്വർണ്ണമുട്ട!",
+   "kind": "chime",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "പറന്നുപോയി.",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

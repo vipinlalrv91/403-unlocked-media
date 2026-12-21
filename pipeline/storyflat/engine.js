@@ -374,6 +374,15 @@ function makeKit() {
   };
   k.rock = (x, y, w = 160) => { ball(x, y - w * 0.25, w * 0.6, w * 0.32, '#9b9284', 0, 0.15); };
 
+  k.egg = (x, y, s = 1, gold = true, t = 0) => { // golden egg with sparkle
+    if (gold) k.glow(x, y, 90 * s, '#ffe07a', 0.5);
+    ball(x, y, 34 * s, 44 * s, gold ? '#f2c14e' : '#f7f1e4', 0, 0.25);
+    fillE(x - 10 * s, y - 16 * s, 8 * s, 12 * s, 'rgba(255,255,255,0.7)');
+    if (gold) { const p = (t * 1.5) % 1; ctx.globalAlpha = 1 - p; ctx.fillStyle = '#fffbe0'; [[38, -40], [-40, -20]].forEach(([dx, dy]) => { ctx.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, r = i % 2 ? 4 * s : 12 * s * (0.6 + p); ctx.lineTo(x + dx * s + Math.cos(a) * r, y + dy * s + Math.sin(a) * r); } ctx.closePath(); ctx.fill(); }); ctx.globalAlpha = 1; }
+  };
+  k.nest = (x, y, s = 1) => { ball(x, y, 130 * s, 50 * s, '#b88a4e', 0, 0.15); ctx.strokeStyle = '#8e6534'; ctx.lineWidth = 5 * s; for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.moveTo(x - 120 * s + i * 30 * s, y - 20 * s); ctx.quadraticCurveTo(x - 100 * s + i * 30 * s, y + 30 * s, x - 80 * s + i * 30 * s, y - 10 * s); ctx.stroke(); } };
+  k.coins = (x, y, n = 6, s = 1) => { for (let i = 0; i < n; i++) { ball(x + (i % 3 - 1) * 40 * s, y - Math.floor(i / 3) * 14 * s, 26 * s, 10 * s, '#f2c14e', 0, 0.2); } };
+
   // ---------- cards ----------
   k.title = (s, sub, t, t0 = 0, y = 760) => {
     const a = prog(t, t0, t0 + 0.6);
