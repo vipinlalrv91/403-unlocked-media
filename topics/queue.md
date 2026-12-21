@@ -126,6 +126,7 @@
 - [x] third-party-insurance-mandatory | Vehicle: driving without third-party insurance is an offence (MV Act s.146); what third-party vs own-damage covers | verify MV Act + IRDAI consumer pages; no insurer brands, no premiums
 - [x] digital-arrest-scam | Safety: "digital arrest" video-call scam; no such thing in law; agencies never arrest on video call; 1930 | verified I4C advisory (posted 21 Dec)
 - [x] android-tv-claude-adb | OWNER REQUEST 21 Dec: speed up Android TV with Claude Code over the same Wi-Fi (adb connect, pm disable-user, safety) | verified Google Cast docs + SSD Nodes guide (posted 21 Dec 18:00)
+- [x] own-voice-ai-voiceover | OWNER REQUEST 21 Dec: AI voice-over in your OWN voice (ElevenLabs Instant Voice Clone) + never clone actors/others without consent | verified ElevenLabs docs + Bombay HC (posted 21 Dec)
 - [ ] hsrp-number-plate | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)

@@ -1,0 +1,92 @@
+{
+ "title": "Your own AI voice-over",
+ "language": "ml",
+ "label": "AI VOICE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ *സ്വന്തം* ശബ്ദത്തിൽ AI voice-over!",
+   "step": "Your own voice",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ElevenLabs-ൽ Voices, Add voice, Instant Voice *Clone* തുറക്കൂ. ഇതിന് paid plan വേണം.",
+   "step": "Instant Voice Clone",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ശബ്ദമില്ലാത്ത മുറിയിൽ, ഒരേ സ്വരത്തിൽ, ഒന്ന് രണ്ട് മിനിറ്റ് *record* ചെയ്യൂ, അല്ലെങ്കിൽ upload ചെയ്യൂ.",
+   "step": "Record 1-2 min",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഇത് എന്റെ ശബ്ദമാണ്, അനുവാദം ഉണ്ട് എന്ന് confirm ചെയ്ത് *save* ചെയ്യൂ.",
+   "step": "Confirm consent",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഇനി Malayalam script type ചെയ്താൽ, നിങ്ങളുടെ ശബ്ദത്തിൽ *voice-over* റെഡി.",
+   "step": "Type → your voice",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പക്ഷേ നടന്മാരുടെയോ ഗായകരുടെയോ ശബ്ദം അനുവാദമില്ലാതെ clone ചെയ്യരുത്. ElevenLabs rules-ഉം ഇന്ത്യൻ കോടതികളും ഇത് *തടയുന്നു*.",
+   "step": "Never clone others",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Creators ആയ കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Instant Voice Cloning: ~1-2 min of good audio; confirm rights/consent before saving",
+   "url": "https://elevenlabs.io/docs/creative-platform/voices/voice-cloning/instant-voice-cloning"
+  },
+  {
+   "claim": "Professional Voice Cloning: only your own voice, voice-captcha verification, Creator plan+",
+   "url": "https://elevenlabs.io/docs/product-guides/voices/voice-cloning/professional-voice-cloning"
+  },
+  {
+   "claim": "Bombay HC (Arijit Singh, 2024): converting a voice into a celebrity voice without permission violates personality rights",
+   "url": "https://www.barandbench.com/news/bombay-high-court-interim-relief-arijit-singh-personality-rights"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "സ്വന്തം",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "record",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "voice-over",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
