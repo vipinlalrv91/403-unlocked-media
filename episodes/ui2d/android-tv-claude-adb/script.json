@@ -1,0 +1,92 @@
+{
+ "title": "Speed up Android TV with Claude",
+ "language": "ml",
+ "label": "ANDROID TV + AI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "TV slow? *Claude* ശരിയാക്കും!",
+   "step": "TV + Claude",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "TV Settings, About-ൽ Build-ൽ ഏഴ് തവണ click ചെയ്ത് Developer options *on* ആക്കൂ. അതിൽ USB debugging-ഉം on ചെയ്യൂ.",
+   "step": "Developer options",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Laptop-ഉം TV-യും ഒരേ Wi-Fi-ൽ. TV-യുടെ IP വെച്ച് adb connect *command*, TV-ൽ Allow അമർത്തൂ.",
+   "step": "adb connect",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഇനി laptop-ലെ Claude Code-നോട് പറയൂ: TV slow ആണ്, ആവശ്യമില്ലാത്ത apps *disable* ചെയ്യ്.",
+   "step": "Ask Claude",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Claude apps list എടുത്ത്, ഓരോ command-ഉം നിങ്ങളോട് ചോദിച്ചിട്ടേ *run* ചെയ്യൂ. Disable ആയതുകൊണ്ട് പിന്നീട് തിരികെ on ആക്കാം.",
+   "step": "Asks before running",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Launcher, Play Store, system apps തൊടരുത്. കഴിഞ്ഞാൽ debugging *off* ആക്കൂ.",
+   "step": "Then turn it off",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "TV ഉള്ള കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "ADB over Wi-Fi to Android TV: developer options, same network, adb connect <IP>:5555, allow prompt; some retail TVs need USB + adb tcpip first",
+   "url": "https://developers.google.com/cast/docs/android_tv_receiver/debugging"
+  },
+  {
+   "claim": "Debloating Android TV with Claude Code via adb; pm disable-user is reversible (pm enable)",
+   "url": "https://www.ssdnodes.com/learn/debloat-android-tv-with-claude-code"
+  },
+  {
+   "claim": "Disable system apps with adb (pm disable-user)",
+   "url": "https://www.xda-developers.com/disable-system-app-bloatware-android/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Claude",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "command",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "disable",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

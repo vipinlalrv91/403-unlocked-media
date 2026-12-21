@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-21T18:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-21_android-tv-claude-adb.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-21_android-tv-claude-adb_thumb.jpg",
+ "title": "TV slow? Claude ശരിയാക്കും! 📺 Android TV + adb #shorts",
+ "description": "Android TV slow ആണോ? Claude ശരിയാക്കും! 📺🤖\n\n1️⃣ TV: Settings → About → Build-ൽ 7 തവണ click → Developer options on → USB debugging on.\n2️⃣ Laptop-ഉം TV-യും ഒരേ Wi-Fi-ൽ. Laptop-ൽ: adb connect <TV IP>:5555 → TV-ൽ Allow. (ചില TV-ക്ക് ആദ്യം ഒരിക്കൽ USB cable വേണം.)\n3️⃣ Laptop-ലെ Claude Code-നോട് പറയൂ: 'TV slow ആണ്, ആവശ്യമില്ലാത്ത apps disable ചെയ്യ്.' Claude apps list എടുത്ത്, ഓരോ command-ഉം നിങ്ങളോട് ചോദിച്ചിട്ടേ run ചെയ്യൂ.\n↩️ pm disable-user ആണ്, uninstall അല്ല: pm enable കൊണ്ട് തിരികെ on ആക്കാം.\n⚠️ Launcher, Play Store, system apps തൊടരുത്. കഴിഞ്ഞാൽ USB debugging off ആക്കൂ. Menu പേരുകൾ TV brand അനുസരിച്ച് മാറാം.\n\nSlow Android TV? Turn on Developer options and USB debugging, put your laptop on the same Wi-Fi, run 'adb connect <TV IP>:5555' and allow it on the TV (some TVs need USB once first). Then ask Claude Code on your laptop to disable apps you don't use; it lists the apps and asks before running each command. 'pm disable-user' is reversible with 'pm enable'. Don't touch the launcher, Play Store or system apps, and turn debugging off when done.\n\nSources: Google Cast developer docs (Android TV debugging / ADB over Wi-Fi), SSD Nodes (debloat Android TV with Claude Code), XDA Developers. Demo IP and package names shown.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #androidtv #claude #adb #techmalayalam #403unlocked",
+ "caption": "Android TV slow ആണോ? Claude ശരിയാക്കും! 📺🤖\n\n1️⃣ TV: Settings → About → Build-ൽ 7 തവണ click → Developer options on → USB debugging on.\n2️⃣ Laptop-ഉം TV-യും ഒരേ Wi-Fi-ൽ. Laptop-ൽ: adb connect <TV IP>:5555 → TV-ൽ Allow. (ചില TV-ക്ക് ആദ്യം ഒരിക്കൽ USB cable വേണം.)\n3️⃣ Laptop-ലെ Claude Code-നോട് പറയൂ: 'TV slow ആണ്, ആവശ്യമില്ലാത്ത apps disable ചെയ്യ്.' Claude apps list എടുത്ത്, ഓരോ command-ഉം നിങ്ങളോട് ചോദിച്ചിട്ടേ run ചെയ്യൂ.\n↩️ pm disable-user ആണ്, uninstall അല്ല: pm enable കൊണ്ട് തിരികെ on ആക്കാം.\n⚠️ Launcher, Play Store, system apps തൊടരുത്. കഴിഞ്ഞാൽ USB debugging off ആക്കൂ. Menu പേരുകൾ TV brand അനുസരിച്ച് മാറാം.\n\nSlow Android TV? Turn on Developer options and USB debugging, put your laptop on the same Wi-Fi, run 'adb connect <TV IP>:5555' and allow it on the TV (some TVs need USB once first). Then ask Claude Code on your laptop to disable apps you don't use; it lists the apps and asks before running each command. 'pm disable-user' is reversible with 'pm enable'. Don't touch the launcher, Play Store or system apps, and turn debugging off when done.\n\nSources: Google Cast developer docs (Android TV debugging / ADB over Wi-Fi), SSD Nodes (debloat Android TV with Claude Code), XDA Developers. Demo IP and package names shown.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #androidtv #claude #adb #techmalayalam #403unlocked",
+ "tags": [
+  "android tv slow fix malayalam",
+  "claude code android tv",
+  "adb over wifi",
+  "disable apps android tv",
+  "tech malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}
