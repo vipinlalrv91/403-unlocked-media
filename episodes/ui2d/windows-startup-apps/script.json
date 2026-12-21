@@ -1,0 +1,84 @@
+{
+ "title": "Windows startup apps",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "PC on ആകാൻ *ഒരുപാട്* സമയം?",
+   "step": "Slow startup?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "PC on ആകുമ്പോൾ തന്നെ കുറേ apps ഒപ്പം *തുടങ്ങും*. അതാണ് പ്രശ്നം.",
+   "step": "Startup apps",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Start, Settings, Apps, പിന്നെ *Startup* തുറക്കൂ.",
+   "step": "Settings > Apps > Startup",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഓരോ app-നും നേരെ on, off *switch* ഉണ്ട്.",
+   "step": "On / off switch",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Task Manager-ൽ ഓരോ app-ന്റെയും startup impact, High ആണോ Low ആണോ എന്ന് *കാണാം*.",
+   "step": "See the impact",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ആവശ്യമില്ലാത്തത് off ചെയ്യൂ. Antivirus പോലുള്ളവ *on* ആയി വെക്കൂ.",
+   "step": "Keep antivirus on",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Windows: Start > Settings > Apps > Startup to turn startup apps on/off; Task Manager shows startup impact (High/Medium/Low)",
+   "url": "https://support.microsoft.com/en-us/windows/configure-startup-applications-in-windows-115a420a-0bff-4a6f-90e0-1934c844e473"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഒരുപാട്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "Startup",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കാണാം.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "title": "What is cache",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Cache clear ചെയ്താൽ എന്ത് *സംഭവിക്കും*?",
+   "step": "What is cache?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു site തുറക്കുമ്പോൾ browser അതിന്റെ images-ഉം files-ഉം ഒരു copy *സൂക്ഷിക്കും*. അതാണ് cache.",
+   "step": "Saved copies",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അടുത്ത തവണ ആ copy-ൽ നിന്ന് എടുക്കും, അതുകൊണ്ട് site *വേഗം* തുറക്കും.",
+   "step": "Faster loading",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ site മാറിയിട്ടും പഴയ copy ഉപയോഗിച്ചാൽ page *തെറ്റായി* കാണും.",
+   "step": "Old copy = glitch",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Cache clear ചെയ്താൽ browser പുതിയ files *എടുക്കും*. Apps-നും ഇതുപോലെ cache ഉണ്ട്.",
+   "step": "Clear = fresh files",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Cache clear ചെയ്താൽ saved password *പോകില്ല*. ആദ്യം ഒരു refresh നോക്കൂ.",
+   "step": "Passwords stay",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Browser cache stores local copies of site files (images, scripts) to load faster; outdated or corrupted cached files cause glitches; clearing cache fetches fresh files; it does not delete saved passwords",
+   "url": "https://www.malwarebytes.com/blog/news/2021/09/how-to-clear-your-cache"
+  },
+  {
+   "claim": "What is a cache",
+   "url": "https://www.mcafee.com/learn/what-is-a-cache/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "സംഭവിക്കും?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "വേഗം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "എടുക്കും.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "title": "Third-party insurance",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "വണ്ടിക്ക് insurance *തീർന്നോ*?",
+   "step": "Insurance expired?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Motor Vehicles Act section 146: റോഡിൽ ഓടുന്ന എല്ലാ വണ്ടിക്കും third-party insurance *നിർബന്ധം*.",
+   "step": "Mandatory: S.146",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Third-party എന്നാൽ, നിങ്ങളുടെ വണ്ടി കൊണ്ട് മറ്റുള്ളവർക്ക് ഉണ്ടാകുന്ന നഷ്ടത്തിനും പരിക്കിനും *cover*.",
+   "step": "Covers others",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "നിങ്ങളുടെ സ്വന്തം വണ്ടിയുടെ നഷ്ടത്തിന് own damage cover വേറെ *വേണം*; comprehensive policy-യിൽ രണ്ടും ഉണ്ട്.",
+   "step": "Own damage: separate",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Insurance ഇല്ലാതെ ഓടിച്ചാൽ fine, മൂന്ന് മാസം വരെ jail പോലും *കിട്ടാം*. ഇപ്പോഴത്തെ fine check ചെയ്യൂ.",
+   "step": "Fine / jail",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Policy തീരുന്ന date phone-ൽ ഒരു reminder ആയി *വെക്കൂ*.",
+   "step": "Set a reminder",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "MV Act s.146: third-party insurance compulsory; s.196: driving uninsured punishable with fine and/or imprisonment up to 3 months",
+   "url": "https://vikaspedia.in/news/plying-motor-vehicles-without-valid-motor-third-party-insurance-is-a-punishable-offence"
+  },
+  {
+   "claim": "Third-party vs own damage; comprehensive includes both",
+   "url": "https://www.mondaq.com/article/1514406/using-motor-vehicles-without-valid-motor-third-party-insurance-is-a-punishable-offence"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തീർന്നോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "നിർബന്ധം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കിട്ടാം.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

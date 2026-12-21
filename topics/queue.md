@@ -100,7 +100,7 @@
 - [x] linux-terminal-basics | Linux: 5 terminal commands every beginner should know (ls, cd, pwd, sudo apt update, man) + never paste commands you don't understand | verify Ubuntu docs
 - [x] fastag-annual-pass | Vehicle: FASTag Annual Pass, ₹3,075 (from 1 Apr 2026), 200 toll crossings or 1 year, private non-commercial vehicles, NH/NE plazas only (state roads still charge), activate on Rajmargyatra app / NHAI site, no new tag needed | verified 13 Dec: NHAI press release 15 Mar 2026, NHAI FAQ, Business Today; re-check price before posting
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
-- [ ] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
+- [x] windows-startup-apps | Windows: PC slow to start? turn off startup apps (Settings > Apps > Startup / Task Manager) | verify support.microsoft.com
 - [x] kali-vs-parrot | OS: Kali vs Parrot, which is for whom (learning cybersecurity legally: home labs, CTFs) | EDUCATIONAL ONLY; verify both official docs; mention legal practice platforms generally
 - [x] cashless-accident-treatment | Vehicle/Safety: any road-accident victim gets cashless treatment up to ₹1.5 lakh for 7 days at designated hospitals (scheme notified 5 May 2025, MV Act s.162) | verified 13 Dec: Lok Sabha answer Aug 2025, PTI/ThePrint; non-designated hospital = stabilisation only
 - [x] aadhaar-biometric-lock | Hidden/Gov: lock your Aadhaar biometrics so nobody can misuse fingerprints | verify uidai.gov.in / mAadhaar
@@ -123,7 +123,8 @@
 - [x] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
 - [x] android-privacy-dashboard | OS/Android: privacy dashboard: which apps used camera/mic/location in 24 h; green dot | verified android.com privacy page (posted 20 Dec)
 - [x] upi-pin-receive-scam | Safety: UPI PIN is never needed to receive money; QR only to pay; 1930 | verified NPCI UPI Safety Shield (posted 20 Dec)
-- [ ] third-party-insurance-mandatory | Vehicle: driving without third-party insurance is an offence (MV Act s.146); what third-party vs own-damage covers | verify MV Act + IRDAI consumer pages; no insurer brands, no premiums
+- [x] third-party-insurance-mandatory | Vehicle: driving without third-party insurance is an offence (MV Act s.146); what third-party vs own-damage covers | verify MV Act + IRDAI consumer pages; no insurer brands, no premiums
+- [x] digital-arrest-scam | Safety: "digital arrest" video-call scam; no such thing in law; agencies never arrest on video call; 1930 | verified I4C advisory (posted 21 Dec)
 - [ ] hsrp-number-plate | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)
@@ -137,7 +138,7 @@
 - [x] net-what-is-dns | Network: what is DNS? the internet's phone book (name -> IP) | verify Cloudflare Learning (what is DNS)
 - [x] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
 - [x] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
-- [ ] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
+- [x] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
 - [ ] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
 - [ ] net-ip-address | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
 - [ ] net-what-happens-url | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"

@@ -1,0 +1,88 @@
+{
+ "title": "Digital arrest scam",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Video call-ൽ *arrest*? അത് scam!",
+   "step": "No video-call arrest",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Police, CBI, customs എന്ന് പറഞ്ഞ് ഒരാൾ video call-ൽ വന്ന്, നിങ്ങൾ case-ൽ പെട്ടു എന്ന് *പറയും*.",
+   "step": "Fake officer",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Call cut ചെയ്യരുത്, ആരോടും പറയരുത് എന്ന് *പേടിപ്പിക്കും*. പിന്നെ പണം ചോദിക്കും.",
+   "step": "Fear + money",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഓർക്കുക: Digital arrest എന്ന ഒന്ന് നിയമത്തിൽ *ഇല്ല*.",
+   "step": "No such thing",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "CBI-യും police-ഉം video call വഴി ആരെയും *arrest* ചെയ്യില്ല.",
+   "step": "No real agency does this",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഉടനെ call cut ചെയ്യൂ, ഒന്നും അയക്കരുത്, 1930-ൽ *വിളിക്കൂ*.",
+   "step": "Hang up, call 1930",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "I4C advisory: CBI/Police/Customs/ED/Judges do not arrest people on video calls; report to 1930 or cybercrime.gov.in",
+   "url": "https://theprint.in/india/cbi-ed-police-dont-arrest-people-through-video-calls-indian-cyber-crime-coordination-centre/2299608"
+  },
+  {
+   "claim": "No legal provision recognises \"digital arrest\"",
+   "url": "https://www.tribuneindia.com/news/india/cbi-ed-dont-nab-via-video-calls-advisory-to-curb-digital-arrest/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "arrest?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "വിളിക്കൂ.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
