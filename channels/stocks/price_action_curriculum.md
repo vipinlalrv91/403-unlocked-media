@@ -95,3 +95,33 @@ Mark done with [x].
 ## Wrap-up
 - [ ] 77 Candlestick cheat sheet recap
 - [ ] 78 Graduation: the price-action trader's mindset (discipline, patience, risk first)
+
+## Episode notes (our own words; the handbook itself is a personal licensed copy and must NOT be put in this public repo)
+- 61-64 Risk: risk only 1-2% of capital per trade; stop-loss is decided BEFORE entry (technical = beyond support/resistance,
+  or a fixed %), never moved out of fear or hope; risk-reward = possible reward / risk (e.g. risk 500, target 1,500 = 1:3);
+  daily loss limit about 2-3% of capital, then stop for the day; drawdown (fall from the capital peak): if it passes your
+  limit (often 10-20%), pause, then come back with a smaller size; cut size in a losing streak; avoid heavy leverage.
+- 65 Journal: record entry, stop, target, size, reason, result, emotion; review weekly.
+- 67 W60 (swing, weekly chart, large caps, clear uptrend only): entry idea = weekly RSI crosses above 60; exit idea = weekly
+  close below the 20-period moving average; stop-loss reviewed every week. Advanced version adds a lot only when the EMA20
+  reaches the earlier entry price (first lot then "risk-free"), stops adding if EMA20 falls back below the latest entry.
+- 68 Power 40 (positional, large/mid caps already in an uptrend): wait for a pullback where monthly RSI holds near 40
+  (in strong trends RSI often stays 40-80); enter only after a sign of strength (bullish candle / rejection from support);
+  stop-loss below the low of the last red pullback candle; first target = last swing high, trail if it breaks out.
+- 69 Cup pattern system (monthly chart, multi-year rounded base): mark the "resolution point" (level where the fall began);
+  entry idea only after a close at least 4% above it; initial stop 2% below the resolution point; trail: at +10% move stop to
+  entry, at +20% move stop to +10%.
+- 70 Profit booking: book 1/3 at the first target, 1/3 at the next, trail the last 1/3 with the stop.
+- 71-74 Options: option chain = list of strikes with call/put prices, OI, volume; ITM/ATM/OTM by strike vs spot; delta =
+  price sensitivity, theta = daily time decay (hurts buyers), vega = volatility sensitivity, gamma = how fast delta changes.
+  ALWAYS say SEBI's study found most individual F&O traders lost money (verify the latest SEBI figure before writing).
+- 75-76 CPR: Pivot P = (H + L + C) / 3, BC = (H + L) / 2, TC = 2P - BC (from the previous session). Price above CPR =
+  bullish bias, below = bearish, inside = no clear trend. Narrow CPR often comes before a trending day, wide CPR before a
+  range day (a tendency, not a rule).
+Never present any of these as tips, signals on a named stock, or with accuracy/return claims ("high probability",
+"consistent profits", "grows wealth"): say "a rule set some traders use; test it yourself on paper first".
+
+## Visuals
+Use the explainer "ohlc" card for every chart idea: {"type":"ohlc","text":"HAMMER","bars":[[o,h,l,c],...],
+"lines":[{"y":40,"label":"Support","col":"green"}],"trend":[[i1,v1],[i2,v2]],"hl":[3],"marks":[{"i":1,"text":"HH"}],
+"label":"Long lower wick"}. Made-up numbers only (no real stock or index data).

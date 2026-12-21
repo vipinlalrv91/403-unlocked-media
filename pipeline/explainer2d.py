@@ -5,7 +5,7 @@ whose mouth moves with the voice.  No people photos, no logos.
   python3 pipeline/explainer2d.py channels/stocks/episodes/day-NN-<slug>.json   -> videos/<slug>.mp4 + _thumb.jpg
 Episode: {"slug","title",..., "voice_id", "handle": "@THESTOICBULL", "style": "explainer",
   "scenes": [{"tag": "hook", "text": "ഒരിക്കൽ *ഒരു* ...", "say": "<narration>", "card": {"type": ..., ...}}]}
-Card types: title{text,sub} | chart_up | candles | question | buysell | compare{left,right,lt,rt} | bars{labels,values,hi}
+Card types: title{text,sub} | chart_up | candles | ohlc{bars,lines,trend,hl,marks,label} | question | buysell | compare{left,right,lt,rt} | bars{labels,values,hi}
             | steps{items} | big{value,label} | list{items} | quiz{question,options} | pie{parts:[[label,pct,color]]}"""
 import json, math, os, re, subprocess, sys, wave
 import numpy as np
@@ -108,6 +108,39 @@ def draw_card(im, c, k, t):
             d.rectangle([x - 50, mid - h / 2, x + 50, mid + h / 2], fill=col)
             text(d, 0, y1 - 140, lab, 40, col, center=x)
         text(d, 0, y0 + 60, c.get("text", "LEARN THE BASICS"), 52, ORANGE, center=cx)
+    elif typ == "ohlc":
+        # price-action chart: c["bars"] = [[open, high, low, close], ...] in any units; optional
+        # "lines": [{"y": v, "label": "Support", "col": "green|red|orange|grey"}], "trend": [[i1, v1], [i2, v2]],
+        # "hl": [bar indices to highlight], "marks": [{"i": idx, "text": "HH", "above": true}], "label": pill text
+        bars = c.get("bars", []); n = max(1, len(bars))
+        cols = {"green": GREEN, "red": RED, "orange": ORANGE, "grey": GREY, "ink": INK}
+        text(d, 0, y0 + 50, c.get("text", ""), 50, INK, center=cx)
+        px0, px1, py0, py1 = x0 + 70, x1 - 70, y0 + 140, y1 - (150 if c.get("label") else 70)
+        d.rounded_rectangle([px0 - 20, py0 - 20, px1 + 20, py1 + 20], radius=24, fill=(245, 244, 250))
+        vals = [v for b in bars for v in b[1:3]] + [l["y"] for l in c.get("lines", [])] + [v for _, v in c.get("trend", [])]
+        lo, hi = (min(vals), max(vals)) if vals else (0, 1); pad = (hi - lo) * 0.08 or 1; lo -= pad; hi += pad
+        Y = lambda v: py1 - (v - lo) / (hi - lo) * (py1 - py0)
+        step = (px1 - px0) / n; X = lambda i: px0 + step * (i + 0.5); bw = max(8, min(60, step * 0.6))
+        shown = p * n
+        for ln in c.get("lines", []):
+            col = cols.get(ln.get("col", "orange"), ORANGE); yy = Y(ln["y"])
+            for xx in range(int(px0), int(px1), 28): d.line([(xx, yy), (min(xx + 16, px1), yy)], fill=col, width=5)
+            if ln.get("label"):
+                lw = tw(d, ln["label"], 32); d.rounded_rectangle([px0 + 4, yy - 50, px0 + 22 + lw, yy - 8], radius=10, fill=(255, 255, 255)); text(d, px0 + 12, yy - 46, ln["label"], 32, col)
+        for i, (o, h_, l_, cl) in enumerate(bars):
+            if i >= shown: break
+            col = GREEN if cl >= o else RED; xx = X(i)
+            if i in c.get("hl", []): d.rounded_rectangle([xx - bw, Y(h_) - 24, xx + bw, Y(l_) + 24], radius=16, outline=ORANGE, width=5)
+            d.line([(xx, Y(h_)), (xx, Y(l_))], fill=col, width=4)
+            top, bot = min(Y(o), Y(cl)), max(Y(o), Y(cl)); d.rectangle([xx - bw / 2, top, xx + bw / 2, max(bot, top + 5)], fill=col)
+        tr = c.get("trend")
+        if tr and p > 0.6: d.line([(X(tr[0][0]), Y(tr[0][1])), (X(tr[1][0]), Y(tr[1][1]))], fill=ORANGE, width=6)
+        for m in c.get("marks", []):
+            i = m["i"]
+            if i < shown and 0 <= i < len(bars):
+                yy = Y(bars[i][1]) - 60 if m.get("above", True) else Y(bars[i][2]) + 14
+                text(d, 0, yy, m["text"], 34, cols.get(m.get("col", "ink"), INK), center=X(i))
+        if c.get("label"): pill(d, cx, y1 - 110, c["label"])
     elif typ == "question":
         d.rounded_rectangle([x0 + 60, y0 + 70, x1 - 60, y1 - 200], radius=80, fill=(242, 240, 248))
         d.polygon([(x0 + 160, y1 - 205), (x0 + 150, y1 - 140), (x0 + 230, y1 - 205)], fill=(242, 240, 248))
