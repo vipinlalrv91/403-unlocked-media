@@ -1,0 +1,88 @@
+{
+ "title": "PUC check online",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "വണ്ടിയുടെ PUC *തീർന്നോ*?",
+   "step": "PUC expired?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Pollution Under Control certificate, അതായത് PUC, വണ്ടിക്ക് *നിർബന്ധം*.",
+   "step": "PUC is required",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Parivahan-ന്റെ PUC page-ൽ registration number-ഉം chassis number-ന്റെ അവസാന അഞ്ച് അക്കവും *നൽകൂ*.",
+   "step": "Parivahan PUC page",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Validity date കാണാം. Valid ആണെങ്കിൽ certificate *download* ചെയ്യാം.",
+   "step": "See validity",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "PUC ഇല്ലാതെ ഓടിച്ചാൽ fine *കിട്ടും*; തുക state അനുസരിച്ച് മാറും. ഇപ്പോഴത്തെ fine check ചെയ്യൂ.",
+   "step": "Fine varies by state",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "തീരുന്നതിന് മുമ്പ് അടുത്തുള്ള PUC centre-ൽ test *ചെയ്യൂ*.",
+   "step": "Renew on time",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "PUC status/download on Parivahan PUC page with registration number + last 5 chassis characters; MV Act s.190(2) fine up to Rs 10,000 (state amounts vary)",
+   "url": "https://www.bajajfinserv.in/insurance/puc-certificate-validity"
+  },
+  {
+   "claim": "Penalty for invalid PUC",
+   "url": "https://www.godigit.com/puc-certificate/penalty-for-invalid-pollution-certificate"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തീർന്നോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "നിർബന്ധം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കിട്ടും;",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-22T13:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-22_net-http-error-codes.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-22_net-http-error-codes_thumb.jpg",
+ "title": "403, 404, 500: error codes അർത്ഥം 🚫 #shorts",
+ "description": "403, 404, 500: website error codes എന്താണ്? 🚫\n\n🔸 4xx = നിങ്ങളുടെ (client) ഭാഗത്തെ പ്രശ്നം, 5xx = server-ന്റെ ഭാഗത്തെ പ്രശ്നം.\n🔸 404 Not Found: ആ page ഇല്ല, link check ചെയ്യൂ.\n🔸 403 Forbidden: page ഉണ്ട്, പക്ഷേ അനുവാദമില്ല. (അതാണ് നമ്മുടെ പേര്!)\n🔸 500 Internal Server Error: server-ന്റെ പ്രശ്നം, കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കൂ.\n\nHTTP status codes explained: 4xx means a client-side problem, 5xx a server-side problem. 404 Not Found = the page does not exist; 403 Forbidden = it exists but you have no permission (that is where our name comes from); 500 Internal Server Error = the server failed, try again later.\n\nSource: MDN Web Docs, HTTP response status codes.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #http #404error #403forbidden #networking #techmalayalam #403unlocked",
+ "caption": "403, 404, 500: website error codes എന്താണ്? 🚫\n\n🔸 4xx = നിങ്ങളുടെ (client) ഭാഗത്തെ പ്രശ്നം, 5xx = server-ന്റെ ഭാഗത്തെ പ്രശ്നം.\n🔸 404 Not Found: ആ page ഇല്ല, link check ചെയ്യൂ.\n🔸 403 Forbidden: page ഉണ്ട്, പക്ഷേ അനുവാദമില്ല. (അതാണ് നമ്മുടെ പേര്!)\n🔸 500 Internal Server Error: server-ന്റെ പ്രശ്നം, കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കൂ.\n\nHTTP status codes explained: 4xx means a client-side problem, 5xx a server-side problem. 404 Not Found = the page does not exist; 403 Forbidden = it exists but you have no permission (that is where our name comes from); 500 Internal Server Error = the server failed, try again later.\n\nSource: MDN Web Docs, HTTP response status codes.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #http #404error #403forbidden #networking #techmalayalam #403unlocked",
+ "tags": [
+  "http error codes",
+  "403 forbidden meaning",
+  "404 not found",
+  "500 internal server error",
+  "networking malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

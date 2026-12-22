@@ -119,7 +119,7 @@
 - [x] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
 - [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
 - [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
-- [ ] pucc-check-online | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
+- [x] pucc-check-online | posted 22 Dec | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
 - [x] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
 - [x] android-privacy-dashboard | OS/Android: privacy dashboard: which apps used camera/mic/location in 24 h; green dot | verified android.com privacy page (posted 20 Dec)
 - [x] upi-pin-receive-scam | Safety: UPI PIN is never needed to receive money; QR only to pay; 1930 | verified NPCI UPI Safety Shield (posted 20 Dec)
@@ -141,7 +141,7 @@
 - [x] net-vpn-what-it-hides | Network/Safety: what a VPN really hides and what it doesn't (not full anonymity; VPNs legal in India, CERT-In logging rules for providers) | verify Cloudflare Learning + CERT-In directions 28 Apr 2022
 - [x] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
 - [x] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
-- [ ] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
+- [x] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
 - [ ] net-ip-address | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
 - [ ] net-what-happens-url | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
 - [ ] net-router-modem-ont | Network/Home: router vs modem vs ONT (the fibre box): what each box at home does | verify generic sources (Cloudflare/Microsoft); no ISP brands
@@ -161,3 +161,7 @@
 - [ ] net-4g-vs-5g | Network/Mobile: 4G vs 5G: what actually changes (speed, latency, battery) | verify DoT/TRAI + generic sources
 - [ ] net-volte-vowifi | Network/Mobile: VoLTE and VoWiFi: why calls work in no-signal rooms (Wi-Fi Calling video already done; this is the "why") | verify generic sources + Android help
 - [ ] net-hotspot-safety | Network/Mobile: mobile hotspot safety: strong password, auto-off, data limit | verify Android/iPhone help
+
+- [x] claude-free-video | AI: make videos with free Claude (HTML artifact + screen record), owner request | done 2026-12-22
+- [x] linux-timeshift | posted 22 Dec | Linux: Timeshift system-restore snapshots (system files only, back up personal files separately) | verified github.com/linuxmint/timeshift
+- [x] claude-free-video | posted 22 Dec | AI: make videos with free Claude (HTML artifact + screen record), owner request | verified support.claude.com artifacts

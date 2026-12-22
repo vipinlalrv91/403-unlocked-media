@@ -1,0 +1,122 @@
+{
+ "title": "ഉറുമ്പും പ്രാവും",
+ "label": "ഉറുമ്പും പ്രാവും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു പുഴക്കരയിലെ മരത്തിൽ ഒരു പ്രാവ് താമസിച്ചിരുന്നു. മരത്തിന്റെ ചുവട്ടിൽ ഒരു കുഞ്ഞുറുമ്പും.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം ഉറുമ്പ് വെള്ളം കുടിക്കാൻ പുഴക്കരയിലെത്തി. പെട്ടെന്ന് കാല് തെന്നി, അത് വെള്ളത്തിൽ *വീണു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അയ്യോ! രക്ഷിക്കണേ! ആരെങ്കിലും എന്നെ രക്ഷിക്കണേ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "മരക്കൊമ്പിലിരുന്ന പ്രാവ് അത് കണ്ടു. അവൾ വേഗം ഒരു വലിയ *ഇല* കൊത്തിയെടുത്ത് വെള്ളത്തിലേക്ക് ഇട്ടു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഉറുമ്പേ, പേടിക്കേണ്ട! ഈ ഇലയിൽ കയറിക്കോളൂ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഉറുമ്പ് ഇലയിൽ കയറി. ഇല പതുക്കെ ഒഴുകി കരയിലെത്തി. ഉറുമ്പ് *രക്ഷപ്പെട്ടു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "നന്ദി, പ്രാവേ! ഈ സഹായം ഞാൻ ഒരിക്കലും മറക്കില്ല!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "കുറച്ചു ദിവസം കഴിഞ്ഞു. ഒരു വേടൻ വലയുമായി ആ മരത്തിനടുത്തെത്തി. പ്രാവിനെ പിടിക്കാനായിരുന്നു അവന്റെ *പ്ലാൻ*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "ഉറുമ്പ് അത് കണ്ടു. അത് വേഗം ഓടിച്ചെന്ന് വേടന്റെ കാലിൽ ഒരു കുഞ്ഞു *കടി* കൊടുത്തു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ആ! എന്റെ കാല്! എന്താ ഇത്?",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "വേടൻ ചാടിയപ്പോൾ ആ ശബ്ദം കേട്ട് പ്രാവ് ദൂരേക്ക് *പറന്നുപോയി*. വേടൻ വെറുംകയ്യോടെ മടങ്ങി. ഉറുമ്പും പ്രാവും നല്ല കൂട്ടുകാരായി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "ഒരു നല്ല സഹായം ഒരിക്കലും വെറുതെയാവില്ല. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Ant and the Dove (public domain), retold in our own words for kids; gentle version (a tiny nibble, the bird flies away safe, no one is hurt)",
+   "url": "https://en.wikipedia.org/wiki/The_Dove_and_the_Ant"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "വീണു!",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b9",
+   "word": "കടി",
+   "kind": "pop",
+   "db": -10
+  },
+  {
+   "beat": "b11",
+   "word": "പറന്നുപോയി.",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

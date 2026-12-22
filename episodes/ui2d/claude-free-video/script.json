@@ -1,0 +1,88 @@
+{
+ "title": "Videos with Claude free",
+ "language": "ml",
+ "label": "AI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Free Claude-ൽ *video* ഉണ്ടാക്കാമോ?",
+   "step": "Video with free Claude?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Claude നേരിട്ട് video file ഉണ്ടാക്കില്ല. പക്ഷേ animated web page ഉണ്ടാക്കും; അതാണ് *trick*.",
+   "step": "The trick",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Claude-നോട് പറയൂ: ഈ topic-ന് 9:16 size-ൽ, മുപ്പത് second animated slides, ഒരു HTML artifact ആയി *ഉണ്ടാക്കൂ*.",
+   "step": "Ask for HTML artifact",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Settings, Capabilities-ൽ code execution and file creation on ആണോ എന്ന് നോക്കൂ. Artifact-ൽ animation *play* ആകും.",
+   "step": "Turn on artifacts",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Full screen ആക്കി phone-ലോ PC-ലോ screen *record* ചെയ്യൂ, പിന്നെ നിങ്ങളുടെ voice ചേർക്കൂ.",
+   "step": "Screen record",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Script-ഉം caption-ഉം hashtags-ഉം Claude-നോട് തന്നെ ചോദിക്കാം. Free plan-ന് usage limit ഉണ്ട്, *ഓർക്കുക*.",
+   "step": "Script + limits",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Artifacts are available on the Free plan (single-page HTML among supported types); requires code execution and file creation in Settings > Capabilities; Claude does not export video files",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts"
+  },
+  {
+   "claim": "Artifacts free for all users",
+   "url": "https://www.tomsguide.com/ai/claude-artifacts-are-now-free-for-all-7-prompts-to-try-it-for-yourself"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "video",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "trick.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "record",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

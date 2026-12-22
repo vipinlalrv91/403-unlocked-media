@@ -1,0 +1,84 @@
+{
+ "title": "HTTP error codes",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "403 എന്നാൽ എന്താണ് *അർത്ഥം*?",
+   "step": "What is 403?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Website തുറക്കുമ്പോൾ server ഒരു മൂന്നക്ക *code* മറുപടിയായി അയക്കും.",
+   "step": "Status codes",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "നാനൂറിൽ തുടങ്ങിയാൽ പ്രശ്നം നിങ്ങളുടെ ഭാഗത്ത്; അഞ്ഞൂറിൽ തുടങ്ങിയാൽ *server*-ന്റെ ഭാഗത്ത്.",
+   "step": "4xx vs 5xx",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "404: ആ page *ഇല്ല*. Link തെറ്റിയോ എന്ന് നോക്കൂ.",
+   "step": "404 Not Found",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "403 Forbidden: page ഉണ്ട്, പക്ഷേ നിങ്ങൾക്ക് *അനുവാദമില്ല*. അതാണ് നമ്മുടെ പേര്!",
+   "step": "403 Forbidden",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "500: server-ന് തന്നെ പ്രശ്നം. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും *ശ്രമിക്കൂ*.",
+   "step": "500 Server error",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "HTTP status classes: 4xx client errors, 5xx server errors; 403 Forbidden = no permission; 404 Not Found; 500 Internal Server Error",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "അർത്ഥം?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "അനുവാദമില്ല.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

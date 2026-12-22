@@ -1,0 +1,84 @@
+{
+ "title": "Timeshift",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Linux-ൽ System *Restore*!",
+   "step": "Undo for Linux",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Update കഴിഞ്ഞ് Linux പ്രശ്നമായോ? Timeshift എന്ന free tool ഉണ്ട്, Linux Mint-ൽ അത് *ഉണ്ട്*.",
+   "step": "Meet Timeshift",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Timeshift തുറന്ന്, snapshot type-ഉം disk-ഉം *select* ചെയ്യൂ.",
+   "step": "Setup wizard",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Daily അല്ലെങ്കിൽ weekly snapshot schedule *on* ചെയ്യൂ.",
+   "step": "Schedule",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പ്രശ്നം വന്നാൽ, പഴയ snapshot തിരഞ്ഞെടുത്ത് *Restore* അമർത്തൂ.",
+   "step": "Restore",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശ്രദ്ധിക്കുക: Timeshift system files-ന് മാത്രം. Photos, documents എന്നിവ വേറെ *backup* ചെയ്യൂ.",
+   "step": "Personal files: separate backup",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Timeshift: system restore snapshots for Linux (maintained by Linux Mint); user data not included by default and not recommended, since a restore overwrites it",
+   "url": "https://github.com/linuxmint/timeshift"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "Restore!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "on",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "Restore",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
