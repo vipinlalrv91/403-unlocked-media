@@ -1,0 +1,84 @@
+{
+ "title": "Storage Sense",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "PC storage *full* ആണോ?",
+   "step": "Storage full?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Windows-ൽ Storage Sense എന്ന ഒരു free cleaner *ഉണ്ട്*.",
+   "step": "Storage Sense",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Settings, System, Storage തുറന്ന് Storage Sense *On* ആക്കൂ.",
+   "step": "Turn on",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Temporary files-ഉം Recycle Bin-ലെ പഴയ സാധനങ്ങളും അത് തനിയെ *ക്ലീൻ* ചെയ്യും.",
+   "step": "Auto clean",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Recycle Bin, Downloads എന്നിവ എത്ര ദിവസം കഴിഞ്ഞ് clean ചെയ്യണം എന്ന് *തിരഞ്ഞെടുക്കാം*.",
+   "step": "Choose timing",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Downloads-ലെ ആവശ്യമുള്ള files ആദ്യം വേറെ folder-ലേക്ക് *മാറ്റൂ*.",
+   "step": "Move needed files",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Storage Sense frees space by removing temporary files and Recycle Bin items; Settings > System > Storage > Storage Sense On; Recycle Bin and Downloads timing options",
+   "url": "https://support.microsoft.com/windows/654f6ada-7bfc-45e5-966b-e24aded96ad5"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "full",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "On",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ക്ലീൻ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "title": "Canva free AI",
+ "language": "ml",
+ "label": "AI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Free Canva-ൽ AI *design*!",
+   "step": "Free AI design",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Canva free account-ൽ തന്നെ ചില AI tools *ഉപയോഗിക്കാം*.",
+   "step": "AI in free plan",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Magic Write-ൽ caption അല്ലെങ്കിൽ post text വേണമെന്ന് *type* ചെയ്യൂ.",
+   "step": "Magic Write",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Poster-നോ reel-നോ ഉള്ള template എടുത്ത്, AI text *ചേർക്കൂ*.",
+   "step": "Template + text",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Free plan-ൽ ഓരോ മാസവും AI ഉപയോഗത്തിന് *limit* ഉണ്ട്. Account-ൽ എത്ര ബാക്കിയുണ്ടെന്ന് നോക്കൂ.",
+   "step": "Monthly limit",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "AI എഴുതിയത് publish ചെയ്യും മുമ്പ് ഒന്ന് *വായിച്ച്* തിരുത്തൂ.",
+   "step": "Check before posting",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Canva Free includes a monthly AI allowance (exact numbers differ across Canva help/pricing pages); Magic Write text generation",
+   "url": "https://www.canva.com/help/ai-access/"
+  },
+  {
+   "claim": "Canva pricing: AI uses per plan",
+   "url": "https://www.canva.com/pricing"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "design!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "type",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "limit",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

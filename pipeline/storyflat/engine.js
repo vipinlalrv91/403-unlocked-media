@@ -426,6 +426,38 @@ function makeKit() {
     ctx.strokeStyle = 'rgba(240,235,220,0.85)'; ctx.lineWidth = 3; for (let i = -3; i <= 3; i++) { ctx.beginPath(); ctx.moveTo(i * 22, -380 - Math.sqrt(6400 - i * i * 484)); ctx.lineTo(i * 22, -380 + Math.sqrt(6400 - i * i * 484)); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-Math.sqrt(6400 - i * i * 484), -380 + i * 22); ctx.lineTo(Math.sqrt(6400 - i * i * 484), -380 + i * 22); ctx.stroke(); }
     ctx.restore();
   };
+  k.sheep = (x, y, s, o = {}) => { // (x,y) = ground, side view facing right. o.run = legs move + bounce
+    const t = o.t || 0, m = o.mood || 'happy', r = o.run ? Math.sin(t * 16 + (o.ph || 0)) : 0;
+    ctx.save(); ctx.translate(x, y - (o.run ? Math.abs(r) * 14 : 0)); ctx.scale(s, s);
+    ctx.strokeStyle = '#4a3a34'; ctx.lineWidth = 12; ctx.lineCap = 'round';
+    [[-50, 1], [-20, -1], [30, 1], [60, -1]].forEach(([lx, sg]) => { ctx.beginPath(); ctx.moveTo(lx, -50); ctx.lineTo(lx + sg * r * 18, 0); ctx.stroke(); });
+    const wool = '#f6f2ea';
+    [[-60, -80, 46], [-20, -100, 52], [30, -98, 50], [62, -76, 40], [-30, -62, 44], [24, -60, 44]].forEach(([dx, dy, rr], i) => ball(dx, dy, rr, rr * 0.9, i % 2 ? wool : shade(wool, -0.04), 0, 0.12));
+    const hx = 104, hy = -104;
+    ball(hx - 14, hy - 26, 18, 10, '#4a3a34', -0.5);
+    ball(hx, hy, 34, 40, '#5b4a44'); ball(hx - 8, hy - 34, 26, 16, wool);
+    const bl = o.blink === undefined ? k.blink(t, x + 11) : o.blink;
+    eye(hx + 8, hy - 6, 10, o.look ?? 0.4, bl, m);
+    if (m !== 'happy' && m !== 'idea') brow(hx + 8, hy - 6, 10, m, 1);
+    mouth(hx + 14, hy + 22, 16, o.mouth || 0, m);
+    ctx.restore();
+  };
+  k.wolf = (x, y, s, o = {}) => { // friendly-cartoon grey wolf, side view facing right, no teeth. o.walk
+    const t = o.t || 0, fur = '#8d96a3', light = '#d9dde3', m = o.mood || 'sly', w = o.walk ? Math.sin(t * 9) : 0;
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    ctx.save(); ctx.translate(-110, -110); ctx.rotate(-0.6 + Math.sin(t * 2) * 0.1); ball(-50, 0, 70, 26, fur); ball(-100, 0, 24, 18, light); ctx.restore();
+    [[-70, 1], [-30, -1], [50, 1], [86, -1]].forEach(([lx, sg]) => ball(lx + sg * w * 10, -36, 18, 40, shade(fur, -0.06)));
+    ball(0, -110, 120, 66, fur); ball(30, -90, 70, 40, light);
+    const hx = 130, hy = -190;
+    [[-30, -0.2], [12, 0.2]].forEach(([dx, r]) => { ctx.save(); ctx.translate(hx + dx, hy - 50); ctx.rotate(r); ctx.fillStyle = shade(fur, -0.1); ctx.beginPath(); ctx.moveTo(-22, 10); ctx.lineTo(0, -50); ctx.lineTo(22, 10); ctx.closePath(); ctx.fill(); ctx.restore(); });
+    ball(hx, hy, 66, 58, fur);
+    ball(hx + 56, hy + 16, 46, 26, light); fillE(hx + 98, hy + 8, 12, 10, '#3a2f2a');
+    const bl = o.blink === undefined ? k.blink(t, x + 12) : o.blink;
+    eye(hx + 10, hy - 14, 13, o.look ?? 0.5, bl, m);
+    if (m !== 'happy' && m !== 'idea') brow(hx + 10, hy - 14, 13, m, 1);
+    mouth(hx + 60, hy + 30, 22, o.mouth || 0, m);
+    ctx.restore();
+  };
   k.coins = (x, y, n = 6, s = 1) => { for (let i = 0; i < n; i++) { ball(x + (i % 3 - 1) * 40 * s, y - Math.floor(i / 3) * 14 * s, 26 * s, 10 * s, '#f2c14e', 0, 0.2); } };
 
   // ---------- cards ----------

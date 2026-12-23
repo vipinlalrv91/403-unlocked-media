@@ -1,0 +1,88 @@
+{
+ "title": "DL renewal online",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Licence *expiry* ആകാറായോ?",
+   "step": "DL expiring?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Driving licence renew ചെയ്യാൻ Parivahan Sarathi site-ൽ *online* apply ചെയ്യാം.",
+   "step": "Sarathi online",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "State തിരഞ്ഞെടുത്ത്, driving licence services-ൽ Renewal of DL *select* ചെയ്യൂ.",
+   "step": "Renewal of DL",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "നാൽപത് വയസ്സ് കഴിഞ്ഞവർക്ക് doctor-ന്റെ medical certificate, Form 1A, *വേണം*.",
+   "step": "40+? Form 1A",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Photo, signature upload ചെയ്ത് fee *അടയ്ക്കൂ*.",
+   "step": "Upload & pay",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Rules state അനുസരിച്ച് മാറും. ഏറെ വൈകരുത്, expiry-ക്ക് മുമ്പേ *apply* ചെയ്യൂ.",
+   "step": "Apply on time",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "DL renewal on sarathi.parivahan.gov.in: select state, driving licence services, Renewal of DL; Form 1A medical certificate for 40+; upload photo/signature, pay fee; process varies by state",
+   "url": "https://www.autocarindia.com/auto-features/renewing-driving-licence-online-process-fees-explained-441329"
+  },
+  {
+   "claim": "DL renewal documents",
+   "url": "https://www.bankbazaar.com/driving-licence/dl-renewal.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "expiry",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "select",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "വേണം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

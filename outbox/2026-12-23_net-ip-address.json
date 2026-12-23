@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-23T10:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-23_net-ip-address.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-23_net-ip-address_thumb.jpg",
+ "title": "IP address എന്താണ്? Public vs Private 📍 #shorts",
+ "description": "IP address എന്താണ്? Public vs Private 📍\n\n🔸 Internet-ലെ ഓരോ device-നും ഒരു നമ്പർ വിലാസം: IP address.\n🔸 വീട്ടിലെ Wi-Fi-ക്കുള്ളിൽ ഓരോ device-നും private IP (ഉദാ: 192.168.x.x, 10.x.x.x).\n🔸 പുറം ലോകം കാണുന്നത് router-ന്റെ ഒറ്റ public IP.\n🔸 ഫ്ലാറ്റ് നമ്പർ = private, ബിൽഡിംഗ് അഡ്രസ്സ് = public.\n🔸 Private നമ്പറുകൾ പല വീടുകളിലും ഒരേപോലെ വരാം, പ്രശ്നമില്ല.\n(Video-യിലെ IP നമ്പറുകൾ demo ആണ്.)\n\nAn IP address is a device's number address on a network. Inside your home Wi-Fi each device gets a private IP (RFC 1918 ranges such as 192.168.x.x and 10.x.x.x); the outside world sees your router's single public IP. Private addresses are not routed on the Internet and can be reused in any number of homes.\n\nSources: RFC 1918 (IETF), IANA private-use addresses.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #ipaddress #networking #techmalayalam #403unlocked",
+ "caption": "IP address എന്താണ്? Public vs Private 📍\n\n🔸 Internet-ലെ ഓരോ device-നും ഒരു നമ്പർ വിലാസം: IP address.\n🔸 വീട്ടിലെ Wi-Fi-ക്കുള്ളിൽ ഓരോ device-നും private IP (ഉദാ: 192.168.x.x, 10.x.x.x).\n🔸 പുറം ലോകം കാണുന്നത് router-ന്റെ ഒറ്റ public IP.\n🔸 ഫ്ലാറ്റ് നമ്പർ = private, ബിൽഡിംഗ് അഡ്രസ്സ് = public.\n🔸 Private നമ്പറുകൾ പല വീടുകളിലും ഒരേപോലെ വരാം, പ്രശ്നമില്ല.\n(Video-യിലെ IP നമ്പറുകൾ demo ആണ്.)\n\nAn IP address is a device's number address on a network. Inside your home Wi-Fi each device gets a private IP (RFC 1918 ranges such as 192.168.x.x and 10.x.x.x); the outside world sees your router's single public IP. Private addresses are not routed on the Internet and can be reused in any number of homes.\n\nSources: RFC 1918 (IETF), IANA private-use addresses.\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #ipaddress #networking #techmalayalam #403unlocked",
+ "tags": [
+  "what is ip address",
+  "public vs private ip",
+  "192.168 ip",
+  "networking malayalam",
+  "ip address malayalam",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

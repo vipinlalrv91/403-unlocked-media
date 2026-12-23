@@ -1,0 +1,122 @@
+{
+ "title": "ചെന്നായ വന്നേ!",
+ "label": "ചെന്നായ വന്നേ!",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ഗ്രാമത്തിൽ ഉണ്ണി എന്ന ഒരു കുട്ടി ഉണ്ടായിരുന്നു. എല്ലാ ദിവസവും അവൻ ആടുകളെ കുന്നിൻമുകളിൽ മേയ്ക്കാൻ കൊണ്ടുപോകും.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം ഉണ്ണിക്ക് വല്ലാതെ ബോറടിച്ചു. ഒരു തമാശ കാണിക്കാം എന്ന് അവൻ *വിചാരിച്ചു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ചെന്നായ! ചെന്നായ! ഓടി വരണേ, ചെന്നായ വന്നേ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഗ്രാമത്തിലെ ആളുകൾ പണി നിർത്തി ഓടിക്കിതച്ചെത്തി. പക്ഷേ അവിടെ ഒരു ചെന്നായയും *ഇല്ല*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഹഹഹ! ഞാൻ വെറുതെ പറഞ്ഞതാ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഉണ്ണീ, കള്ളം പറയുന്നത് ഒട്ടും നല്ലതല്ല!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കുറച്ചു ദിവസം കഴിഞ്ഞ് അവൻ വീണ്ടും അതേ തമാശ കാണിച്ചു. ആളുകൾ വീണ്ടും ഓടിയെത്തി, വീണ്ടും *പറ്റിക്കപ്പെട്ടു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ഒരു വൈകുന്നേരം, ശരിക്കും ഒരു ചെന്നായ കാട്ടിൽ നിന്ന് *വന്നു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "ചെന്നായ! സത്യമായും ചെന്നായ! ആരെങ്കിലും വരണേ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "പക്ഷേ ഇത്തവണ ആരും വന്നില്ല. ഉണ്ണി വീണ്ടും കള്ളം പറയുകയാണെന്ന് അവർ കരുതി. പേടിച്ച ആടുകൾ നാലുപാടും *ഓടിപ്പോയി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "ഉണ്ണി കരഞ്ഞുകൊണ്ട് ഗ്രാമത്തിലെത്തി. എല്ലാവരും ചേർന്ന് ആടുകളെ തിരഞ്ഞ് കണ്ടെത്തി. അന്നുമുതൽ ഉണ്ണി ഒരിക്കലും കള്ളം *പറഞ്ഞിട്ടില്ല*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "കള്ളം പറയുന്നവരെ, സത്യം പറയുമ്പോഴും ആരും വിശ്വസിക്കില്ല. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Boy Who Cried Wolf (public domain), retold in our own words for kids; gentle version (the sheep scatter and are all found safe, no one is hurt)",
+   "url": "https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "വിചാരിച്ചു.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഇല്ല!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "വന്നു!",
+   "kind": "thump",
+   "db": -10
+  },
+  {
+   "beat": "b10",
+   "word": "ഓടിപ്പോയി.",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

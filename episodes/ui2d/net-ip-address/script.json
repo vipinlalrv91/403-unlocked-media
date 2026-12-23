@@ -1,0 +1,88 @@
+{
+ "title": "IP address",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ ഫോണിനും ഒരു *അഡ്രസ്സ്*!",
+   "step": "IP = address",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Internet-ലെ ഓരോ device-നും ഒരു നമ്പർ വിലാസമുണ്ട്. അതാണ് *IP address*.",
+   "step": "What is IP",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വീട്ടിലെ Wi-Fi-ക്കുള്ളിൽ ഓരോ device-നും ഒരു *private* IP. ഉദാഹരണം: 192.168 എന്ന് തുടങ്ങുന്നത്.",
+   "step": "Private IP",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പുറം ലോകം കാണുന്നത് router-ന്റെ ഒറ്റ *public* IP ആണ്.",
+   "step": "Public IP",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "വീട്ടിലെ ഫ്ലാറ്റ് നമ്പർ private, ബിൽഡിംഗ് അഡ്രസ്സ് public: അതുപോലെ *തന്നെ*.",
+   "step": "Flat vs building",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Private നമ്പറുകൾ പല വീടുകളിലും ഒരേപോലെ വരാം, അതിൽ *പ്രശ്നമില്ല*.",
+   "step": "Reused safely",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "RFC 1918 private ranges 10/8, 172.16/12, 192.168/16; not routed on the Internet, reused in any number of private networks",
+   "url": "https://www.rfc-editor.org/rfc/rfc1918"
+  },
+  {
+   "claim": "IANA private-use addresses",
+   "url": "https://iana.org/help/private-addresses"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "അഡ്രസ്സ്!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "private",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "public",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

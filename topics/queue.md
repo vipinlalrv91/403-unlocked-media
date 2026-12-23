@@ -112,13 +112,13 @@
 - [x] chakshu-report-fraud | Safety/Gov: report a fraud call or SMS on Chakshu (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [x] mparivahan-vehicle-check | Vehicle: before buying a used bike/car, check RC status, insurance and fitness validity in mParivahan / Parivahan 'Know your vehicle details' | verify parivahan.gov.in; show only a demo number, never a real person's plate
 - [ ] capcut-auto-captions | AI: auto captions for reels (CapCut) | verify CapCut availability in India FIRST (app was banned in India 2020); if not available, use another editor or skip
-- [ ] windows-storage-sense | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
+- [x] windows-storage-sense | posted 23 Dec | PC/Hidden: PC storage full? Storage Sense cleans temp files automatically | verify support.microsoft.com
 - [x] ceir-block-lost-phone | Hidden/Gov: block a lost or stolen phone with CEIR (Sanchar Saathi) | verify sancharsaathi.gov.in
 - [x] android-safe-mode | OS/Android: phone hang or pop-up ads? safe mode turns off downloaded apps to find the bad one | verified support.google.com/android/answer/7665064 + Samsung (posted 18 Dec)
-- [ ] dl-renewal-online | Vehicle: renew driving licence online on Sarathi (parivahan.gov.in), what needs RTO visit | verify sarathi.parivahan.gov.in; rules differ by state, say so
+- [x] dl-renewal-online | posted 23 Dec | Vehicle: renew driving licence online on Sarathi (parivahan.gov.in), what needs RTO visit | verify sarathi.parivahan.gov.in; rules differ by state, say so
 - [x] chatgpt-temporary-chat | AI/Privacy: ChatGPT Temporary Chat + turn off memory | verify help.openai.com
 - [x] imei-check-06 | Hidden: dial *#06# to see your IMEI, why to note it | universal GSMA code; verify
-- [ ] canva-magic-tools | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
+- [x] canva-magic-tools | posted 23 Dec | AI: Canva free AI tools (Magic Write / design) | verify which are free on canva.com help
 - [x] pucc-check-online | posted 22 Dec | Vehicle: check / download your PUC certificate online (Parivahan PUCC), fine if expired | verify parivahan.gov.in + current fine amount
 - [x] child-safety-two-wheeler | Vehicle/Safety: kids 9 months-4 years on a two-wheeler need a crash helmet + safety harness, speed max 40 km/h (MV Rules amendment, Feb 2022) | verify MoRTH notification / PIB before writing; say 'check current'
 - [x] android-privacy-dashboard | OS/Android: privacy dashboard: which apps used camera/mic/location in 24 h; green dot | verified android.com privacy page (posted 20 Dec)
@@ -142,7 +142,7 @@
 - [x] net-public-wifi-safety | Network/Safety: public Wi-Fi (cafe, railway): what others can see, how HTTPS protects you, avoid banking on open Wi-Fi | verify CERT-In advisories + Cloudflare/Microsoft help
 - [x] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
 - [x] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
-- [ ] net-ip-address | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
+- [x] net-ip-address | posted 23 Dec | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
 - [ ] net-what-happens-url | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
 - [ ] net-router-modem-ont | Network/Home: router vs modem vs ONT (the fibre box): what each box at home does | verify generic sources (Cloudflare/Microsoft); no ISP brands
 - [ ] net-bandwidth-latency | Network: bandwidth vs speed vs latency (ping): why 100 Mbps can still lag in games | verify Cloudflare Learning (latency, bandwidth)
