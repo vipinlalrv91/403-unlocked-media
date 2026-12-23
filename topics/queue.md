@@ -165,3 +165,11 @@
 - [x] claude-free-video | AI: make videos with free Claude (HTML artifact + screen record), owner request | done 2026-12-22
 - [x] linux-timeshift | posted 22 Dec | Linux: Timeshift system-restore snapshots (system files only, back up personal files separately) | verified github.com/linuxmint/timeshift
 - [x] claude-free-video | posted 22 Dec | AI: make videos with free Claude (HTML artifact + screen record), owner request | verified support.claude.com artifacts
+# Added 23 Dec 2026 (queue low): verify each before making
+- [ ] echallan-check-official | Vehicle: check and pay traffic challans only on the official Parivahan e-Challan site; ignore SMS links | verify echallan.parivahan.gov.in; link to fake-echallan-scam idea but new angle (how to check)
+- [ ] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
+- [ ] tyre-pressure-check | Vehicle: correct tyre pressure from the door sticker / manual, check when tyres are cold | verify manufacturer guidance (generic, no brands)
+- [ ] whatsapp-chat-lock | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
+- [ ] google-lens-translate | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
+- [ ] perplexity-vs-search | AI: when to use an AI answer engine vs normal search, check its cited sources | verify official help pages
+- [ ] password-manager-basics | Safety: why use a password manager + one strong passphrase | verify CERT-In / NCSC guidance
