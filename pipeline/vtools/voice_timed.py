@@ -76,6 +76,7 @@ for b in sc["beats"]:
     if tw is None:
         ms.VOICE = voice; ms.ENGINE = "google"; ms.tts(text, mp3, voice); tw = spread(text, dur(mp3))
     d = dur(mp3)
+    if tw and tw[-1][2] < 0.4 * d: tw = spread(text, d)  # ElevenLabs sometimes returns collapsed times
     # display words (from "say", * = hot) mapped onto the spoken word times
     disp = []
     for w in b["say"].split():   # *word* (letters only between the stars) = hot; other stars stay, e.g. *#06#
