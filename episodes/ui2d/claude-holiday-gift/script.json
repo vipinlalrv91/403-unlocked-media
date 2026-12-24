@@ -1,0 +1,96 @@
+{
+ "title": "Claude holiday gift",
+ "language": "ml",
+ "label": "AI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Claude-ന്റെ holiday *gift* എടുത്തോ?",
+   "step": "Claude holiday gift",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Paid plan ഉണ്ടെങ്കിൽ, ജനുവരി മൂന്ന് വരെ നിങ്ങളുടെ usage *ഇരട്ടി* നിൽക്കും. ഒന്നും on ആക്കേണ്ട.",
+   "step": "Gift 1: 2x usage",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "രണ്ടാമത്തെ gift, ഒരു free limit *reset*. പക്ഷേ ഡിസംബർ 25 ഉച്ചയ്ക്ക് ഒരു മണിക്ക് മുമ്പ് എടുക്കണം!",
+   "step": "Gift 2: free reset",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Claude-ൽ Settings, പിന്നെ Usage *തുറക്കൂ*. ഡിസംബർ 21-ന് മുമ്പ് എടുത്ത plan ആണെങ്കിൽ reset അവിടെ കാണാം.",
+   "step": "Settings > Usage",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Free plan-ന് ഈ gift *ഇല്ല*. Gift link എന്ന് പറഞ്ഞ് message വന്നാൽ click ചെയ്യല്ലേ!",
+   "step": "Not for Free plan",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾ Claude *എന്തിനാണ്* ഉപയോഗിക്കുന്നത്?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Claude ഉള്ള കൂട്ടുകാരന് ഇപ്പോൾ തന്നെ *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "2x usage 21 Dec 2026 11am PT to 3 Jan 2027 4pm PT on Pro, Max, Ultra, Team, seat-based Enterprise; one reset by 24 Dec 11:59pm PT (25 Dec 1:29pm IST) for plans started before 21 Dec 10am PT; Free excluded",
+   "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "gift",
+   "kind": "chime",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "ഇരട്ടി",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "reset",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "തുറക്കൂ",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ഇല്ല",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

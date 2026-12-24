@@ -193,3 +193,4 @@
 - [ ] captcha-how-it-knows | Curiosity: how does "I am not a robot" know from one click? | verify official docs of a CAPTCHA provider; counts as Google if reCAPTCHA
 - [ ] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
 - [ ] whatsapp-storage-clean | WhatsApp: phone full? Manage storage shows the biggest files first | verify faq.whatsapp.com
+- [x] claude-holiday-gift | posted 24 Dec (owner request) | AI: Claude holiday promotion, 2x usage till 3 Jan + one reset by 25 Dec 1:29 PM IST, paid plans only | verified support.claude.com 19096155
