@@ -1,0 +1,84 @@
+{
+ "title": "PhoneBox desk panel",
+ "language": "ml",
+ "label": "TOOLS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പഴയ ഫോൺ ഒരു *desk* *panel* ആക്കാം!",
+   "step": "Old phone = desk panel",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "PhoneBox എന്ന free, open-source tool. Windows, Linux, Mac എന്നിവയിൽ *പ്രവർത്തിക്കും*.",
+   "step": "PhoneBox: free + open source",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "CPU, RAM, GPU stats, music controls, shortcuts: നൂറ്റി അറുപതിലധികം *widgets*.",
+   "step": "160+ widgets",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "AI coding ചെയ്യുന്നവർക്ക്: Claude, Codex എന്നിവയുടെ quota-യും sessions-ഉം phone-ൽ *കാണാം*.",
+   "step": "AI coding quotas",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "USB cable അല്ലെങ്കിൽ Wi-Fi pairing. Root വേണ്ട, account വേണ്ട, cloud *വേണ്ട*.",
+   "step": "USB or Wi-Fi",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശ്രദ്ധിക്കുക: GitHub releases page-ൽ നിന്ന് മാത്രം *download* ചെയ്യൂ. Fake sites-ൽ malware വന്നിട്ടുണ്ട്.",
+   "step": "Official download only",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "GitHub link വേണ്ടവർ *link* എന്ന് comment ചെയ്യൂ! 403 UNLOCKED follow ചെയ്യൂ.",
+   "step": "Comment link",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "PhoneBox: MIT-licensed; old Android phone (5+) as a desk panel for Windows/Linux/macOS; 160+ widgets, templates; PC stats, AI coding quotas and sessions (Claude, Codex...), media, touch controls; USB or Wi-Fi pairing; no root, account or cloud; official downloads only from GitHub releases, a copy-cat site served a miner",
+   "url": "https://github.com/ersinkoc/phonebox"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "desk",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "widgets.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "വേണ്ട.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "link",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

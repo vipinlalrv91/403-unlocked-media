@@ -174,3 +174,4 @@
 - [ ] perplexity-vs-search | AI: when to use an AI answer engine vs normal search, check its cited sources | verify official help pages
 - [ ] password-manager-basics | Safety: why use a password manager + one strong passphrase | verify CERT-In / NCSC guidance
 - [x] linux-flathub-apps | posted 24 Dec | Linux: install free apps from Flathub (Flatpak) via Software Manager or terminal | verified flatpak.org
+- [x] phonebox-desk-panel | posted 24 Dec (owner request) | Tools: old Android phone as PC desk panel (PhoneBox, MIT) | verified github.com/ersinkoc/phonebox README
