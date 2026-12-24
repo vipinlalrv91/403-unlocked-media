@@ -142,3 +142,10 @@ coming words dim). Kid version: warm and bright, no dark or scary mood.
   jump scares or scary faces. The secret is always something ordinary and funny (a parrot, a cat, a shadow), with a warm ending and a small lesson.
 - Original stories only. Style storyflat, night palette from channels/kadha/stories/spooky-01-randu-amma/part1/room.js; characters Ammu (k.person girl), Amma (woman), Kingini (k.parrot).
 - Made on request for now; the owner has not asked for a weekly schedule. Story 01 "രണ്ട് അമ്മ": 25, 26, 27 Dec 2026.
+
+## COMEDY SONGS (made on owner request, first one 24 Dec 2026)
+Files `song-NN-*` are extras: ignore them when finding the first free moral-story day.
+Method (stories/song-01-santa-dinkadi): say.py voices each lyric line, song.py re-pitches every syllable onto an original tune (pyworld) and builds
+the drums and music in code, then writes voice.wav + timing.json; render and finish as usual (do NOT run voice_timed.py). Needs `pip install numpy scipy soundfile pyworld`.
+Check every note is voiced and within about 50 cents. If a line comes out unvoiced, rerun song.py: the pitch step can differ from run to run.
+Original lyrics and tune only; never use a film song or someone else's recording.
