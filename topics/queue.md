@@ -194,3 +194,4 @@
 - [ ] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
 - [ ] whatsapp-storage-clean | WhatsApp: phone full? Manage storage shows the biggest files first | verify faq.whatsapp.com
 - [x] claude-holiday-gift | posted 24 Dec (owner request) | AI: Claude holiday promotion, 2x usage till 3 Jan + one reset by 25 Dec 1:29 PM IST, paid plans only | verified support.claude.com 19096155
+- [x] meta-muse-india | queued 24 Dec 18:00 (owner request) | AI/WhatsApp: Meta Muse agent now in India inside WhatsApp, asks before ordering, 18+ | about.fb.com India launch post, Dec 2026

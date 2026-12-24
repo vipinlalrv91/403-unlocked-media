@@ -117,6 +117,7 @@ vehicle 141, other AI 134, Windows/Linux 124, networking 63 (best networking vid
 4. One beat before the last asks ONE real question people can answer from experience ("നിങ്ങൾക്ക് ഇങ്ങനെ call വന്നിട്ടുണ്ടോ?"). Repeat it as the first line of the caption. This is not "comment KEYWORD" bait, which stays banned.
 5. Last beat names WHO to send it to and why, then follow: "അമ്മയ്ക്കും അച്ഛനും ഇത് share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ". Keep both lines short to save voice credits.
 6. Step-by-step videos: hold a full checklist card for the last steps so it is worth saving. Plain titles, no ** marks.
+   FRIENDLY VOICE (owner 24 Dec 2026): voice_timed.py adds a [friendly] delivery tag for 403 by itself. Write lines the way a friend talks ("പേടിക്കേണ്ട കേട്ടോ!", "ശ്രദ്ധിക്കണേ"), not like a news reader. Example: episodes/ui2d/meta-muse-india/.
 7. Before voicing, grep the slug AND the idea in topics/queue.md and posted/ (chat lock was repeated on 24 Dec).
 
 Also (owner, 12 Dec 2026): include trending PC / computer / Windows topics; at least one PC video every 2 days. The daily pair can be any two of: AI tool (non-Google preferred), PC/Windows, phone trick, safety/scam, government digital service, as long as the two differ. Take lines from topics/queue.md top to bottom.

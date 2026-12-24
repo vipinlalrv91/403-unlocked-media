@@ -1,0 +1,118 @@
+{
+ "title": "Meta Muse in India",
+ "language": "ml",
+ "label": "AI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "WhatsApp-ൽ പറഞ്ഞാൽ food *വരും*!",
+   "step": "Food from a chat?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അതെ കൂട്ടുകാരേ! Meta-യുടെ പുതിയ AI, *Muse*, ഇന്ത്യയിലും എത്തി.",
+   "step": "Meta Muse in India",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വിശക്കുന്നു എന്ന് പറഞ്ഞാൽ മതി. അത് restaurant നോക്കും, compare ചെയ്യും, cart *റെഡിയാക്കും*.",
+   "step": "It builds the cart",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! Order ചെയ്യും മുമ്പ് നിങ്ങളോട് *ചോദിക്കും*. നിങ്ങൾ OK പറഞ്ഞാൽ മാത്രം!",
+   "step": "You approve first",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "WhatsApp-ൽ തന്നെ ഉപയോഗിക്കാം, വേറെ app വേണ്ട. സാധാരണ ആവശ്യങ്ങൾക്ക് *free*, പക്ഷേ 18 വയസ്സ് കഴിയണം.",
+   "step": "Inside WhatsApp, 18+",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഒരു കാര്യം ശ്രദ്ധിക്കണേ. Gmail connect ചെയ്യും മുമ്പ്, എന്തൊക്കെ കാണാൻ കൊടുക്കുന്നു എന്ന് *നോക്കൂ*.",
+   "step": "Check what you share",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "നിങ്ങളാണെങ്കിൽ ആദ്യം എന്ത് *ചോദിക്കും*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "എപ്പോഴും food order ചെയ്യുന്ന ആ കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Muse in India on iOS and WhatsApp, 18+, free for most needs, approval before purchases (read through search; page host blocked here)",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+  },
+  {
+   "claim": "Food connectors: discover, compare, build cart, track",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വരും",
+   "kind": "chime",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "Muse",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "restaurant",
+   "kind": "pop",
+   "db": -13
+  },
+  {
+   "beat": "b3",
+   "word": "compare",
+   "kind": "pop",
+   "db": -13
+  },
+  {
+   "beat": "b3",
+   "word": "cart",
+   "kind": "pop",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "OK",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "free",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
