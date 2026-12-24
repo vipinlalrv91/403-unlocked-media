@@ -104,6 +104,18 @@ never the same company two days running; prefer "wow" or "this protects you" pay
 government digital services like Sanchar Saathi, Aadhaar lock, DigiLocker). Take topics from the 12 Dec block in topics/queue.md
 in order, verifying each on official pages; skip any that can't be verified. Keep all other 403 rules.
 
+403 GROWTH (owner request 24 Dec 2026: more followers, better engagement, viral topics). Applies to every 403 video; the daily mix and schedule are unchanged.
+Evidence, public YouTube counts on 24 Dec (149 Shorts, median 151 views): WhatsApp median 545, scam/safety 424, other Android 163, Google AI 156,
+vehicle 141, other AI 134, Windows/Linux 124, networking 63 (best networking video: public Wi-Fi safety, 637). Small samples: treat as direction, re-measure monthly.
+1. Take lines of the GROWTH BLOCK at the end of topics/queue.md first for the free slot (and the vehicle slot where tagged), respecting DATE.
+2. Hook = a personal risk, loss or surprise in the viewer's own life ("പണം കിട്ടാൻ PIN വേണ്ട!"), never the feature or term name ("IP address എന്താണ്?"). Networking, PC and vehicle topics too: start from the everyday problem.
+   Never overstate: no false panic, deadline or "banned" wording.
+3. Show the pay-off visual or the problem on screen in the first second; no intro.
+4. One beat before the last asks ONE real question people can answer from experience ("നിങ്ങൾക്ക് ഇങ്ങനെ call വന്നിട്ടുണ്ടോ?"). Repeat it as the first line of the caption. This is not "comment KEYWORD" bait, which stays banned.
+5. Last beat names WHO to send it to and why, then follow: "അമ്മയ്ക്കും അച്ഛനും ഇത് share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ". Keep both lines short to save voice credits.
+6. Step-by-step videos: hold a full checklist card for the last steps so it is worth saving. Plain titles, no ** marks.
+7. Before voicing, grep the slug AND the idea in topics/queue.md and posted/ (chat lock was repeated on 24 Dec).
+
 Also (owner, 12 Dec 2026): include trending PC / computer / Windows topics; at least one PC video every 2 days. The daily pair can be any two of: AI tool (non-Google preferred), PC/Windows, phone trick, safety/scam, government digital service, as long as the two differ. Take lines from topics/queue.md top to bottom.
 
 OPERATING SYSTEMS (owner, 12 Dec 2026): one OS / Linux / Windows video every day for now (Kali Linux, Parrot OS, Linux tips, Windows tips), in topics/queue.md order; both daily 403 videos may be PC/OS.

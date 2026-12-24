@@ -144,23 +144,23 @@
 - [x] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
 - [x] net-ip-address | posted 23 Dec | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
 - [x] net-what-happens-url | posted 24 Dec | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
+- [ ] net-who-is-on-my-wifi | Network/Home: who's using my Wi-Fi? check connected devices on the router page (generic) | verify generic sources; no brands
+- [ ] net-incognito-limits | Network/Privacy: what incognito mode does NOT hide (ISP, office/school network, sites you sign in to) | verify Chrome incognito help page
+- [ ] net-hotspot-safety | Network/Mobile: mobile hotspot safety: strong password, auto-off, data limit | verify Android/iPhone help
+- [ ] net-router-default-password | Network/Home: change your router's default admin and Wi-Fi password (generic steps) | verify CERT-In advisories; no router brands
+- [ ] net-2fa-vs-otp | Network/Safety: two-step verification vs SMS OTP: why SMS is the weakest, use an authenticator app or passkey | verify CERT-In / Google/Microsoft account help
+- [ ] net-wifi-24-vs-5ghz | Network/Home: 2.4 GHz vs 5 GHz Wi-Fi: which to use in which room | verify Microsoft/Android help + generic sources
+- [ ] net-speed-test-right | Network: run a speed test the right way (cable vs Wi-Fi, which number matters) | verify TRAI MySpeed + generic sources
 - [ ] net-router-modem-ont | Network/Home: router vs modem vs ONT (the fibre box): what each box at home does | verify generic sources (Cloudflare/Microsoft); no ISP brands
 - [ ] net-bandwidth-latency | Network: bandwidth vs speed vs latency (ping): why 100 Mbps can still lag in games | verify Cloudflare Learning (latency, bandwidth)
 - [ ] net-upload-vs-download | Network: upload vs download speed: why video calls freeze when Netflix works | verify generic sources; TRAI MySpeed
 - [ ] net-proxy-vs-vpn | Network: proxy server vs VPN, the difference in one picture | verify Cloudflare Learning (what is a proxy server)
 - [ ] net-firewall | Network/PC: what is a firewall, Windows Firewall = the security guard at your PC's door | verify support.microsoft.com Windows Firewall
 - [ ] net-cookies | Network/Privacy: cookies: what websites remember about you, how to clear them | verify MDN cookies + Chrome help
-- [ ] net-incognito-limits | Network/Privacy: what incognito mode does NOT hide (ISP, office/school network, sites you sign in to) | verify Chrome incognito help page
-- [ ] net-2fa-vs-otp | Network/Safety: two-step verification vs SMS OTP: why SMS is the weakest, use an authenticator app or passkey | verify CERT-In / Google/Microsoft account help
-- [ ] net-wifi-24-vs-5ghz | Network/Home: 2.4 GHz vs 5 GHz Wi-Fi: which to use in which room | verify Microsoft/Android help + generic sources
-- [ ] net-router-default-password | Network/Home: change your router's default admin and Wi-Fi password (generic steps) | verify CERT-In advisories; no router brands
-- [ ] net-who-is-on-my-wifi | Network/Home: who's using my Wi-Fi? check connected devices on the router page (generic) | verify generic sources; no brands
-- [ ] net-speed-test-right | Network: run a speed test the right way (cable vs Wi-Fi, which number matters) | verify TRAI MySpeed + generic sources
 - [ ] net-mesh-vs-extender | Network/Home: mesh Wi-Fi vs extender for dead zones | verify generic sources; no brands
 - [ ] net-change-dns | Network: change DNS (1.1.1.1 / 8.8.8.8) for speed and safety, and when it helps | verify 1.1.1.1 + Google Public DNS docs + Windows/Android Private DNS help
 - [ ] net-4g-vs-5g | Network/Mobile: 4G vs 5G: what actually changes (speed, latency, battery) | verify DoT/TRAI + generic sources
 - [ ] net-volte-vowifi | Network/Mobile: VoLTE and VoWiFi: why calls work in no-signal rooms (Wi-Fi Calling video already done; this is the "why") | verify generic sources + Android help
-- [ ] net-hotspot-safety | Network/Mobile: mobile hotspot safety: strong password, auto-off, data limit | verify Android/iPhone help
 
 - [x] claude-free-video | AI: make videos with free Claude (HTML artifact + screen record), owner request | done 2026-12-22
 - [x] linux-timeshift | posted 22 Dec | Linux: Timeshift system-restore snapshots (system files only, back up personal files separately) | verified github.com/linuxmint/timeshift
@@ -170,8 +170,26 @@
 - [ ] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
 - [ ] tyre-pressure-check | Vehicle: correct tyre pressure from the door sticker / manual, check when tyres are cold | verify manufacturer guidance (generic, no brands)
 - [x] whatsapp-chat-lock | posted 24 Dec | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
-- [ ] google-lens-translate | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
+- [-] google-lens-translate | SKIPPED 24 Dec: already posted 19 Nov and 30 Nov | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
 - [ ] perplexity-vs-search | AI: when to use an AI answer engine vs normal search, check its cited sources | verify official help pages
 - [ ] password-manager-basics | Safety: why use a password manager + one strong passphrase | verify CERT-In / NCSC guidance
 - [x] linux-flathub-apps | posted 24 Dec | Linux: install free apps from Flathub (Flatpak) via Software Manager or terminal | verified flatpak.org
 - [x] phonebox-desk-panel | posted 24 Dec (owner request) | Tools: old Android phone as PC desk panel (PhoneBox, MIT) | verified github.com/ersinkoc/phonebox README
+
+# GROWTH BLOCK (owner request 24 Dec 2026: "viral topics"). Use BEFORE older non-networking lines. DATE = make for that day.
+# Chosen from real YouTube view counts on 24 Dec (see "403 GROWTH" in pipeline/DAILY_RUN.md). Verify each again before making.
+- [ ] ott-renewal-scam | DATE 25 Dec | Scam: "your OTT subscription expired" email/link steals card details; pay only in the official app; 1930 | Kerala Police alert reported 18 Dec (The Hindu / DT Next); no platform names or logos
+- [ ] call-forward-401-scam | DATE 26 Dec | Scam: never dial *401# + number for a caller, it forwards your calls to them; how to check call forwarding | DoT document on sancharsaathi.gov.in; do not claim a WhatsApp-hijack link unless sourced
+- [ ] wedding-invite-apk-scam | DATE 27 Dec | Scam: "wedding invitation" file ending in .apk is an app, not a card | police warnings in press (Business Standard, Digit); look for a CERT-In/I4C page
+- [ ] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
+- [ ] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
+- [ ] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
+- [ ] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
+- [ ] recycled-number-whatsapp | Curiosity: you gave up your old number, who gets it now? change number in WhatsApp/bank/Aadhaar first | verify TRAI/DoT + faq.whatsapp.com
+- [ ] photo-location-hidden | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
+- [ ] sell-old-phone-safely | Phone: before selling an old phone, the steps people forget (sign out, factory reset) | verify support.google.com / support.apple.com
+- [ ] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
+- [ ] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In
+- [ ] captcha-how-it-knows | Curiosity: how does "I am not a robot" know from one click? | verify official docs of a CAPTCHA provider; counts as Google if reCAPTCHA
+- [ ] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
+- [ ] whatsapp-storage-clean | WhatsApp: phone full? Manage storage shows the biggest files first | verify faq.whatsapp.com
