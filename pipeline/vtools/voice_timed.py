@@ -22,7 +22,11 @@ def tts_text(b):
     # Owner 13 Dec 2026: say the brand in ENGLISH ("four oh three unlocked").
     return re.sub(r"(?:403|നാനൂറ്റി\s*മൂന്ന്)\s*(?:UNLOCKED|unlocked|Unlocked|അൺലോക്ക്ഡ്)", "Four-oh-three Unlocked", t)
 
+# Owner 24 Dec 2026: 403 voice should sound friendlier. eleven_v3 delivery tag, spoken as tone, never read aloud. script.json "mood" overrides ("" = none).
+MOOD = sc.get("mood", "friendly" if ms.CHANNEL == "403" else "")
+
 def el_timed(text, voice, out):
+    if MOOD and "v3" in ms.MODEL: text = f"[{MOOD}] {text}"
     body = {"text": text, "model_id": ms.MODEL, "language_code": "ml", "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"})
@@ -35,7 +39,9 @@ def el_timed(text, voice, out):
             time.sleep(10 * (attempt + 1))
     open(out, "wb").write(base64.b64decode(d["audio_base64"]))
     al = d.get("alignment") or d.get("normalized_alignment")
-    return al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    c, a, z = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    if c and c[0] == "[" and "]" in c: k = c.index("]") + 1; c, a, z = c[k:], a[k:], z[k:]  # drop the tag from the word times
+    return c, a, z
 
 def dur(f):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
