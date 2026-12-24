@@ -1,0 +1,100 @@
+{
+ "title": "രണ്ട് അമ്മ: ഭാഗം 1",
+ "label": "രണ്ട് അമ്മ: ഭാഗം 1",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.45
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "മഴയുള്ള ഒരു രാത്രി. പെട്ടെന്ന് കറന്റ് പോയി!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അപ്പോൾ വാതിലിൽ ഒരു മുട്ട്. ടക്! ടക്! ടക്!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മോളേ, അമ്മയാ! വാതിൽ തുറക്ക്!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അമ്മു വാതിൽ തുറക്കാൻ ഓടി. അപ്പോൾ, പിന്നിൽ നിന്ന് ഒരു ശബ്ദം.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "മോളേ, തുറക്കല്ലേ! അമ്മ ഇവിടെയുണ്ട്!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അയ്യോ! രണ്ട് അമ്മയോ?",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ഏതാണ് ശരിക്കുള്ള അമ്മ? ബാക്കി കഥ നാളെ! കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b7",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b2",
+   "word": "മുട്ട്.",
+   "kind": "thump",
+   "db": -8
+  },
+  {
+   "beat": "b2",
+   "word": "ടക്!",
+   "kind": "thump",
+   "db": -8
+  },
+  {
+   "beat": "b5",
+   "word": "തുറക്കല്ലേ!",
+   "kind": "whoosh",
+   "db": -16
+  },
+  {
+   "beat": "b2",
+   "word": "ടക്!",
+   "nth": 1,
+   "kind": "thump",
+   "db": -8
+  },
+  {
+   "beat": "b2",
+   "word": "ടക്!",
+   "nth": 2,
+   "kind": "thump",
+   "db": -8
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Original story written for Kadha Petti (owner's idea: two mothers' voices)",
+   "url": ""
+  }
+ ]
+}

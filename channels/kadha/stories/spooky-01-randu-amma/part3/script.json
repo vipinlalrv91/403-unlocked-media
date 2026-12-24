@@ -1,0 +1,92 @@
+{
+ "title": "രണ്ട് അമ്മ: ഭാഗം 3",
+ "label": "രണ്ട് അമ്മ: ഭാഗം 3",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.45
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഇരുട്ടത്ത് രണ്ട് കണ്ണുകൾ! അമ്മു ടോർച്ച് അടിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അതാ, അമ്മുവിന്റെ കിങ്ങിണി തത്ത!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മോളേ, തുറക്കല്ലേ! അമ്മ ഇവിടെയുണ്ട്!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അയ്യോ കിങ്ങിണീ! നീ അമ്മയുടെ ശബ്ദം പഠിച്ചോ?",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അമ്മു ജനലിലൂടെ നോക്കി. പുറത്ത്, കുടയും പിടിച്ച് ശരിക്കുള്ള അമ്മ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "മിടുക്കി! ആരാണെന്ന് ഉറപ്പാക്കിയിട്ടേ വാതിൽ തുറക്കാവൂ.",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കറന്റ് വന്നു! എല്ലാവരും ചിരിച്ചു, ഉണ്ണിയപ്പവും തിന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "പേടിക്കും മുമ്പ്, എന്താണെന്ന് നോക്കാം. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b8",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b1",
+   "word": "അടിച്ചു.",
+   "kind": "tick",
+   "db": -8
+  },
+  {
+   "beat": "b2",
+   "word": "അതാ,",
+   "kind": "pop",
+   "db": -10
+  },
+  {
+   "beat": "b7",
+   "word": "കറന്റ്",
+   "kind": "chime",
+   "db": -12
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Original story written for Kadha Petti (owner's idea: two mothers' voices)",
+   "url": ""
+  }
+ ]
+}

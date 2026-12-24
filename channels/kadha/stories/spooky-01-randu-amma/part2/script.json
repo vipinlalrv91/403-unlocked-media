@@ -1,0 +1,74 @@
+{
+ "title": "രണ്ട് അമ്മ: ഭാഗം 2",
+ "label": "രണ്ട് അമ്മ: ഭാഗം 2",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.45
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പുറത്തും അമ്മ, അകത്തും അമ്മ! അമ്മു ഒരു സൂത്രം കണ്ടുപിടിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ശരിക്കുള്ള അമ്മ പറയൂ, എനിക്ക് ഏറ്റവും ഇഷ്ടമുള്ള പലഹാരം ഏതാ?",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഉണ്ണിയപ്പം!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഉണ്ണിയപ്പം! ഉണ്ണിയപ്പം!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "രണ്ട് ഉത്തരവും ശരി! അപ്പോൾ അടുക്കളയിൽ രണ്ട് കണ്ണുകൾ തിളങ്ങി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ആരാ? ആരാ അവിടെ?",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അമ്മു ടോർച്ച് എടുത്ത് പതുക്കെ നടന്നു. അവിടെ ആരായിരുന്നു? അവസാന ഭാഗം നാളെ! കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b7",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b5",
+   "word": "തിളങ്ങി.",
+   "kind": "pop",
+   "db": -12
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Original story written for Kadha Petti (owner's idea: two mothers' voices)",
+   "url": ""
+  }
+ ]
+}

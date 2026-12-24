@@ -18,7 +18,8 @@ beats = {b["id"]: b for b in tm["beats"]}
 for s in sc.get("sfx", []):
     b = beats.get(s.get("beat")); kind = s.get("kind", "pop")
     if not b or kind not in SFX: continue
-    hit = next((w for w in b["words"] if s.get("word", "").lower() in w["w"].lower()), None)
+    hits = [w for w in b["words"] if s.get("word", "").lower() in w["w"].lower()]  # "nth": 0-based, for repeated words
+    hit = hits[s.get("nth", 0)] if len(hits) > s.get("nth", 0) else None
     if not hit: print(f"sfx: word {s.get('word')!r} not in beat {s.get('beat')}, skipped", file=sys.stderr); continue
     inputs += ["-f", "lavfi", "-i", SFX[kind]]; n += 1
     ms = int(hit["s"] * 1000); db = s.get("db", -12)

@@ -134,3 +134,11 @@ coming words dim). Kid version: warm and bright, no dark or scary mood.
   AA6iXlJYcLQWoTQnJw8E, big/old animal F6apuaOciIF8axVr21FB. VOICE_CHANNEL=kadha python3 pipeline/beat_voice.py <dir>.
 - 60-80 s, 10-12 beats, title card on beat 1, "ഗുണപാഠം" moral card + SUBSCRIBE on the last beat.
 - First story in this style: 008 കുരങ്ങനും മുതലയും.
+
+## KIDS SPOOKY SERIES (owner, 24 Dec 2026: "horror related series clips, max 3 clips for story", "kids horror cartoon, not big horror")
+- EXTRA to the daily moral story, which continues at 19:30 every day. When looking for the first free moral-story day, IGNORE outbox/posted files named *spooky*.
+- One story = at most 3 clips, about 30 s each, on three days in a row at 18:00 IST. Parts 1 and 2 end on a question + "നാളെ"; part 3 explains it.
+- Kid-safe always (videos stay madeForKids true): a mystery feeling, never fear for its own sake. No ghosts shown as real, no blood, violence, weapons, screams,
+  jump scares or scary faces. The secret is always something ordinary and funny (a parrot, a cat, a shadow), with a warm ending and a small lesson.
+- Original stories only. Style storyflat, night palette from channels/kadha/stories/spooky-01-randu-amma/part1/room.js; characters Ammu (k.person girl), Amma (woman), Kingini (k.parrot).
+- Made on request for now; the owner has not asked for a weekly schedule. Story 01 "രണ്ട് അമ്മ": 25, 26, 27 Dec 2026.
