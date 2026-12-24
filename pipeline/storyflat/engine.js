@@ -458,6 +458,28 @@ function makeKit() {
     mouth(hx + 60, hy + 30, 22, o.mouth || 0, m);
     ctx.restore();
   };
+  k.vada = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ball(0, 0, 34, 30, '#c8842e', 0, 0.25); fillE(0, -2, 10, 9, '#6b4a2a'); fillE(-12, -12, 6, 4, 'rgba(255,240,200,0.6)'); ctx.restore(); };
+  k.crow = (x, y, s, o = {}) => { // (x,y) = body centre, faces right. o.fly, o.food (vada in beak), o.sing (beak open), o.foot (vada under foot)
+    const t = o.t || 0, col = '#3a3d47', m = o.mood || 'happy', flap = o.fly ? Math.sin(t * 10 + (o.ph || 0)) : 0;
+    ctx.save(); ctx.translate(x, y + (o.fly ? 0 : Math.sin(t * 2) * 2 * s)); ctx.scale(s, s);
+    ctx.fillStyle = shade(col, -0.2); ctx.beginPath(); ctx.moveTo(-60, -5); ctx.lineTo(-135, -25); ctx.lineTo(-130, 22); ctx.closePath(); ctx.fill();
+    if (!o.fly) { ctx.strokeStyle = '#2a2a2a'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-6, 40); ctx.lineTo(-10, 62); ctx.moveTo(14, 40); ctx.lineTo(12, 62); ctx.stroke(); }
+    if (o.foot) k.vada(20, 52, 0.8);
+    ball(0, 0, 76, 52, col); ball(26, 14, 40, 28, '#8a8f9c');
+    if (o.fly) { ctx.save(); ctx.translate(-10, -10); ctx.rotate(-0.4 - flap * 0.8); ball(-40, 0, 80, 26, shade(col, 0.1)); ctx.restore(); }
+    else ball(-16, -6, 54, 32, shade(col, -0.08), -0.2);
+    const hx = 64, hy = -42, op = o.sing ? 0.6 + 0.4 * Math.abs(Math.sin(t * 8)) : 0;
+    ball(hx, hy, 38, 36, shade(col, 0.05));
+    ctx.fillStyle = '#2a2622';
+    ctx.save(); ctx.translate(hx + 30, hy + 2); ctx.rotate(-op * 0.35); ctx.beginPath(); ctx.moveTo(0, -10); ctx.lineTo(44, 2); ctx.lineTo(0, 6); ctx.closePath(); ctx.fill(); ctx.restore();
+    ctx.save(); ctx.translate(hx + 30, hy + 8); ctx.rotate(op * 0.35); ctx.beginPath(); ctx.moveTo(0, -2); ctx.lineTo(38, 2); ctx.lineTo(0, 10); ctx.closePath(); ctx.fill(); ctx.restore();
+    if (o.food) k.vada(hx + 66, hy + 6, 0.7);
+    const bl = o.blink === undefined ? k.blink(t, x + 13) : o.blink;
+    eye(hx + 8, hy - 8, 12, o.look ?? 0.4, bl, m);
+    if (m !== 'happy' && m !== 'idea') brow(hx + 8, hy - 8, 12, m, 1);
+    fillE(hx - 6, hy + 10, 9, 6, 'rgba(240,140,150,0.35)');
+    ctx.restore();
+  };
   k.coins = (x, y, n = 6, s = 1) => { for (let i = 0; i < n; i++) { ball(x + (i % 3 - 1) * 40 * s, y - Math.floor(i / 3) * 14 * s, 26 * s, 10 * s, '#f2c14e', 0, 0.2); } };
 
   // ---------- cards ----------

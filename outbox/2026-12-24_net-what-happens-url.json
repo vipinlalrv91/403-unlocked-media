@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-24T10:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-24_net-what-happens-url.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-24_net-what-happens-url_thumb.jpg",
+ "title": "URL type ചെയ്താൽ എന്ത് നടക്കും? 5 steps ⌨️ #shorts",
+ "description": "URL type ചെയ്താൽ എന്ത് നടക്കും? 5 steps ⌨️\n\n1️⃣ DNS: പേരിന്റെ IP address കണ്ടെത്തും.\n2️⃣ ആ server-മായി connection (HTTPS ആണെങ്കിൽ encrypted).\n3️⃣ Browser request അയക്കും: ഈ page തരൂ.\n4️⃣ Server HTML, CSS, images തിരിച്ചയക്കും.\n5️⃣ Browser page വരയ്ക്കും: എല്ലാം ഒരു second-നുള്ളിൽ!\n(Video-യിലെ site, IP എന്നിവ demo ആണ്.)\n\nWhat happens when you type a URL: the browser looks up the IP address via DNS, connects to the server (encrypted with HTTPS), sends an HTTP request, receives the HTML, CSS and images, and renders the page, usually in under a second.\n\nSources: MDN Web Docs (How the web works), AWS blog (What happens when you type a URL into your browser).\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #networking #dns #http #techmalayalam #403unlocked",
+ "caption": "URL type ചെയ്താൽ എന്ത് നടക്കും? 5 steps ⌨️\n\n1️⃣ DNS: പേരിന്റെ IP address കണ്ടെത്തും.\n2️⃣ ആ server-മായി connection (HTTPS ആണെങ്കിൽ encrypted).\n3️⃣ Browser request അയക്കും: ഈ page തരൂ.\n4️⃣ Server HTML, CSS, images തിരിച്ചയക്കും.\n5️⃣ Browser page വരയ്ക്കും: എല്ലാം ഒരു second-നുള്ളിൽ!\n(Video-യിലെ site, IP എന്നിവ demo ആണ്.)\n\nWhat happens when you type a URL: the browser looks up the IP address via DNS, connects to the server (encrypted with HTTPS), sends an HTTP request, receives the HTML, CSS and images, and renders the page, usually in under a second.\n\nSources: MDN Web Docs (How the web works), AWS blog (What happens when you type a URL into your browser).\n\n🔁 Share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n\n#shorts #networking #dns #http #techmalayalam #403unlocked",
+ "tags": [
+  "what happens when you type a url",
+  "how the web works",
+  "dns http explained",
+  "networking malayalam",
+  "browser request response",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}

@@ -1,0 +1,116 @@
+{
+ "title": "കാക്കയും കുറുക്കനും",
+ "label": "കാക്കയും കുറുക്കനും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു മരക്കൊമ്പിൽ ഒരു കാക്ക ഇരിക്കുകയായിരുന്നു. അതിന്റെ കൊക്കിൽ ഒരു ചൂടുള്ള വട!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അപ്പോൾ അതുവഴി വിശന്നിരിക്കുന്ന ഒരു കുറുക്കൻ വന്നു. വട കണ്ടപ്പോൾ അവന്റെ വായിൽ *വെള്ളമൂറി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ആ വട എങ്ങനെ കിട്ടും? കുറുക്കന് ഒരു സൂത്രം *തോന്നി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "കാക്കച്ചേച്ചീ, എന്ത് ഭംഗിയാണ് നിന്റെ കറുത്ത തൂവലുകൾക്ക്!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "നിന്റെ പാട്ട് കേൾക്കാൻ എനിക്ക് വലിയ ആഗ്രഹം! ഒരു പാട്ട് പാടാമോ?",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പുകഴ്ത്തൽ കേട്ട് കാക്ക സന്തോഷിച്ചു. അവൾ കൊക്ക് തുറന്ന് ഉറക്കെ പാടി: കാ! കാ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അപ്പോൾ വട താഴേക്ക് *വീണു*! കുറുക്കൻ അത് ചാടിപ്പിടിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "നന്ദി, കാക്കച്ചേച്ചീ! ഒരു കാര്യം ഓർമ്മിച്ചോളൂ: പുകഴ്ത്തുന്നവരെ എല്ലാം വിശ്വസിക്കരുത്!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "കുറുക്കൻ വടയുമായി ഓടിപ്പോയി. കാക്ക സങ്കടത്തോടെ നോക്കിയിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഞാൻ എന്തൊരു മണ്ടിയാണ്! ഇനി ഒരിക്കലും പുകഴ്ത്തലിൽ വീഴില്ല.",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "പിറ്റേന്ന് കാക്കയ്ക്ക് മറ്റൊരു വട കിട്ടി. ഇത്തവണ അവൾ അത് കാലിൽ ഒതുക്കിപ്പിടിച്ച് സമാധാനത്തോടെ *കഴിച്ചു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "പുകഴ്ത്തലിൽ വീണുപോകരുത്. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Fox and the Crow (public domain), retold in our own words for kids with a Kerala vada; gentle ending (the crow learns and eats the next vada in peace)",
+   "url": "https://en.wikipedia.org/wiki/The_Fox_and_the_Crow_(Aesop)"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b3",
+   "word": "തോന്നി.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "വീണു!",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b11",
+   "word": "കഴിച്ചു.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "subscribe",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

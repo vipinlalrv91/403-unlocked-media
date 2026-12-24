@@ -1,0 +1,88 @@
+{
+ "title": "Linux app store Flathub",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Linux-ൽ apps എവിടെ *കിട്ടും*?",
+   "step": "Where are the apps?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Flatpak ഒരു universal app format ആണ്. Flathub അതിന്റെ വലിയ free app *store*.",
+   "step": "Flatpak + Flathub",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Linux Mint-ൽ Software Manager തുറന്ന്, app-ന്റെ പേര് *search* ചെയ്യൂ.",
+   "step": "Software Manager",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Flatpak എന്ന് കാണുന്ന version തിരഞ്ഞെടുത്ത് *Install* അമർത്തൂ.",
+   "step": "Install",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Terminal ഇഷ്ടമാണെങ്കിൽ: flatpak install flathub, പിന്നെ app-ന്റെ *ID*.",
+   "step": "Or terminal",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Trusted source-ൽ നിന്ന് മാത്രം apps *install* ചെയ്യൂ.",
+   "step": "Trusted sources only",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Flatpak universal packaging; Flathub main repository; Linux Mint Software Manager supports Flatpak; flatpak install flathub <app id>",
+   "url": "https://flatpak.org/setup/"
+  },
+  {
+   "claim": "Flatpak guide",
+   "url": "https://itsfoss.com/flatpak-guide"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കിട്ടും?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "store.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "Install",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "title": "HSRP number plate",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ number plate *ഒറിജിനലാണോ*?",
+   "step": "Is your plate real?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "High Security Registration Plate, അതായത് HSRP, tamper ചെയ്യാൻ പ്രയാസമുള്ള ഒരു *plate* ആണ്.",
+   "step": "What is HSRP",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇടത് മുകളിൽ chromium കൊണ്ടുള്ള നീല അശോകചക്ര *hologram*.",
+   "step": "Chakra hologram",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "താഴെ laser കൊണ്ട് എഴുതിയ ഒരു unique *code*.",
+   "step": "Laser code",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "വീണ്ടും ഉപയോഗിക്കാനാകാത്ത snap *lock* കൊണ്ടാണ് ഫിറ്റ് ചെയ്യുന്നത്.",
+   "step": "Snap lock",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "State-ന്റെ official അല്ലെങ്കിൽ authorised portal വഴി മാത്രം book ചെയ്യൂ. Rules state അനുസരിച്ച് *മാറും*.",
+   "step": "Book officially",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി ഓടിക്കുന്ന കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "HSRP under Rule 50 CMVR 1989: chromium Ashoka Chakra hologram top-left, laser-etched unique code, non-reusable snap locks; book through authorised vendors; state rules differ",
+   "url": "https://www.tataaig.com/knowledge-center/car-insurance/high-security-number-plate-hsrp"
+  },
+  {
+   "claim": "HSRP features",
+   "url": "https://www.icicilombard.com/motor-insurance/car-insurance/rto/blogs/all-you-need-to-know-about-high-security-registration-plates"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഒറിജിനലാണോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "hologram.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "lock",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

@@ -127,7 +127,7 @@
 - [x] digital-arrest-scam | Safety: "digital arrest" video-call scam; no such thing in law; agencies never arrest on video call; 1930 | verified I4C advisory (posted 21 Dec)
 - [x] android-tv-claude-adb | OWNER REQUEST 21 Dec: speed up Android TV with Claude Code over the same Wi-Fi (adb connect, pm disable-user, safety) | verified Google Cast docs + SSD Nodes guide (posted 21 Dec 18:00)
 - [x] own-voice-ai-voiceover | OWNER REQUEST 21 Dec: AI voice-over in your OWN voice (ElevenLabs Instant Voice Clone) + never clone actors/others without consent | verified ElevenLabs docs + Bombay HC (posted 21 Dec)
-- [ ] hsrp-number-plate | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
+- [x] hsrp-number-plate | posted 24 Dec | Vehicle: High Security Registration Plate (HSRP): what it is, how to tell a real one (chromium hologram, laser code) | verify MoRTH/state transport pages; rules and deadlines differ by state, say so; never show a real plate
 - [x] sign-in-with-google — How Sign in with Google works (posted 13 Dec, owner request)
 - [x] phone-listening-ads — Talked with friends, then got an ad? (posted 13 Dec, owner request)
 - [x] how-to-install-linux — How to install Linux (Ubuntu) step by step (posted 14 Dec, owner request)
@@ -143,7 +143,7 @@
 - [x] net-what-is-cache | Network/PC: what is cache and why clearing it fixes apps and sites | verify MDN HTTP caching + Android/Chrome help
 - [x] net-http-error-codes | Network: 403 / 404 / 500 errors explained (403 Forbidden = our name) | verify MDN HTTP status codes
 - [x] net-ip-address | posted 23 Dec | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
-- [ ] net-what-happens-url | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
+- [x] net-what-happens-url | posted 24 Dec | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
 - [ ] net-router-modem-ont | Network/Home: router vs modem vs ONT (the fibre box): what each box at home does | verify generic sources (Cloudflare/Microsoft); no ISP brands
 - [ ] net-bandwidth-latency | Network: bandwidth vs speed vs latency (ping): why 100 Mbps can still lag in games | verify Cloudflare Learning (latency, bandwidth)
 - [ ] net-upload-vs-download | Network: upload vs download speed: why video calls freeze when Netflix works | verify generic sources; TRAI MySpeed
@@ -169,7 +169,8 @@
 - [ ] echallan-check-official | Vehicle: check and pay traffic challans only on the official Parivahan e-Challan site; ignore SMS links | verify echallan.parivahan.gov.in; link to fake-echallan-scam idea but new angle (how to check)
 - [ ] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
 - [ ] tyre-pressure-check | Vehicle: correct tyre pressure from the door sticker / manual, check when tyres are cold | verify manufacturer guidance (generic, no brands)
-- [ ] whatsapp-chat-lock | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
+- [x] whatsapp-chat-lock | posted 24 Dec | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
 - [ ] google-lens-translate | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
 - [ ] perplexity-vs-search | AI: when to use an AI answer engine vs normal search, check its cited sources | verify official help pages
 - [ ] password-manager-basics | Safety: why use a password manager + one strong passphrase | verify CERT-In / NCSC guidance
+- [x] linux-flathub-apps | posted 24 Dec | Linux: install free apps from Flathub (Flatpak) via Software Manager or terminal | verified flatpak.org

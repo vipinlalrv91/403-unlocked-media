@@ -1,0 +1,88 @@
+{
+ "title": "What happens when you type a URL",
+ "language": "ml",
+ "label": "NETWORK",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "URL type ചെയ്താൽ *എന്ത്* നടക്കും?",
+   "step": "Type a URL",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒന്ന്: browser DNS-നോട് ചോദിക്കും, ഈ പേരിന്റെ IP address *എന്താണ്*?",
+   "step": "1. DNS lookup",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "രണ്ട്: ആ IP-യിലുള്ള server-മായി ഒരു *connection* ഉണ്ടാക്കും. HTTPS ആണെങ്കിൽ അത് lock ചെയ്യും.",
+   "step": "2. Connect",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "മൂന്ന്: browser ഒരു *request* അയക്കും: ഈ page തരൂ.",
+   "step": "3. Request",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "നാല്: server HTML, images എന്നിവ *തിരിച്ചയക്കും*.",
+   "step": "4. Response",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അഞ്ച്: browser അത് വായിച്ച് page *വരയ്ക്കും*. എല്ലാം ഒരു second-നുള്ളിൽ!",
+   "step": "5. Render",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Browser finds the IP via DNS, connects to the server, sends an HTTP request, receives HTML and renders the page",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+  },
+  {
+   "claim": "What happens when you type a URL into your browser",
+   "url": "https://aws.amazon.com/blogs/mobile/what-happens-when-you-type-a-url-into-your-browser"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "എന്ത്",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "connection",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "വരയ്ക്കും.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

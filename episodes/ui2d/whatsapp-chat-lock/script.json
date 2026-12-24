@@ -1,0 +1,88 @@
+{
+ "title": "WhatsApp chat lock",
+ "language": "ml",
+ "label": "PHONE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Private chat ആരും *കാണരുത്*!",
+   "step": "Hide a chat",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "WhatsApp-ൽ chat-ൽ long press ചെയ്ത്, മെനുവിൽ നിന്ന് Lock chat *select* ചെയ്യൂ.",
+   "step": "Lock chat",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇനി ആ chat തുറക്കാൻ fingerprint അല്ലെങ്കിൽ phone lock *വേണം*.",
+   "step": "Fingerprint to open",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Locked chats folder-ൽ ഒരു secret code-ഉം *സെറ്റ്* ചെയ്യാം.",
+   "step": "Secret code",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Folder hide ചെയ്താൽ, search-ൽ secret code type ചെയ്യുമ്പോൾ മാത്രം *കാണും*.",
+   "step": "Hidden folder",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശ്രദ്ധിക്കുക: unlock ചെയ്ത് clear ചെയ്താൽ ആ chats-ലെ messages *മായും*.",
+   "step": "Careful",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "WhatsApp Chat Lock: lock a chat, open with device authentication; secret code; hide Locked Chats folder, found by typing the code in search; unlocking and clearing deletes messages",
+   "url": "https://whatsapp.com/faq/en/android/28000010"
+  },
+  {
+   "claim": "Introducing secret code for chat lock",
+   "url": "https://blog.whatsapp.com/introducing-secret-code-for-chat-lock"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കാണരുത്!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "select",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "സെറ്റ്",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
