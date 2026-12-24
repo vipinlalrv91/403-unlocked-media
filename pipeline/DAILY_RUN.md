@@ -104,7 +104,10 @@ never the same company two days running; prefer "wow" or "this protects you" pay
 government digital services like Sanchar Saathi, Aadhaar lock, DigiLocker). Take topics from the 12 Dec block in topics/queue.md
 in order, verifying each on official pages; skip any that can't be verified. Keep all other 403 rules.
 
-403 GROWTH (owner request 24 Dec 2026: more followers, better engagement, viral topics). Applies to every 403 video; the daily mix and schedule are unchanged.
+403 GROWTH (owner request 24 Dec 2026: more followers, better engagement, viral topics). Applies to every 403 video; see the schedule below.
+SCHEDULE 25 Dec 2026 to 8 Jan 2027 (owner agreed 24 Dec): 2 videos a day, 13:00 and 21:00 IST: one WhatsApp or scam/safety + one surprising fact or phone trick.
+Networking, PC/OS and vehicle about 2 a week EACH, in place of the second video; their "one per day" rules are paused. DATE topics always run on their day.
+From 9 Jan: back to 4 a day (10:00, 13:00, 16:00, 21:00) and the old mix unless the owner decides otherwise; compare medians that day (223 before 12 Dec, 134 for 12-22 Dec).
 Evidence, public YouTube counts on 24 Dec (149 Shorts, median 151 views): WhatsApp median 545, scam/safety 424, other Android 163, Google AI 156,
 vehicle 141, other AI 134, Windows/Linux 124, networking 63 (best networking video: public Wi-Fi safety, 637). Small samples: treat as direction, re-measure monthly.
 1. Take lines of the GROWTH BLOCK at the end of topics/queue.md first for the free slot (and the vehicle slot where tagged), respecting DATE.
