@@ -1,0 +1,116 @@
+{
+ "title": "ഉറുമ്പും പുൽച്ചാടിയും",
+ "label": "ഉറുമ്പും പുൽച്ചാടിയും",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "വേനൽക്കാലം. ഒരു പച്ചപ്പാടത്ത് ഒരു പുൽച്ചാടി പാട്ടും പാടി ചാടിക്കളിക്കുകയായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അതുവഴി ഒരു കുഞ്ഞുറുമ്പ് വലിയൊരു നെന്മണിയും ചുമന്ന് *നടന്നുവന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഉറുമ്പേ, എന്തിനാ ഇത്ര കഷ്ടപ്പെടുന്നത്? വാ, നമുക്ക് പാടിക്കളിക്കാം!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "മഴക്കാലം വരും കൂട്ടുകാരാ! അന്ന് കഴിക്കാൻ ഞാൻ ഇപ്പോഴേ ശേഖരിക്കുകയാണ്.",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "മഴയോ? അതിന് ഇനിയും എത്ര ദിവസമുണ്ട്! ലാ ലാ ലാ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഉറുമ്പ് എന്നും പണിയെടുത്തു. അവളുടെ വീട് നെന്മണികൾ കൊണ്ട് *നിറഞ്ഞു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ഒരു ദിവസം ആകാശം കറുത്തു. ഇടിയും മഴയും *വന്നു*! പാടം മുഴുവൻ വെള്ളത്തിലായി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "പുൽച്ചാടിക്ക് തിന്നാൻ ഒന്നും കിട്ടിയില്ല. നനഞ്ഞു വിറച്ച് അവൻ ഉറുമ്പിന്റെ വാതിലിൽ *മുട്ടി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "ഉറുമ്പേ, എനിക്ക് വിശക്കുന്നു. നീ പറഞ്ഞത് ഞാൻ കേട്ടില്ല. എന്നോട് ക്ഷമിക്കൂ.",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "അകത്തേക്ക് വാ! നമുക്ക് പങ്കിട്ടു കഴിക്കാം. നീ എനിക്കൊരു പാട്ട് പാടിത്തരണം, കേട്ടോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "അടുത്ത വേനലിൽ പുൽച്ചാടിയും ഉറുമ്പിനൊപ്പം പണിയെടുത്തു. പണി കഴിഞ്ഞ് രണ്ടുപേരും ഒരുമിച്ച് *പാടി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "നാളേക്കുള്ളത് ഇന്നേ കരുതണം. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Ant and the Grasshopper (public domain), retold in our own words with a Kerala monsoon and a kind ending",
+   "url": "https://en.wikipedia.org/wiki/The_Ant_and_the_Grasshopper"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b6",
+   "word": "നിറഞ്ഞു.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b7",
+   "word": "വന്നു!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "മുട്ടി.",
+   "kind": "tick",
+   "db": -8
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

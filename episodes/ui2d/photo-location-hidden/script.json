@@ -1,0 +1,104 @@
+{
+ "title": "Photo location",
+ "language": "ml",
+ "label": "PRIVACY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു photo മതി, വീട് *കണ്ടുപിടിക്കാം*!",
+   "step": "Hidden location",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "അതെ! Camera-യിൽ location on ആണെങ്കിൽ, എടുത്ത സ്ഥലവും photo-യിൽ *save* ആകും.",
+   "step": "Saved in photo",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വീട്ടിൽ എടുത്ത photo ആ file ആയി അയച്ചാൽ, map-ലെ സ്ഥലവും കൂടെ *പോകാം*.",
+   "step": "Goes with it",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Android-ൽ Camera settings തുറന്ന്, Location tags *off* ചെയ്യൂ. ചില phone-ൽ പേര് Save location എന്നാണ്.",
+   "step": "Android",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "iPhone-ൽ share ചെയ്യുമ്പോൾ മുകളിൽ *Options* തൊട്ട്, Location off ചെയ്യൂ.",
+   "step": "iPhone",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശ്രദ്ധിക്കണേ, പഴയ photos-ൽ location അവിടെത്തന്നെ *ഉണ്ടാകും*.",
+   "step": "Old photos",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "നിങ്ങളുടെ camera-യിൽ ഇത് on ആണോ? ഇപ്പോൾ തന്നെ *നോക്കൂ*!",
+   "step": "Check now",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "എപ്പോഴും photo അയക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Camera location settings: Location tags on Samsung, Save location on Pixel; location added by the camera stays with the photo",
+   "url": "https://support.google.com/photos/answer/9921876"
+  },
+  {
+   "claim": "Locations recorded by the camera are shared with the photo; camera locations cannot be removed in Google Photos",
+   "url": "https://support.google.com/photos/answer/6153599"
+  },
+  {
+   "claim": "iPhone: Share > Options > turn off Location",
+   "url": "https://support.apple.com/guide/personal-safety/ips0d7a5df82/web"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കണ്ടുപിടിക്കാം!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "save",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "off",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "Options",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b8",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

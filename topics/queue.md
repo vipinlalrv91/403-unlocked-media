@@ -178,7 +178,7 @@
 
 # GROWTH BLOCK (owner request 24 Dec 2026: "viral topics"). Use BEFORE older non-networking lines. DATE = make for that day.
 # Chosen from real YouTube view counts on 24 Dec (see "403 GROWTH" in pipeline/DAILY_RUN.md). Verify each again before making.
-- [ ] ott-renewal-scam | DATE 25 Dec | Scam: "your OTT subscription expired" email/link steals card details; pay only in the official app; 1930 | Kerala Police alert reported 18 Dec (The Hindu / DT Next); no platform names or logos
+- [x] ott-renewal-scam | queued 25 Dec 13:00 | DATE 25 Dec | Scam: "your OTT subscription expired" email/link steals card details; pay only in the official app; 1930 | Kerala Police alert reported 18 Dec (The Hindu / DT Next); no platform names or logos
 - [ ] call-forward-401-scam | DATE 26 Dec | Scam: never dial *401# + number for a caller, it forwards your calls to them; how to check call forwarding | DoT document on sancharsaathi.gov.in; do not claim a WhatsApp-hijack link unless sourced
 - [ ] wedding-invite-apk-scam | DATE 27 Dec | Scam: "wedding invitation" file ending in .apk is an app, not a card | police warnings in press (Business Standard, Digit); look for a CERT-In/I4C page
 - [ ] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
@@ -186,7 +186,7 @@
 - [ ] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
 - [ ] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
 - [ ] recycled-number-whatsapp | Curiosity: you gave up your old number, who gets it now? change number in WhatsApp/bank/Aadhaar first | verify TRAI/DoT + faq.whatsapp.com
-- [ ] photo-location-hidden | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
+- [x] photo-location-hidden | queued 25 Dec 21:00 | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
 - [ ] sell-old-phone-safely | Phone: before selling an old phone, the steps people forget (sign out, factory reset) | verify support.google.com / support.apple.com
 - [ ] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
 - [ ] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In

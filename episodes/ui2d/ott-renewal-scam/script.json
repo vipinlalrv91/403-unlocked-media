@@ -1,0 +1,97 @@
+{
+ "title": "OTT renewal scam",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഈ email വിശ്വസിച്ചാൽ പണം *പോകും*!",
+   "step": "Fake email",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "നിങ്ങളുടെ OTT subscription തീരുന്നു, ഉടനെ *renew* ചെയ്യൂ. ഇങ്ങനെയാണ് email വരുന്നത്.",
+   "step": "The trick",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Logo-യും പേരും കണ്ടാൽ ഒറിജിനൽ പോലെ! പക്ഷേ link പോകുന്നത് *fake* page-ലേക്കാണ്.",
+   "step": "Fake page",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അവിടെ card number, CVV, പിന്നെ OTP. ഇത്രയും കൊടുത്താൽ card അവരുടെ *കയ്യിലായി*!",
+   "step": "What they steal",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! Email-ലെ link തൊടേണ്ട. OTT app നേരിട്ട് തുറന്ന് *നോക്കൂ*.",
+   "step": "Do this",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "പണം പോയാൽ ഉടനെ bank-നെ അറിയിക്കൂ, 1930-ൽ വിളിക്കൂ.",
+   "step": "Lost money?",
+   "scene": "",
+   "tts": "പണം പോയാൽ ഉടനെ bank-നെ അറിയിക്കൂ, one nine three zero-ൽ വിളിക്കൂ."
+  },
+  {
+   "id": "b7",
+   "say": "നിങ്ങൾക്ക് ഇങ്ങനെ email *വന്നിട്ടുണ്ടോ*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "വീട്ടിൽ OTT recharge ചെയ്യുന്ന ആൾക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kerala Police alert, 18 Dec 2026 (PTI): fake OTT renewal emails with logos ask for card number, expiry, CVV and OTP; renew only in the official app or website",
+   "url": "https://www.theweek.in/wire-updates/national/2026/12/18/keralam-police-flag-phishing-scam-targeting-ott-subscribers.amp.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പോകും!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "fake",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "കയ്യിലായി!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "നോക്കൂ.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b8",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
