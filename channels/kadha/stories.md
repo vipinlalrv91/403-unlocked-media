@@ -16,7 +16,7 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [x] 010 Aamayum Randu Arayannangalum (Talkative Tortoise, Panchatantra) | know when to stay quiet
 - [x] 011 Kaakkayum Kurukkanum (Fox and the Crow, Aesop) | don't fall for flattery
 - [x] 012 Uruvum Pulchaadiyum (Ant and the Grasshopper, Aesop) | work hard, plan ahead
-- [ ] 013 Nagaravasiyum Graamavasiyum Eli (Town mouse and Country mouse, Aesop) | peace over riches
+- [x] 013 Nagaravasiyum Graamavasiyum Eli (Town mouse and Country mouse, Aesop) | peace over riches
 - [ ] 014 Iru Poocchakalum Kurangum (Two cats and the monkey) | fighting helps others take advantage
 - [x] 015 Marangotti (Woodcutter and the golden axe, Aesop) | honesty is rewarded
 - [ ] 016 Kaattum Sooryanum (North Wind and the Sun, Aesop) | kindness is stronger than force

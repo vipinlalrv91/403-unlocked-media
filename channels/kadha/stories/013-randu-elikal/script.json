@@ -1,0 +1,122 @@
+{
+ "title": "പട്ടണത്തിലെ എലിയും ഗ്രാമത്തിലെ എലിയും",
+ "label": "രണ്ട് എലികൾ",
+ "language": "ml",
+ "style": {
+  "captionY": 1530,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഗ്രാമത്തിലെ ഒരു വയലിനരികിൽ ഒരു കുഞ്ഞെലി സന്തോഷത്തോടെ താമസിച്ചിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം പട്ടണത്തിൽ നിന്ന് അവന്റെ കൂട്ടുകാരൻ *വന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വാ കൂട്ടുകാരാ! ഇതാ കപ്പയും തേങ്ങയും. കഴിക്കൂ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അയ്യേ, ഇതാണോ ഭക്ഷണം? എന്റെ കൂടെ വാ. അവിടെ കേക്കും ബിരിയാണിയും ഉണ്ട്!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "രണ്ടുപേരും പട്ടണത്തിലെ വലിയ വീട്ടിലെത്തി. മേശ നിറയെ പലഹാരങ്ങൾ! കുഞ്ഞെലിയുടെ കണ്ണ് *തള്ളിപ്പോയി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "കുഞ്ഞെലി കേക്കിൽ ഒന്ന് കടിക്കാൻ തുടങ്ങിയതും, അതാ വരുന്നു ഒരു *പൂച്ച*! മ്യാവൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ഓടിക്കോ! ഇവിടെ എന്നും ഇങ്ങനെയാ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "രണ്ടുപേരും ഒരു കുഞ്ഞു പൊത്തിൽ ഒളിച്ചു. പൂച്ച പുറത്ത് കാവലിരുന്നു. ഒടുവിൽ അത് *ഉറങ്ങിപ്പോയി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "കൂട്ടുകാരാ, നിന്റെ കേക്ക് നല്ലതാണ്. പക്ഷേ പേടിച്ചു കഴിക്കാൻ എനിക്ക് വയ്യ. ഞാൻ വീട്ടിലേക്ക് പോവുകയാ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "കുഞ്ഞെലി തന്റെ വയലിലേക്ക് മടങ്ങി. നിലാവത്തിരുന്ന് സമാധാനത്തോടെ കപ്പ *കഴിച്ചു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "ഹായ്! എന്റെ കപ്പയ്ക്ക് എന്തൊരു സ്വാദ്!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "സമാധാനമാണ് ഏറ്റവും വലിയ സമ്പത്ത്. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Town Mouse and the Country Mouse (public domain), retold in our own words with Kerala food",
+   "url": "https://en.wikipedia.org/wiki/The_Town_Mouse_and_the_Country_Mouse"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "വന്നു.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "തള്ളിപ്പോയി.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b6",
+   "word": "പൂച്ച!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b10",
+   "word": "കഴിച്ചു.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

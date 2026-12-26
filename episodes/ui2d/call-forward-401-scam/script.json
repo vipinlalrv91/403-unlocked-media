@@ -1,0 +1,94 @@
+{
+ "title": "Call forwarding scam",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ calls മറ്റൊരാൾക്ക് *പോകും*!",
+   "step": "Calls stolen",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "SIM-ന് problem ഉണ്ട്, ഈ code ഒന്ന് dial ചെയ്യൂ. ഇങ്ങനെ ഒരു call *വരാം*.",
+   "step": "The call",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Star 401 hash, പിന്നെ ഒരു number. അത് dial ചെയ്താൽ calls അവരുടെ phone-ലേക്ക് *forward* ആകാം!",
+   "step": "The code",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഒരു telecom company-യും ഇത് dial ചെയ്യാൻ *പറയില്ല*, കേട്ടോ!",
+   "step": "Remember",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Phone settings-ൽ Call forwarding തുറന്ന്, അറിയാത്ത number ഉണ്ടെങ്കിൽ *off* ചെയ്യൂ.",
+   "step": "Check now",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളോട് ആരെങ്കിലും code dial ചെയ്യാൻ *പറഞ്ഞിട്ടുണ്ടോ*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അച്ഛനും അമ്മയ്ക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "DoT/PIB: do not dial *401# + unknown number; it forwards all calls; telecom providers never ask for it; check call forwarding in settings",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1995304"
+  },
+  {
+   "claim": "DoT order 28 Mar 2024: USSD call forwarding to be discontinued from 15 Apr 2024 till further notice",
+   "url": "https://dot.gov.in/sites/default/files/28032024%20ussd.pdf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പോകും!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "forward",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "പറയില്ല,",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b5",
+   "word": "off",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

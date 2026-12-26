@@ -1,0 +1,100 @@
+{
+ "title": "Who is on my Wi-Fi",
+ "language": "ml",
+ "label": "HOME WI-FI",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ Wi-Fi അയൽക്കാരൻ *ഉപയോഗിക്കുന്നുണ്ടോ*?",
+   "step": "Free rider?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Wi-Fi എന്നും slow ആണോ? Password പലർക്കും കൊടുത്തതാകാം *കാരണം*.",
+   "step": "Why slow",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Router-ന്റെ app തുറക്കൂ. Connected devices എന്ന *list* നോക്കൂ.",
+   "step": "Open the list",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "TV, laptop, phone, ഓരോന്നും എണ്ണി നോക്കൂ. അറിയാത്ത ഒന്ന് *കണ്ടോ*?",
+   "step": "Count devices",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പേടിക്കേണ്ട! ചിലപ്പോൾ അത് നിങ്ങളുടെ smart bulb *ആയിരിക്കും*.",
+   "step": "Don't panic",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "സംശയം ഉണ്ടെങ്കിൽ Wi-Fi password *മാറ്റൂ*. എല്ലാവരും പുറത്താകും, നിങ്ങളുടെ devices മാത്രം വീണ്ടും connect ചെയ്യൂ.",
+   "step": "Change password",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "നിങ്ങളുടെ Wi-Fi-ൽ എത്ര devices *ഉണ്ട്*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "Wi-Fi password ചോദിക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Secure home Wi-Fi: strong unique password, WPA2/WPA3, guest network",
+   "url": "https://consumer.ftc.gov/node/298690"
+  },
+  {
+   "claim": "Home network security",
+   "url": "https://www.cisa.gov/tips/st15-002"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ഉപയോഗിക്കുന്നുണ്ടോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "list",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "കണ്ടോ?",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b6",
+   "word": "മാറ്റൂ.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b8",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

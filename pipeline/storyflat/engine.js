@@ -419,6 +419,37 @@ function makeKit() {
   };
   k.grain = (x, y, s = 1, rot = -0.4) => { ball(x, y, 40 * s, 19 * s, '#e3b64a', rot, 0.2); ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.strokeStyle = '#b98a2c'; ctx.lineWidth = 3 * s; ctx.beginPath(); ctx.moveTo(-28 * s, 2 * s); ctx.lineTo(28 * s, 2 * s); ctx.stroke(); ctx.restore(); };
   k.rain = (t, a = 0.5, n = 70) => { ctx.strokeStyle = `rgba(215,232,245,${a})`; ctx.lineWidth = 5; ctx.lineCap = 'round'; for (let i = 0; i < n; i++) { const rx = rnd(i) * (W + 200), ry = (rnd(i + 50) * H + t * (1500 + rnd(i + 9) * 500)) % (H + 100) - 50; ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 12, ry + 58); ctx.stroke(); } };
+  k.mouse = (x, y, s, o = {}) => { // (x,y) = ground, standing on two legs, faces right. o.col fur, o.scarf / o.hat colour, o.walk, o.run, o.food(x,y) draws in hand, o.armsUp
+    const t = o.t || 0, f = o.col || '#a98a6e', lt = '#f3e3cf', m = o.mood || 'happy', w = o.walk || o.run ? Math.sin(t * (o.run ? 22 : 11)) : 0;
+    ctx.save(); ctx.translate(x, y - Math.abs(w) * 10 * s); ctx.scale(s, s); if (o.run) ctx.rotate(0.14); ctx.lineCap = 'round';
+    ctx.strokeStyle = '#e0a694'; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(-40, -30); ctx.bezierCurveTo(-120, -10, -110, -100, -160, -90 + Math.sin(t * 3) * 14); ctx.stroke();
+    ball(-22 + w * 20, -8, 28, 13, '#e0a694'); ball(24 - w * 20, -8, 28, 13, '#e0a694'); ball(0, -72, 58, 68, f); ball(12, -64, 36, 50, lt);
+    const hx = 12, hy = -172; ball(hx - 56, hy - 54, 42, 44, f); fillE(hx - 54, hy - 52, 27, 29, '#efb5ab'); ball(hx + 44, hy - 60, 40, 42, f); fillE(hx + 45, hy - 58, 25, 27, '#efb5ab');
+    ball(hx, hy, 66, 58, f); ball(hx + 40, hy + 14, 42, 30, lt); ball(hx + 80, hy + 6, 11, 10, '#e58a8a');
+    ctx.strokeStyle = 'rgba(80,50,40,0.5)'; ctx.lineWidth = 3; [-8, 2, 12].forEach((q) => { ctx.beginPath(); ctx.moveTo(hx + 52, hy + 18 + q * 0.4); ctx.lineTo(hx + 104, hy + 18 + q * 1.6); ctx.stroke(); });
+    const bl = o.blink === undefined ? k.blink(t, x * 0.01) : o.blink; eye(hx - 6, hy - 12, 15, o.look ?? 0.4, bl, m); eye(hx + 36, hy - 14, 15, o.look ?? 0.4, bl, m);
+    if (m !== 'happy') { brow(hx - 6, hy - 12, 15, m, -1); brow(hx + 36, hy - 14, 15, m, 1); }
+    mouth(hx + 40, hy + 28, 26, o.mouth || 0, m); fillE(hx - 22, hy + 16, 11, 7, 'rgba(240,120,110,0.35)');
+    if (o.scarf) { ball(6, -122, 52, 15, o.scarf); ball(-30, -98, 14, 32, shade(o.scarf, -0.1), 0.3); }
+    if (o.hat) { ctx.fillStyle = o.hat; ctx.beginPath(); ctx.roundRect(hx - 40, hy - 118, 76, 58, 10); ctx.fill(); ball(hx - 2, hy - 60, 66, 12, shade(o.hat, -0.12)); ctx.fillStyle = '#f2c14e'; ctx.fillRect(hx - 40, hy - 80, 76, 11); }
+    ctx.strokeStyle = shade(f, -0.08); ctx.lineWidth = 20; const up = o.armsUp ? 1 : 0; ctx.beginPath(); ctx.moveTo(-36, -100); ctx.lineTo(-62 - up * 6, -66 - up * 92 + w * 10); ctx.stroke(); ctx.beginPath(); ctx.moveTo(36, -100); ctx.lineTo(74, -84 - up * 80 - w * 10); ctx.stroke(); ball(76, -84 - up * 80 - w * 10, 13, 12, '#e0a694'); if (o.food) o.food(92, -96);
+    ctx.restore();
+  };
+  k.cat = (x, y, s, o = {}) => { // friendly round cat, (x,y) = ground, sitting, faces the viewer/right. o.col, o.sleep, o.paw 0..1, o.mouth
+    const t = o.t || 0, f = o.col || '#e8a04c', dk = shade(f, -0.18), lt = '#fbeedb', m = o.mood || 'happy', br = Math.sin(t * 2) * 3;
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.lineCap = 'round';
+    ctx.strokeStyle = f; ctx.lineWidth = 34; ctx.beginPath(); ctx.moveTo(-90, -40); ctx.bezierCurveTo(-210, -30, -190, -170, -150, -190 + Math.sin(t * 2.4) * 16); ctx.stroke();
+    ball(0, -110, 112, 118 + br, f); ball(6, -92, 66, 84, lt); [[-1, 0], [1, 1]].forEach(([q]) => ball(q * 62, -20, 46, 26, f));
+    const hx = 8, hy = o.sleep ? -222 + br : -268 + br; [[-1], [1]].forEach(([q]) => { ctx.fillStyle = dk; ctx.beginPath(); ctx.moveTo(hx + q * 30, hy - 72); ctx.lineTo(hx + q * 84, hy - 136); ctx.lineTo(hx + q * 100, hy - 34); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#f0b2a4'; ctx.beginPath(); ctx.moveTo(hx + q * 48, hy - 72); ctx.lineTo(hx + q * 78, hy - 108); ctx.lineTo(hx + q * 88, hy - 50); ctx.closePath(); ctx.fill(); });
+    ball(hx, hy, 114, 94, f); ctx.strokeStyle = dk; ctx.lineWidth = 11; [-24, 0, 24].forEach((q) => { ctx.beginPath(); ctx.moveTo(hx + q, hy - 86); ctx.lineTo(hx + q * 0.8, hy - 58); ctx.stroke(); });
+    ball(hx - 22, hy + 34, 36, 28, lt); ball(hx + 22, hy + 34, 36, 28, lt); ball(hx, hy + 16, 13, 10, '#e58a8a');
+    const bl = o.sleep ? 1 : o.blink === undefined ? k.blink(t, 3) : o.blink; eye(hx - 44, hy - 10, 23, o.look || 0, bl, m); eye(hx + 44, hy - 10, 23, o.look || 0, bl, m); if (!o.sleep && m !== 'happy') { brow(hx - 44, hy - 10, 23, m, -1); brow(hx + 44, hy - 10, 23, m, 1); }
+    mouth(hx, hy + 40, 34, o.mouth || 0, o.sleep ? 'happy' : m); ctx.strokeStyle = 'rgba(90,60,40,0.45)'; ctx.lineWidth = 4; [-1, 1].forEach((q) => [-8, 8].forEach((e) => { ctx.beginPath(); ctx.moveTo(hx + q * 52, hy + 30 + e * 0.5); ctx.lineTo(hx + q * 126, hy + 26 + e * 1.8); ctx.stroke(); }));
+    const pw = o.paw || 0; ball(-34, -30, 24, 34, lt); ctx.strokeStyle = f; ctx.lineWidth = 40; ctx.beginPath(); ctx.moveTo(56, -120); ctx.lineTo(56 + pw * 70, -40 - pw * 150); ctx.stroke(); ball(56 + pw * 72, -34 - pw * 158, 27, 25, lt);
+    ctx.restore();
+  };
+  k.kappa = (x, y, s = 1) => { ball(x, y, 62 * s, 24 * s, '#8a5a3a', -0.15, 0.2); ball(x + 34 * s, y - 5 * s, 24 * s, 22 * s, '#fbf5e6', -0.15, 0.06); };
+  k.cake = (x, y, s = 1) => { ctx.fillStyle = '#7a4526'; ctx.beginPath(); ctx.roundRect(x - 85 * s, y - 95 * s, 170 * s, 95 * s, 16 * s); ctx.fill(); ctx.fillStyle = '#fbf0e0'; ctx.beginPath(); ctx.roundRect(x - 85 * s, y - 104 * s, 170 * s, 38 * s, 18 * s); ctx.fill(); [-50, 0, 50].forEach((q) => ball(x + q * s, y - 112 * s, 14 * s, 14 * s, '#e0343f')); };
   k.dove = (x, y, s, o = {}) => { // (x,y) = body centre, faces right. o.fly flaps wings
     const t = o.t || 0, col = '#c9ccd6', m = o.mood || 'happy', flap = o.fly ? Math.sin(t * 10 + (o.ph || 0)) : 0;
     ctx.save(); ctx.translate(x, y + (o.fly ? 0 : Math.sin(t * 2) * 2 * s)); ctx.scale(s, s);
