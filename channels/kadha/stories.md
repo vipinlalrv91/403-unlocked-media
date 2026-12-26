@@ -24,4 +24,14 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [ ] 018 Praavukalum Valayum (Doves and the net, Panchatantra/Hitopadesha) | unity is strength
 - [ ] 019 Bhaagyamillatha Brahmananum Kalappayum (Day-dreamer and the pot) | don't count chickens
 - [ ] 020 Tenali Raman story (public domain folk tale) | cleverness and fairness
+- [ ] 021 Naayayum Nizhalum (The Dog and his Reflection, Aesop) | greed loses what you have
+- [ ] 022 Oru Kettu Vadikal (The Bundle of Sticks, Aesop) | unity is strength at home
+- [ ] 023 Paalkkaari Penkutti (The Milkmaid and her Pail, Aesop) | finish today's work before dreaming
+- [ ] 024 Kurukkanum Kokkum (The Fox and the Stork, Aesop) | treat others as you want to be treated
+- [ ] 025 Aanayum Elikalum (The Elephants and the Mice, Panchatantra) | small friends can do big things
+- [ ] 026 Uppu Chumanna Kazhutha (The Salt Donkey, Aesop) | don't cheat at work
+- [ ] 027 Naalu Koottukaar (Crow, mouse, tortoise and deer, Panchatantra) | friends help in trouble
+- [ ] 028 Mayilum Kokkum (The Peacock and the Crane, Aesop) | everyone has their own beauty
+- [ ] 029 Akbar Birbal: Neelamulla Vara (the longer line, folk tale) | grow yourself, don't cut others down
+- [ ] 030 Karshakanum Nidhiyum (The Farmer and his Sons, Aesop) | hard work is the real treasure
 (When fewer than 7 unchecked remain, add more from the same public-domain sources or write originals set in Kerala.)
