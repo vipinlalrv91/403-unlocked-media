@@ -1,0 +1,98 @@
+{
+ "title": "Why airplane mode",
+ "language": "ml",
+ "label": "CURIOUS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Flight-ൽ airplane mode മറന്നാൽ *എന്താകും*?",
+   "step": "Forgot it?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "പേടിക്കേണ്ട! ഒരു phone കാരണം വിമാനം *വീണതായി* തെളിവില്ല.",
+   "step": "No panic",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "പക്ഷേ മുകളിൽ phone tower കിട്ടാൻ കഷ്ടപ്പെടും. Signal power കൂട്ടും, battery വേഗം *തീരും*.",
+   "step": "Battery drain",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ആ signal pilot-ന്റെ headset-ൽ ഒരു മൂളൽ *ഉണ്ടാക്കാം*. Landing സമയത്ത് അത് ശല്യമാണ്.",
+   "step": "Pilot's headset",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "അതുകൊണ്ട് ഇത് ഒരു മുൻകരുതൽ. Airline അനുവദിച്ചാൽ Wi-Fi-യും Bluetooth-ഉം *on* ചെയ്യാം.",
+   "step": "What you can use",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "സത്യം പറ, നിങ്ങൾ airplane mode *ഇടാറുണ്ടോ*?",
+   "step": "Be honest",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അടുത്ത് flight കയറുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "EASA: flight mode, is it still needed?",
+   "url": "https://www.easa.europa.eu/en/node/143968"
+  },
+  {
+   "claim": "Why airplane mode: precaution, FAA studies found no evidence of system interference",
+   "url": "https://www.popsci.com/science/is-airplane-mode-necessary/"
+  },
+  {
+   "claim": "Pilot explains headset interference",
+   "url": "https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "എന്താകും?",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "തീരും.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b4",
+   "word": "ഉണ്ടാക്കാം.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "on",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

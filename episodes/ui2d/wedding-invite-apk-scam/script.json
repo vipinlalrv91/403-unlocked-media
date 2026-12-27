@@ -1,0 +1,99 @@
+{
+ "title": "Wedding invite APK scam",
+ "language": "ml",
+ "label": "SAFETY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഈ കല്യാണക്കുറി തുറക്കല്ലേ, *പണിയാകും*!",
+   "step": "Fake invite",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "WhatsApp-ൽ ഒരു കല്യാണക്കുറി വരും. File-ന്റെ പേര് അവസാനിക്കുന്നത് dot *APK* എന്നായിരിക്കും.",
+   "step": "Check the name",
+   "scene": "",
+   "tts": "WhatsApp-ൽ ഒരു കല്യാണക്കുറി വരും. File-ന്റെ പേര് അവസാനിക്കുന്നത് dot A P K എന്നായിരിക്കും."
+  },
+  {
+   "id": "b3",
+   "say": "അത് card അല്ല കേട്ടോ, ഒരു *app* ആണ്! Install ചെയ്താൽ phone-ലെ വിവരങ്ങൾ ചോർത്താം, പണവും പോകാം.",
+   "step": "It is an app",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ശരിക്കുള്ള card photo, PDF, അല്ലെങ്കിൽ video *ആയിരിക്കും*. ഒന്നും install ചെയ്യേണ്ട.",
+   "step": "Real invite",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "സംശയം തോന്നിയാൽ അയച്ച ആളെ ഒന്ന് *വിളിക്കൂ*. അവരുടെ phone hack ആയതാകാം.",
+   "step": "Call them",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾക്ക് ഇങ്ങനെ ഒരു file *വന്നിട്ടുണ്ടോ*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Family group-ൽ ഇത് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Rajasthan Police warning on wedding-invite APK scams, April 2026",
+   "url": "https://theprint.in/india/rajasthan-police-warns-against-scams-through-wedding-invites-on-whatsapp/2914411/"
+  },
+  {
+   "claim": "Maharashtra Cyber Police warning",
+   "url": "https://www.freepressjournal.in/mumbai/maharashtra-cyber-police-warn-citizens-of-wedding-invitation-scam-leading-to-malware-financial-losses-check-details"
+  },
+  {
+   "claim": "A file ending in .apk is an app, not an invitation",
+   "url": "https://www.wionews.com/technology/whatsapp-wedding-card-scam-one-apk-file-could-put-your-phone-and-bank-account-at-risk-1797934680149"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പണിയാകും!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "APK",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b3",
+   "word": "app",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b5",
+   "word": "വിളിക്കൂ.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

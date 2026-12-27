@@ -180,7 +180,7 @@
 # Chosen from real YouTube view counts on 24 Dec (see "403 GROWTH" in pipeline/DAILY_RUN.md). Verify each again before making.
 - [x] ott-renewal-scam | queued 25 Dec 13:00 | DATE 25 Dec | Scam: "your OTT subscription expired" email/link steals card details; pay only in the official app; 1930 | Kerala Police alert reported 18 Dec (The Hindu / DT Next); no platform names or logos
 - [x] call-forward-401-scam | queued 26 Dec 13:00 | DATE 26 Dec | Scam: never dial *401# + number for a caller, it forwards your calls to them; how to check call forwarding | DoT document on sancharsaathi.gov.in; do not claim a WhatsApp-hijack link unless sourced
-- [ ] wedding-invite-apk-scam | DATE 27 Dec | Scam: "wedding invitation" file ending in .apk is an app, not a card | police warnings in press (Business Standard, Digit); look for a CERT-In/I4C page
+- [x] wedding-invite-apk-scam | DATE 27 Dec | Scam: "wedding invitation" file ending in .apk is an app, not a card | police warnings in press (Business Standard, Digit); look for a CERT-In/I4C page
 - [ ] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
 - [ ] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
 - [ ] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
@@ -191,7 +191,7 @@
 - [ ] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
 - [ ] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In
 - [ ] captcha-how-it-knows | Curiosity: how does "I am not a robot" know from one click? | verify official docs of a CAPTCHA provider; counts as Google if reCAPTCHA
-- [ ] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
+- [x] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
 - [ ] whatsapp-storage-clean | WhatsApp: phone full? Manage storage shows the biggest files first | verify faq.whatsapp.com
 - [x] claude-holiday-gift | posted 24 Dec (owner request) | AI: Claude holiday promotion, 2x usage till 3 Jan + one reset by 25 Dec 1:29 PM IST, paid plans only | verified support.claude.com 19096155
 - [x] meta-muse-india | queued 24 Dec 18:00 (owner request) | AI/WhatsApp: Meta Muse agent now in India inside WhatsApp, asks before ordering, 18+ | about.fb.com India launch post, Dec 2026

@@ -1,0 +1,128 @@
+{
+ "title": "രണ്ട് പൂച്ചകളും കുരങ്ങനും",
+ "label": "രണ്ട് പൂച്ചകളും കുരങ്ങനും",
+ "language": "ml",
+ "style": {
+  "captionY": 1610,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ഗ്രാമത്തിൽ രണ്ട് പൂച്ചകൾ ഉണ്ടായിരുന്നു. അവർ വലിയ കൂട്ടുകാരായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം അവർക്ക് വഴിയിൽ നിന്ന് ഒരു നെയ്യപ്പം *കിട്ടി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഞാനാണ് ആദ്യം കണ്ടത്! ഇത് എന്റേതാ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അല്ല! ഞാനാണ് എടുത്തത്! ഇത് എനിക്കാ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "വഴക്ക് കേട്ട് മരത്തിൽ നിന്ന് ഒരു കുരങ്ങൻ ചാടിയിറങ്ങി. അവന്റെ കയ്യിൽ ഒരു *തുലാസും*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "വഴക്ക് വേണ്ട മക്കളേ! ഞാൻ ഇത് തുല്യമായി പങ്കിട്ട് തരാം.",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കുരങ്ങൻ അപ്പം രണ്ടാക്കി തുലാസിൽ വെച്ചു. ഒരു വശം *താഴ്ന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "അയ്യോ, ഇത് കൂടിപ്പോയി! ഞാൻ ഒന്ന് കടിച്ച് ശരിയാക്കാം. ങാ, ഇപ്പോൾ മറ്റേത് കൂടി!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അങ്ങനെ കടിച്ചു കടിച്ച്, ഒടുവിൽ ഒരു കുഞ്ഞു കഷണം മാത്രം ബാക്കിയായി. അതും അവൻ *വിഴുങ്ങി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഇത് എന്റെ കൂലി! നന്ദി മക്കളേ, ഞാൻ പോട്ടെ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "പൂച്ചകൾ പരസ്പരം നോക്കി ചിരിച്ചുപോയി. പിറ്റേന്ന് കിട്ടിയ അപ്പം അവർ തന്നെ *പങ്കിട്ടു* കഴിച്ചു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "വഴക്കിട്ടാൽ ലാഭം മറ്റൊരാൾക്ക്. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Indian folk tale: two cats and the monkey (public domain), retold in our own words with a Kerala neyyappam and a friendly ending",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "കിട്ടി!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b5",
+   "word": "തുലാസും!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "താഴ്ന്നു.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b9",
+   "word": "വിഴുങ്ങി!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b11",
+   "word": "പങ്കിട്ടു",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}
