@@ -1,0 +1,96 @@
+{
+ "title": "What is cron",
+ "language": "ml",
+ "label": "LINUX",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങൾ ഉറങ്ങുമ്പോഴും computer *പണിയെടുക്കും*!",
+   "step": "While you sleep",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "നമ്മുടെ പാൽക്കാരനെ നോക്കൂ. ഒരിക്കൽ പറഞ്ഞാൽ മതി, എന്നും രാവിലെ ആറുമണിക്ക് പാൽ *എത്തും*.",
+   "step": "The milkman",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Linux-ൽ ആ പാൽക്കാരനാണ് *cron*! സമയവും പണിയും എഴുതിവെച്ചാൽ, അത് തനിയെ നടക്കും.",
+   "step": "Meet cron",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ആദ്യം minute, പിന്നെ *hour*. ബാക്കി മൂന്നും star ഇട്ടാൽ, എല്ലാ ദിവസവും എന്നർത്ഥം.",
+   "step": "How to write it",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "രാത്രി രണ്ടുമണിക്ക് photo *backup* ചെയ്യാൻ ഇത് മതി. പക്ഷേ ആ സമയത്ത് computer on ആയിരിക്കണം കേട്ടോ!",
+   "step": "Real use",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളാണെങ്കിൽ ഏത് പണി cron-നെ *ഏൽപ്പിക്കും*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Linux പഠിക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "crontab(5): five fields minute hour day month weekday; * = every; checked every minute",
+   "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പണിയെടുക്കും!",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "എത്തും.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b3",
+   "word": "cron",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "hour.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "backup",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

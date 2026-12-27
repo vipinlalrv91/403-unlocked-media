@@ -1,0 +1,19 @@
+{
+ "channel": "403",
+ "publish_at": "2026-12-28T21:00:00+05:30",
+ "video_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-28_linux-cron-milkman.mp4",
+ "thumbnail_url": "https://raw.githubusercontent.com/vipinlalrv91/403-unlocked-media/main/videos/approved/2026-12-28_linux-cron-milkman_thumb.jpg",
+ "title": "നിങ്ങൾ ഉറങ്ങുമ്പോഴും computer പണിയെടുക്കും! ⏰🐧 #shorts",
+ "description": "നിങ്ങളാണെങ്കിൽ ഏത് പണി cron-നെ ഏൽപ്പിക്കും? 👇\n\n🥛 പാൽക്കാരനോട് ഒരിക്കൽ പറഞ്ഞാൽ മതി, എന്നും രാവിലെ 6 മണിക്ക് പാൽ എത്തും. Linux-ൽ ആ പാൽക്കാരനാണ് cron!\n⏰ എഴുതുന്ന രീതി: minute, hour, day, month, weekday, പിന്നെ ചെയ്യേണ്ട പണി.\n✅ 0 6 * * * = എല്ലാ ദിവസവും രാവിലെ 6:00\n✅ 0 2 * * * ~/backup.sh = എല്ലാ ദിവസവും രാത്രി 2:00-ന് backup (backup.sh നിങ്ങൾ ഉണ്ടാക്കുന്ന script ആണ്)\n🛠️ തുടങ്ങാൻ terminal-ൽ: crontab -e | List കാണാൻ: crontab -l\n🔌 ആ സമയത്ത് computer on ആയിരിക്കണം.\n\nEnglish: Cron is like a milkman for Linux. Tell it the time and the task once, and it runs by itself. The computer must be on at that time.\n\nSource: crontab(5) Linux manual page.\n\nLinux പഠിക്കുന്ന കൂട്ടുകാരന് share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n#403unlocked #malayalam #linux #cron #techmalayalam #shorts",
+ "caption": "നിങ്ങളാണെങ്കിൽ ഏത് പണി cron-നെ ഏൽപ്പിക്കും? 👇\n\n🥛 പാൽക്കാരനോട് ഒരിക്കൽ പറഞ്ഞാൽ മതി, എന്നും രാവിലെ 6 മണിക്ക് പാൽ എത്തും. Linux-ൽ ആ പാൽക്കാരനാണ് cron!\n⏰ എഴുതുന്ന രീതി: minute, hour, day, month, weekday, പിന്നെ ചെയ്യേണ്ട പണി.\n✅ 0 6 * * * = എല്ലാ ദിവസവും രാവിലെ 6:00\n✅ 0 2 * * * ~/backup.sh = എല്ലാ ദിവസവും രാത്രി 2:00-ന് backup (backup.sh നിങ്ങൾ ഉണ്ടാക്കുന്ന script ആണ്)\n🛠️ തുടങ്ങാൻ terminal-ൽ: crontab -e | List കാണാൻ: crontab -l\n🔌 ആ സമയത്ത് computer on ആയിരിക്കണം.\n\nEnglish: Cron is like a milkman for Linux. Tell it the time and the task once, and it runs by itself. The computer must be on at that time.\n\nSource: crontab(5) Linux manual page.\n\nLinux പഠിക്കുന്ന കൂട്ടുകാരന് share ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!\n#403unlocked #malayalam #linux #cron #techmalayalam #shorts",
+ "tags": [
+  "what is cron malayalam",
+  "cron job malayalam",
+  "linux malayalam",
+  "crontab explained",
+  "linux for beginners",
+  "403 unlocked"
+ ],
+ "categoryId": "28",
+ "privacy": "public"
+}
