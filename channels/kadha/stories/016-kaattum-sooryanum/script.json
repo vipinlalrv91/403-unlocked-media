@@ -1,0 +1,128 @@
+{
+ "title": "കാറ്റും സൂര്യനും",
+ "label": "കാറ്റും സൂര്യനും",
+ "language": "ml",
+ "style": {
+  "captionY": 1610,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ദിവസം ആകാശത്ത്, കാറ്റും സൂര്യനും തമ്മിൽ ഒരു *തർക്കം*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഞാനാണ് ഏറ്റവും ശക്തൻ! ഞാൻ ഊതിയാൽ മരങ്ങൾ വരെ കുലുങ്ങും!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അതെയോ? ശക്തി കാണിക്കാൻ ഇത്ര ബഹളം വേണോ കാറ്റേ?",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അപ്പോൾ താഴെ ഒരു യാത്രക്കാരൻ, *പുതപ്പും* പുതച്ച് നടന്നു വന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ആ പുതപ്പ് മാറ്റിക്കുന്ന ആൾ ജയിക്കും. നീ ആദ്യം നോക്കൂ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "കാറ്റ് ആഞ്ഞ് *ഊതി*! ഇലകൾ പറന്നു, മരങ്ങൾ ആടിയുലഞ്ഞു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അയ്യോ, എന്തൊരു തണുപ്പ്! പുതപ്പ് മുറുക്കി പിടിക്കാം!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ഹൂ... ഹൂ... ഞാൻ തളർന്നു! ഇനി നീ നോക്ക്.",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "സൂര്യൻ ഒന്ന് *പുഞ്ചിരിച്ചു*. പതിയെ പതിയെ ഇളം ചൂട് പരന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഹായ്, നല്ല വെയിൽ! ഇനി ഈ പുതപ്പ് വേണ്ട.",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "കാറ്റ് ചിരിച്ചുകൊണ്ട് തോൽവി സമ്മതിച്ചു. അവർ നല്ല *കൂട്ടുകാരായി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "ബലത്തേക്കാൾ വലുതാണ് സ്നേഹം. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The North Wind and the Sun (public domain), retold in our own words with a friendly ending",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തർക്കം!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "പുതപ്പും",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b6",
+   "word": "ഊതി!",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b9",
+   "word": "പുഞ്ചിരിച്ചു.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b11",
+   "word": "കൂട്ടുകാരായി.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

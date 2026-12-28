@@ -546,6 +546,18 @@ function makeKit() {
     eye(hx + 14, hy - 12, 17, o.look ?? 0.3, o.blink === undefined ? k.blink(t, x + 3) : o.blink, m);
     ctx.restore();
   };
+  k.sunny = (x, y, s = 1, o = {}) => { // sun character: o.warm 0..1 (bigger rays), mouth, mood, look
+    const t = o.t || 0, w = o.warm || 0; ctx.save(); ctx.translate(x, y + Math.sin(t * 1.6) * 6 * s); ctx.scale(s, s); k.glow(0, 0, 330 + 160 * w, '#ffe9a0', 0.45 + 0.35 * w);
+    ctx.save(); ctx.rotate(t * 0.25); ctx.fillStyle = '#f7b733'; for (let i = 0; i < 12; i++) { ctx.rotate(Math.PI / 6); const l = 186 + (i % 2) * 18 + 34 * w + Math.sin(t * 4 + i) * 5; ctx.beginPath(); ctx.moveTo(-24, -132); ctx.quadraticCurveTo(0, -l - 14, 24, -132); ctx.fill(); } ctx.restore();
+    ball(0, 0, 138, 138, '#ffcf4a', 0, 0.16); fillE(-76, 34, 28, 19, 'rgba(240,120,70,0.45)'); fillE(76, 34, 28, 19, 'rgba(240,120,70,0.45)');
+    const bl = k.blink(t, 3), m = o.mood || 'happy'; eye(-44, -14, 19, o.look || 0, bl, m); eye(44, -14, 19, o.look || 0, bl, m); mouth(0, 48, 56, o.mouth || 0, m); ctx.restore(); };
+  k.windy = (x, y, s = 1, o = {}) => { // wind character (a cloud with a face): o.blow 0..1 puffs cheeks and sends streaks along o.dir, mouth, mood, look
+    const t = o.t || 0, b = o.blow || 0; ctx.save(); ctx.translate(x + (b ? Math.sin(t * 38) * 3 * b : 0), y + Math.sin(t * 1.9) * 8 * s); ctx.scale(s, s);
+    [[-150, 30, 74], [150, 26, 78], [-86, -66, 88], [70, -78, 98], [-6, 40, 130], [96, 50, 88], [-100, 56, 84]].forEach(([dx, dy, r]) => ball(dx, dy, r, r * 0.88, '#a9c3dc', 0, 0.1)); ball(0, 0, 150, 116, '#b9d0e6', 0, 0.08);
+    const bl = k.blink(t, 1), m = o.mood || 'happy', c = 1 + 0.45 * b; fillE(-80, 34, 30 * c, 24 * c, 'rgba(230,130,140,0.45)'); fillE(80, 34, 30 * c, 24 * c, 'rgba(230,130,140,0.45)');
+    eye(-46, -16, 19, o.look || 0, b > 0.5 ? 0.6 : bl, m); eye(46, -16, 19, o.look || 0, b > 0.5 ? 0.6 : bl, m); if (m !== 'happy') { brow(-46, -16, 19, m, -1); brow(46, -16, 19, m, 1); }
+    if (b > 0.3) { fillE(0, 50, 22, 24, '#5a3a4a'); fillE(0, 54, 13, 14, '#8a5a68'); } else mouth(0, 46, 52, o.mouth || 0, m); ctx.restore();
+    if (b > 0) { const a = o.dir ?? 0.9; ctx.save(); ctx.translate(x, y + 50 * s); ctx.rotate(a); ctx.lineCap = 'round'; for (let i = 0; i < 9; i++) { const p = (t * 1.5 + i / 9) % 1, off = (rnd(i) - 0.5) * (120 + 460 * p); ctx.strokeStyle = `rgba(255,255,255,${0.75 * b * Math.sin(p * Math.PI)})`; ctx.lineWidth = 9; const sx = 60 + p * 900; ctx.beginPath(); ctx.moveTo(sx, off); ctx.quadraticCurveTo(sx + 70, off - 26, sx + 150, off + 4); ctx.stroke(); } ctx.restore(); } };
   k.appam = (x, y, s = 1) => { ball(x, y, 36 * s, 28 * s, '#8a4f24', 0, 0.3); fillE(x - 10 * s, y - 9 * s, 10 * s, 6 * s, 'rgba(255,220,170,0.4)'); };
   k.coins = (x, y, n = 6, s = 1) => { for (let i = 0; i < n; i++) { ball(x + (i % 3 - 1) * 40 * s, y - Math.floor(i / 3) * 14 * s, 26 * s, 10 * s, '#f2c14e', 0, 0.2); } };
 

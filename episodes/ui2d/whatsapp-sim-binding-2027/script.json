@@ -1,0 +1,104 @@
+{
+ "title": "WhatsApp SIM binding 1 Jan 2027",
+ "language": "ml",
+ "label": "WHATSAPP",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ജനുവരി ഒന്നിന് നിങ്ങളുടെ WhatsApp *നിൽക്കുമോ*?",
+   "step": "1 January",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! ഇപ്പോൾ account ഉള്ളവർക്ക് അന്ന് WhatsApp *നിൽക്കില്ല*.",
+   "step": "No panic",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "മാറ്റം പുതിയ account-നാണ്. ആ number-ന്റെ *SIM* അതേ phone-ൽ തന്നെ വേണം.",
+   "step": "New accounts",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പഴയ account-കളും പതിയെ, ഘട്ടം ഘട്ടമായി *പരിശോധിക്കും*. അതുകൊണ്ട് WhatsApp SIM phone-ൽ തന്നെ വെക്കൂ.",
+   "step": "Old accounts",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "WhatsApp block ആകും, ഈ link തുറക്കൂ എന്ന് message വന്നാൽ *സൂക്ഷിക്കണേ*, തട്ടിപ്പാകാം!",
+   "step": "Beware of links",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ WhatsApp SIM ഈ phone-ൽ *ഉണ്ടോ*?",
+   "step": "Check now",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അച്ഛനും അമ്മയ്ക്കും ഇത് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "DoT: SIM binding for new accounts from 1 Jan 2027",
+   "url": "https://www.business-standard.com/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html"
+  },
+  {
+   "claim": "Existing users: phased rollout",
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/dot-mandates-sim-binding-for-new-messaging-app-accounts-from-jan-1existing-users-get-phased-rollout-1150883"
+  },
+  {
+   "claim": "WhatsApp in-app notice from 18 Dec 2026",
+   "url": "https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "നിൽക്കുമോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "നിൽക്കില്ല.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b3",
+   "word": "SIM",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "പരിശോധിക്കും.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "സൂക്ഷിക്കണേ,",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
