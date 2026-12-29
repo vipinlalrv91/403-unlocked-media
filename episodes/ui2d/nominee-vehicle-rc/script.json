@@ -1,0 +1,101 @@
+{
+ "title": "Nominee in vehicle RC",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഇത് ചെയ്തില്ലെങ്കിൽ വീട്ടുകാർ *ബുദ്ധിമുട്ടും*!",
+   "step": "For your family",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "Bank account-ന് nominee ഉണ്ട്. പക്ഷേ നിങ്ങളുടെ വണ്ടിക്കോ? RC-യിലും nominee-യെ *ചേർക്കാം*!",
+   "step": "Nominee in RC",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "പുതിയ വണ്ടിക്ക് registration സമയത്ത് ചേർക്കാം. പഴയ വണ്ടിക്ക് Parivahan site-ൽ *online* ആയി.",
+   "step": "How to add",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഉടമ മരിച്ചാൽ, nominee മുപ്പത് ദിവസത്തിനുള്ളിൽ RTO-യെ *അറിയിക്കണം*.",
+   "step": "Within 30 days",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "മൂന്ന് മാസത്തിനുള്ളിൽ Form 31 കൊടുത്താൽ, വണ്ടി സ്വന്തം പേരിലേക്ക് *മാറ്റാം*.",
+   "step": "Within 3 months",
+   "scene": "",
+   "tts": "മൂന്ന് മാസത്തിനുള്ളിൽ Form thirty-one കൊടുത്താൽ, വണ്ടി സ്വന്തം പേരിലേക്ക് മാറ്റാം."
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ RC-യിൽ nominee *ഉണ്ടോ*?",
+   "step": "Your RC",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടിയുള്ള കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "GSR 240(E), 31 March 2021, Central Motor Vehicles Rules amendment",
+   "url": "https://morth.nic.in/"
+  },
+  {
+   "claim": "Nominee in RC: MoRTH",
+   "url": "https://www.cartrade.com/news/vehicle-owners-can-now-nominate-a-person-in-registration-certificate-morth-137771.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ബുദ്ധിമുട്ടും!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "ചേർക്കാം!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b3",
+   "word": "online",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "അറിയിക്കണം.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "മാറ്റാം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

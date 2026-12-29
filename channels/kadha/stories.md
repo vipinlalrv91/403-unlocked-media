@@ -20,7 +20,7 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [x] 014 Iru Poocchakalum Kurangum (Two cats and the monkey) | fighting helps others take advantage
 - [x] 015 Marangotti (Woodcutter and the golden axe, Aesop) | honesty is rewarded
 - [x] 016 Kaattum Sooryanum (North Wind and the Sun, Aesop) | kindness is stronger than force
-- [ ] 017 Neelakkurukkan (Blue Jackal, Panchatantra) | be yourself
+- [x] 017 Neelakkurukkan (Blue Jackal, Panchatantra) | be yourself
 - [ ] 018 Praavukalum Valayum (Doves and the net, Panchatantra/Hitopadesha) | unity is strength
 - [ ] 019 Bhaagyamillatha Brahmananum Kalappayum (Day-dreamer and the pot) | don't count chickens
 - [ ] 020 Tenali Raman story (public domain folk tale) | cleverness and fairness

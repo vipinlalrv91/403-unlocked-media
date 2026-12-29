@@ -1,0 +1,134 @@
+{
+ "title": "നീലക്കുറുക്കൻ",
+ "label": "നീലക്കുറുക്കൻ",
+ "language": "ml",
+ "style": {
+  "captionY": 1660,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു കാട്ടിൽ, വിശന്നു വലഞ്ഞ ഒരു കുറുക്കൻ ഉണ്ടായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു രാത്രി അവൻ ഗ്രാമത്തിലെത്തി. അവിടെ നീലച്ചായം നിറച്ച ഒരു പാത്രത്തിൽ *വീണു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അയ്യോ! ഞാൻ ആകെ നീലയായല്ലോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "കാട്ടിലെ മൃഗങ്ങൾ അവനെ കണ്ട് *ഞെട്ടി*. ഇതേതാ ഈ ജീവി?",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പേടിക്കേണ്ട! ഞാൻ ആകാശത്തു നിന്ന് വന്ന നിങ്ങളുടെ പുതിയ രാജാവാണ്!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ശരി രാജാവേ! ഞങ്ങൾ എന്താണ് ചെയ്യേണ്ടത്?",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അന്നുമുതൽ എല്ലാവരും അവന് പഴങ്ങൾ കൊണ്ടുവന്നു. അവൻ ഗമയിൽ *ഞെളിഞ്ഞിരുന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ഒരു രാത്രി, ദൂരെ കുറുക്കന്മാർ *ഓരിയിട്ടു*. അവന് അടക്കാനായില്ല!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "ഓ... ഓ... ഓ...!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഹ ഹ! ഇത് നമ്മുടെ കുറുക്കനാണല്ലോ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "അപ്പോൾ മഴ പെയ്തു, നീലനിറം ഒലിച്ചുപോയി. കുറുക്കൻ എല്ലാവരോടും *മാപ്പ്* പറഞ്ഞു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "സാരമില്ല! നീ നീയായി ഇരുന്നാൽ മതി. വാ, കൂട്ടുകാരാ!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b13",
+   "say": "നമ്മൾ നമ്മളായിരിക്കുന്നതാണ് ഏറ്റവും നല്ലത്. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Panchatantra: The Blue Jackal (public domain), retold in our own words with a gentle ending",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "വീണു!",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ഞെട്ടി.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "ഞെളിഞ്ഞിരുന്നു.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b10",
+   "word": "ഹ",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b11",
+   "word": "മാപ്പ്",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b13",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

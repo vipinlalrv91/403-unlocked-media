@@ -167,7 +167,7 @@
 - [x] claude-free-video | posted 22 Dec | AI: make videos with free Claude (HTML artifact + screen record), owner request | verified support.claude.com artifacts
 # Added 23 Dec 2026 (queue low): verify each before making
 - [ ] echallan-check-official | Vehicle: check and pay traffic challans only on the official Parivahan e-Challan site; ignore SMS links | verify echallan.parivahan.gov.in; link to fake-echallan-scam idea but new angle (how to check)
-- [ ] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
+- [x] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
 - [ ] tyre-pressure-check | Vehicle: correct tyre pressure from the door sticker / manual, check when tyres are cold | verify manufacturer guidance (generic, no brands)
 - [x] whatsapp-chat-lock | posted 24 Dec | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
 - [-] google-lens-translate | SKIPPED 24 Dec: already posted 19 Nov and 30 Nov | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
@@ -183,7 +183,7 @@
 - [x] wedding-invite-apk-scam | DATE 27 Dec | Scam: "wedding invitation" file ending in .apk is an app, not a card | police warnings in press (Business Standard, Digit); look for a CERT-In/I4C page
 - [x] linux-cron-milkman | OWNER REQUEST 27 Dec | Linux: what is cron, milkman example | QUEUED 28 Dec 21:00, so the 28 Dec run makes only the 13:00 video
 - [x] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
-- [ ] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
+- [x] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
 - [ ] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
 - [ ] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
 - [ ] recycled-number-whatsapp | Curiosity: you gave up your old number, who gets it now? change number in WhatsApp/bank/Aadhaar first | verify TRAI/DoT + faq.whatsapp.com

@@ -348,7 +348,7 @@ function makeKit() {
   };
 
   k.fox = (x, y, s, o = {}) => { // (x,y) = ground under the fox, side view facing right. o.jump 0..1 (stretch up), o.fall
-    const t = o.t || 0, fur = '#e07a2e', light = '#fbe7cf', dark = '#4a2a1e', m = o.mood || 'happy';
+    const t = o.t || 0, fur = o.fur || '#e07a2e', light = o.light || '#fbe7cf', dark = '#4a2a1e', m = o.mood || 'happy';
     const lift = (o.jump || 0) * 220, str = (o.jump || 0);
     ctx.save(); ctx.translate(x, y - lift + Math.sin(t * 2) * 3 * s); ctx.scale(s, s); if (o.fall) ctx.rotate(-0.5);
     // tail

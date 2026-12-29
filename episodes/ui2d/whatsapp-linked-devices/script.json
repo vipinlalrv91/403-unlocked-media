@@ -1,0 +1,94 @@
+{
+ "title": "WhatsApp linked devices",
+ "language": "ml",
+ "label": "WHATSAPP",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ chat മറ്റാരെങ്കിലും *വായിക്കുന്നുണ്ടോ*?",
+   "step": "Your chats",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "WhatsApp വേറെ computer-ലും തുറക്കാം. പഴയ office computer-ൽ logout ചെയ്യാൻ *മറന്നോ*?",
+   "step": "Forgot to log out?",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഇപ്പോൾ തന്നെ നോക്കാം! WhatsApp menu തുറന്ന്, *Linked* devices എടുക്കൂ.",
+   "step": "Where to look",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "അറിയാത്ത device കണ്ടാൽ, അതിൽ തൊട്ട് *logout* ചെയ്യൂ. അത്രേയുള്ളൂ കേട്ടോ!",
+   "step": "Log it out",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ആരെങ്കിലും ഒരു code തന്ന്, WhatsApp-ൽ അടിക്കാൻ പറഞ്ഞാൽ *ചെയ്യല്ലേ*! അവരുടെ device link ആകും.",
+   "step": "The code trick",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ list-ൽ എത്ര device *ഉണ്ട്*?",
+   "step": "Count them",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "കൂട്ടുകാർക്ക് ഇത് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "How to check linked devices",
+   "url": "https://gulfnews.com/lifestyle/your-whatsapp-could-still-be-linked-to-a-device-you-dont-use-or-dont-own-heres-how-to-check-1.500694345"
+  },
+  {
+   "claim": "GhostPairing: pairing-code trick",
+   "url": "https://www.malwarebytes.com/blog/news/2025/12/the-ghosts-of-whatsapp-how-ghostpairing-hijacks-accounts"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "വായിക്കുന്നുണ്ടോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "Linked",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "logout",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "ചെയ്യല്ലേ!",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}
