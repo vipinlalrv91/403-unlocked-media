@@ -1,0 +1,100 @@
+{
+ "title": "Incognito limits",
+ "language": "ml",
+ "label": "PRIVACY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Incognito-യിൽ നിങ്ങളെ *ആരും* കാണില്ലേ?",
+   "step": "Really hidden?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "സത്യം ഇതാണ്! Incognito history മായ്ക്കുന്നത് നിങ്ങളുടെ ഫോണിൽ നിന്ന് *മാത്രം*.",
+   "step": "Only your phone",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഡയറി കീറിക്കളഞ്ഞാലും, വഴിയിൽ നിങ്ങളെ കണ്ടവർക്ക് *ഓർമ്മയുണ്ടാകില്ലേ*? അതുപോലെ!",
+   "step": "Simple example",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Internet company-ക്കും, office Wi-Fi നോക്കുന്നവർക്കും, ഏത് site-ൽ പോയെന്ന് *അറിയാനാകും*.",
+   "step": "Who can still see",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "Login ചെയ്താൽ ആ site-നും നിങ്ങളെ മനസ്സിലാകും. Download ചെയ്ത file ഫോണിൽ തന്നെ *കിടക്കും*!",
+   "step": "What stays",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾ Incognito ഉപയോഗിക്കുന്നത് *എന്തിനാണ്*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "ഇത് അറിയാത്ത കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "How Incognito works and its limits",
+   "url": "https://support.google.com/chrome/answer/9845881"
+  },
+  {
+   "claim": "Browse in Incognito mode",
+   "url": "https://support.google.com/chrome/answer/95464"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "ആരും",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "മാത്രം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "അതുപോലെ!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b4",
+   "word": "അറിയാനാകും.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "കിടക്കും!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

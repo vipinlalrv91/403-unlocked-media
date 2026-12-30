@@ -1,0 +1,101 @@
+{
+ "title": "RBI fraud compensation 2027",
+ "language": "ml",
+ "label": "MONEY",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പണം തട്ടിയെടുത്താൽ ബാങ്ക് *തിരിച്ചു* തരുമോ?",
+   "step": "Money lost?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ജനുവരി ഒന്നു മുതൽ RBI-യുടെ പുതിയ *നിയമം* വരുന്നു. ചെറിയ digital തട്ടിപ്പുകൾക്ക് നഷ്ടപരിഹാരം!",
+   "step": "From 1 January",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അമ്പതിനായിരം രൂപ വരെ പോയാൽ, നഷ്ടത്തിന്റെ എൺപത്തഞ്ച് ശതമാനം കിട്ടാം. പരമാവധി *ഇരുപത്തയ്യായിരം*.",
+   "step": "How much",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പക്ഷേ ശ്രദ്ധിക്കണേ! അഞ്ച് ദിവസത്തിനുള്ളിൽ ബാങ്കിലും 1930-ലും *അറിയിക്കണം*.",
+   "step": "Within 5 days",
+   "scene": "",
+   "tts": "പക്ഷേ ശ്രദ്ധിക്കണേ! അഞ്ച് ദിവസത്തിനുള്ളിൽ ബാങ്കിലും nineteen-thirty-ലും അറിയിക്കണം."
+  },
+  {
+   "id": "b5",
+   "say": "ജീവിതത്തിൽ ഒരിക്കൽ മാത്രം കിട്ടും. അറിയിക്കാൻ വൈകിയാൽ *കിട്ടില്ല*!",
+   "step": "Only once",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ആ നമ്പർ നിങ്ങളുടെ ഫോണിൽ *save* ചെയ്തോ?",
+   "step": "Save 1930",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വീട്ടുകാർക്ക് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "RBI Commercial Banks Responsible Business Conduct Third Amendment Directions, 24 June 2026",
+   "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543"
+  },
+  {
+   "claim": "Final terms, 5-day limit",
+   "url": "https://www.moneylife.in/article/rbi-notifies-digital-fraud-compensation-rules-gives-banks-more-time-delays-rollout/80882.html"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "തിരിച്ചു",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "നിയമം",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "ഇരുപത്തയ്യായിരം.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b4",
+   "word": "അറിയിക്കണം.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "കിട്ടില്ല!",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

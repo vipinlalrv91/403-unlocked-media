@@ -1,0 +1,134 @@
+{
+ "title": "പ്രാവുകളും വലയും",
+ "language": "ml",
+ "label": "പ്രാവുകളും വലയും",
+ "style": {
+  "captionY": 1660,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു കാട്ടിൽ കുറെ പ്രാവുകൾ ഉണ്ടായിരുന്നു. അവർ എപ്പോഴും ഒരുമിച്ചാണ് പറക്കുക.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം, താഴെ നിറയെ ധാന്യമണികൾ അവർ *കണ്ടു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "ഹായ്! എനിക്ക് വിശക്കുന്നു! വാ, നമുക്ക് തിന്നാം!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "നിൽക്കൂ മക്കളേ! കാട്ടിൽ ആരാണ് ഇത്ര ധാന്യം വിതറിയത്?",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ അവർ താഴെ ഇറങ്ങി. എല്ലാവരും ഒരു വലയിൽ *കുടുങ്ങി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അയ്യോ! എനിക്ക് പറക്കാൻ പറ്റുന്നില്ല!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "പേടിക്കേണ്ട! ഒറ്റയ്ക്ക് പറ്റില്ല. നമുക്ക് ഒരുമിച്ച് പറക്കാം. ഒന്ന്, രണ്ട്, മൂന്ന്!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "എല്ലാവരും ഒന്നിച്ച് ചിറകടിച്ചു. അതാ, വലയും കൊണ്ട് അവർ *പൊങ്ങി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "വല വിരിച്ച ആൾ അത് കണ്ട് അന്തംവിട്ട് *നോക്കിനിന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "അവർ പറന്നുചെന്നത് രാജാവിന്റെ കൂട്ടുകാരനായ എലിയുടെ *വീട്ടിലേക്കാണ്*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "ഞാനിപ്പോൾ ശരിയാക്കാം! കറും, കറും, കറും!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "വല മുറിഞ്ഞു! പ്രാവുകൾ സന്തോഷത്തോടെ എലിക്ക് *നന്ദി* പറഞ്ഞു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b13",
+   "say": "ഒരുമിച്ചു നിന്നാൽ എന്തും സാധിക്കും. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Panchatantra / Hitopadesha: the doves and the net (public domain), retold in our own words",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "കണ്ടു.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "കുടുങ്ങി!",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "പൊങ്ങി!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b11",
+   "word": "കറും",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b12",
+   "word": "മുറിഞ്ഞു!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b13",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

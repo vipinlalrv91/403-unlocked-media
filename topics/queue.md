@@ -145,7 +145,7 @@
 - [x] net-ip-address | posted 23 Dec | Network: what is an IP address, public vs private | verify Cloudflare Learning / RFC 1918
 - [x] net-what-happens-url | posted 24 Dec | Network: what happens when you type a URL (DNS -> server -> page in 5 steps) | verify MDN "How the web works"
 - [x] net-who-is-on-my-wifi | queued 26 Dec 21:00 | Network/Home: who's using my Wi-Fi? check connected devices on the router page (generic) | verify generic sources; no brands
-- [ ] net-incognito-limits | Network/Privacy: what incognito mode does NOT hide (ISP, office/school network, sites you sign in to) | verify Chrome incognito help page
+- [x] net-incognito-limits | Network/Privacy: what incognito mode does NOT hide (ISP, office/school network, sites you sign in to) | verify Chrome incognito help page
 - [ ] net-hotspot-safety | Network/Mobile: mobile hotspot safety: strong password, auto-off, data limit | verify Android/iPhone help
 - [ ] net-router-default-password | Network/Home: change your router's default admin and Wi-Fi password (generic steps) | verify CERT-In advisories; no router brands
 - [ ] net-2fa-vs-otp | Network/Safety: two-step verification vs SMS OTP: why SMS is the weakest, use an authenticator app or passkey | verify CERT-In / Google/Microsoft account help
@@ -184,7 +184,7 @@
 - [x] linux-cron-milkman | OWNER REQUEST 27 Dec | Linux: what is cron, milkman example | QUEUED 28 Dec 21:00, so the 28 Dec run makes only the 13:00 video
 - [x] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
 - [x] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
-- [ ] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
+- [x] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
 - [ ] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
 - [ ] recycled-number-whatsapp | Curiosity: you gave up your old number, who gets it now? change number in WhatsApp/bank/Aadhaar first | verify TRAI/DoT + faq.whatsapp.com
 - [x] photo-location-hidden | queued 25 Dec 21:00 | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
