@@ -169,6 +169,8 @@
 - [ ] echallan-check-official | Vehicle: check and pay traffic challans only on the official Parivahan e-Challan site; ignore SMS links | verify echallan.parivahan.gov.in; link to fake-echallan-scam idea but new angle (how to check)
 - [x] nominee-vehicle-rc | Vehicle: add a nominee to your vehicle RC (MoRTH 2021 rule) | verify MoRTH notification / Parivahan; say process differs by state
 - [ ] tyre-pressure-check | Vehicle: correct tyre pressure from the door sticker / manual, check when tyres are cold | verify manufacturer guidance (generic, no brands)
+- [ ] loan-closed-rc-hypothecation | Vehicle: loan finished but the bank's name is still on the RC; NOC alone does not remove it, apply with Form 35 on Parivahan / at the RTO | searched 31 Dec: Spinny, Bajaj Finserv, Policybazaar; NOC validity (3 months) has one source only, so say "apply soon"
+- [ ] used-car-insurance-transfer | Vehicle: bought a used vehicle? transfer the insurance to your name within 14 days (MV Act s.157), or an own-damage claim can be rejected | searched 31 Dec: Business Standard, ICICI, Bajaj; say "can be rejected", check current rule
 - [x] whatsapp-chat-lock | posted 24 Dec | Phone: lock a private chat in WhatsApp (Chat Lock) | verify faq.whatsapp.com
 - [-] google-lens-translate | SKIPPED 24 Dec: already posted 19 Nov and 30 Nov | Phone: translate a menu or board with your camera (Lens) | verify support.google.com; counts as Google, not Gemini
 - [ ] perplexity-vs-search | AI: when to use an AI answer engine vs normal search, check its cited sources | verify official help pages
