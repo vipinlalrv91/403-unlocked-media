@@ -1,0 +1,101 @@
+{
+ "title": "Used vehicle dealer rules 2027",
+ "language": "ml",
+ "label": "VEHICLE",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "വിറ്റ വണ്ടി ഇപ്പോഴും നിങ്ങളുടെ *പേരിലാണോ*?",
+   "step": "Still your name?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ജനുവരി ഒന്നു മുതൽ, dealer-ക്ക് വണ്ടി വിൽക്കാൻ പുതിയ *നിയമം*!",
+   "step": "From 1 January",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Form 29C കൊടുത്ത് പത്ത് ദിവസത്തിനുള്ളിൽ മനസ്സ് മാറിയാൽ, വണ്ടി തിരിച്ചു *വാങ്ങാം*!",
+   "step": "10-day window",
+   "scene": "",
+   "tts": "Form twenty-nine C കൊടുത്ത് പത്ത് ദിവസത്തിനുള്ളിൽ മനസ്സ് മാറിയാൽ, വണ്ടി തിരിച്ചു വാങ്ങാം!"
+  },
+  {
+   "id": "b4",
+   "say": "ആറ് മാസമായിട്ടും വണ്ടി വിറ്റുപോയില്ലെങ്കിൽ, അത് dealer-ടെ പേരിലേക്ക് *മാറും*.",
+   "step": "6-month rule",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ ശ്രദ്ധിക്കണേ! Challan-ഓ loan-ഓ ബാക്കിയുണ്ടെങ്കിൽ dealer-ക്ക് വണ്ടി *എടുക്കാനാവില്ല*.",
+   "step": "Clear these first",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾ വിറ്റ വണ്ടി ആരുടെ പേരിലാണെന്ന് *നോക്കിയോ*?",
+   "step": "Check the RC",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വണ്ടി വിൽക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Central Motor Vehicles (Eighteenth Amendment) Rules, 2026: PIB PRID 2350384",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350384"
+  },
+  {
+   "claim": "10-day window, 6-month rule",
+   "url": "https://upstox.com/news/business-news/latest-updates/buying-or-selling-a-used-vehicle-here-are-new-rules-you-must-know-from-january-1/article-205167/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "പേരിലാണോ?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "നിയമം!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "വാങ്ങാം!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b4",
+   "word": "മാറും.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "എടുക്കാനാവില്ല.",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

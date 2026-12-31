@@ -1,0 +1,101 @@
+{
+ "title": "Fake customer care number",
+ "language": "ml",
+ "label": "SCAM ALERT",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Search-ൽ കിട്ടിയ customer care *കള്ളനാകാം*!",
+   "step": "Fake helpline",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ബാങ്കിന്റെ നമ്പർ search ചെയ്യുമ്പോൾ, ആദ്യം കാണുന്നത് തട്ടിപ്പുകാരുടെ നമ്പർ *ആകാം*.",
+   "step": "Top result",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "വിളിച്ചാൽ അവർ സ്നേഹത്തോടെ സംസാരിക്കും. പിന്നെ app install ചെയ്യാനും OTP പറയാനും *ചോദിക്കും*.",
+   "step": "What they ask",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! നമ്പർ എടുക്കേണ്ടത് ഔദ്യോഗിക app-ൽ നിന്നോ website-ൽ നിന്നോ *മാത്രം*.",
+   "step": "Safe way",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "OTP ചോദിച്ചാൽ ഉടനെ call *cut* ചെയ്യൂ. പണം പോയാൽ 1930-ൽ വിളിക്കൂ.",
+   "step": "Cut the call",
+   "scene": "",
+   "tts": "OTP ചോദിച്ചാൽ ഉടനെ call cut ചെയ്യൂ. പണം പോയാൽ nineteen-thirty-ൽ വിളിക്കൂ."
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾ customer care നമ്പർ എവിടെ നിന്നാണ് *എടുക്കാറ്*?",
+   "step": "Your turn",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അച്ഛനും അമ്മയ്ക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kerala Police warning on customer care numbers from web searches",
+   "url": "https://www.outlookindia.com/national/don-t-trust-customer-care-numbers-from-web-searches-keralam-police"
+  },
+  {
+   "claim": "Fraudulent search ads",
+   "url": "https://canarabank.bank.in/pages/Fraudulent-Search-Engine-Advertisements-and-Phishing-scams"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കള്ളനാകാം!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "ആകാം.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "ചോദിക്കും.",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "മാത്രം.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b5",
+   "word": "cut",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

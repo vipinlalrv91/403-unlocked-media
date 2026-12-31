@@ -1,0 +1,128 @@
+{
+ "title": "മലർപ്പൊടിക്കാരന്റെ സ്വപ്നം",
+ "language": "ml",
+ "label": "മലർപ്പൊടിക്കാരന്റെ സ്വപ്നം",
+ "style": {
+  "captionY": 1660,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ഗ്രാമത്തിൽ, എപ്പോഴും സ്വപ്നം കാണുന്ന ഒരാൾ ഉണ്ടായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു ദിവസം അയാൾക്ക് ഒരു കുടം നിറയെ മലർപ്പൊടി *കിട്ടി*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അയാൾ കുടം മുകളിൽ തൂക്കിയിട്ടു. എന്നിട്ട് താഴെ കിടന്ന് *സ്വപ്നം* കാണാൻ തുടങ്ങി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഈ പൊടി വിറ്റാൽ എനിക്ക് രണ്ട് ആടുകളെ വാങ്ങാം!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ആടുകൾ പിന്നെ കുറെയാകും! അപ്പോൾ ഞാൻ ഒരു വലിയ വീട് വാങ്ങും!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "ഞാനൊരു വലിയ പണക്കാരനാകും! എന്തു രസമായിരിക്കും!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "സന്തോഷം കൊണ്ട് അയാൾ ഉറക്കത്തിൽ തുള്ളിച്ചാടി. കാൽ ഒന്ന് *വീശി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ടും! കുടം പൊട്ടി, പൊടി മുഴുവൻ അയാളുടെ *തലയിൽ*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അയ്യോ! എന്റെ ആട് എവിടെ? എന്റെ വലിയ വീട് എവിടെ?",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "ഹ ഹ! സ്വപ്നം കണ്ടാൽ മാത്രം പോരാ, പണിയും എടുക്കണം കേട്ടോ!",
+   "voice": "OVkoEbwxsYHiSRMFV9t3",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "അന്നുമുതൽ അയാൾ നന്നായി പണിയെടുത്തു. ഒരു ദിവസം, ശരിക്കും ഒരു ആടിനെ *വാങ്ങി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "സ്വപ്നം കാണാം, പക്ഷേ അധ്വാനിക്കുകയും വേണം. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Panchatantra: the day-dreamer and the pot of flour (public domain), retold in our own words",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "കിട്ടി.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "സ്വപ്നം",
+   "kind": "chime",
+   "db": -15
+  },
+  {
+   "beat": "b7",
+   "word": "വീശി!",
+   "kind": "whoosh",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "ടും!",
+   "kind": "thump",
+   "db": -9
+  },
+  {
+   "beat": "b11",
+   "word": "വാങ്ങി!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}

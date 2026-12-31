@@ -185,11 +185,11 @@
 - [x] whatsapp-sim-binding-2027 | DATE 28 Dec | WhatsApp: SIM binding from 1 Jan 2027, new accounts need the SIM in the phone; existing accounts are checked in phases, NOT cut off on 1 Jan | DoT direction via press; find the PIB/DoT release; no panic wording
 - [x] whatsapp-linked-devices | DATE 29 Dec | WhatsApp: is someone reading your chats? check Linked devices and log out unknown ones | verify faq.whatsapp.com
 - [x] rbi-fraud-compensation-2027 | DATE 30 Dec | Money: from 1 Jan 2027 small digital-fraud victims may get 85% of net loss, max Rs 25,000 (gross loss up to Rs 50,000); report fast; SMS alert optional up to Rs 500 | MUST read the RBI directions first: conditions, reporting window and duration differ between sources
-- [ ] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
+- [x] used-vehicle-rules-2027 | DATE 31 Dec | Vehicle: selling an old vehicle through a dealer from 1 Jan 2027: 10-day window to take it back, 6-month rule (Form 29C) | PIB PRID 2350384, CMV 18th Amendment Rules 2026
 - [ ] recycled-number-whatsapp | Curiosity: you gave up your old number, who gets it now? change number in WhatsApp/bank/Aadhaar first | verify TRAI/DoT + faq.whatsapp.com
 - [x] photo-location-hidden | queued 25 Dec 21:00 | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
 - [ ] sell-old-phone-safely | Phone: before selling an old phone, the steps people forget (sign out, factory reset) | verify support.google.com / support.apple.com
-- [ ] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
+- [x] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
 - [ ] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In
 - [ ] captcha-how-it-knows | Curiosity: how does "I am not a robot" know from one click? | verify official docs of a CAPTCHA provider; counts as Google if reCAPTCHA
 - [x] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
