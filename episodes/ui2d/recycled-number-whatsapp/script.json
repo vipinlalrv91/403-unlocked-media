@@ -1,0 +1,100 @@
+{
+ "title": "Recycled phone number",
+ "language": "ml",
+ "label": "WHATSAPP",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "നിങ്ങളുടെ പഴയ നമ്പർ ഇപ്പോൾ ആരുടെ *കൈയിലാണ്*?",
+   "step": "Old number",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഉപേക്ഷിച്ച നമ്പർ, തൊണ്ണൂറ് ദിവസം കഴിഞ്ഞാൽ മറ്റൊരാൾക്ക് *കൊടുക്കാം*!",
+   "step": "After 90 days",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "അപ്പോൾ ബാങ്കിന്റെ OTP-യും WhatsApp code-ഉം പോകുന്നത് *അയാൾക്കാകാം*.",
+   "step": "Who gets the OTP?",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! ആദ്യം WhatsApp-ൽ Account എടുത്ത് Change number *കൊടുക്കൂ*.",
+   "step": "WhatsApp first",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പിന്നെ ബാങ്ക്, ആധാർ, UPI, email, എല്ലായിടത്തും നമ്പർ *മാറ്റൂ*. എന്നിട്ട് മാത്രം SIM ഉപേക്ഷിക്കൂ.",
+   "step": "Then the rest",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ പഴയ നമ്പർ ഇപ്പോഴും ഏതെങ്കിലും ബാങ്കിൽ *ഉണ്ടോ*?",
+   "step": "Check now",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "നമ്പർ മാറ്റിയ കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "TRAI FAQ: number may be re-allocated after 90 days",
+   "url": "https://www.trai.gov.in/sites/default/files/2024-08/Approved_FAQ_09092020_0.pdf"
+  },
+  {
+   "claim": "TRAI to Supreme Court",
+   "url": "https://livelaw.in/top-stories/once-a-mobile-number-is-deactivated-it-is-not-assigned-to-a-new-user-for-90-days-trai-to-supreme-court-241506"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കൈയിലാണ്?",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "കൊടുക്കാം!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b3",
+   "word": "അയാൾക്കാകാം.",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "കൊടുക്കൂ.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b5",
+   "word": "മാറ്റൂ.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

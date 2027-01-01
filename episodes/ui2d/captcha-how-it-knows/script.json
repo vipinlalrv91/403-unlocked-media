@@ -1,0 +1,96 @@
+{
+ "title": "How CAPTCHA knows",
+ "language": "ml",
+ "label": "DID YOU KNOW",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു click-ൽ നിങ്ങൾ മനുഷ്യനെന്ന് *എങ്ങനെയറിയാം*?",
+   "step": "One click?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "കാര്യം ആ click അല്ല! Click ചെയ്യുന്നതിന് *മുമ്പുള്ളതാണ്*.",
+   "step": "Before the click",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "നിങ്ങളുടെ mouse വളഞ്ഞുപുളഞ്ഞാണ് വരുന്നത്. Robot പലപ്പോഴും നേരെ ഒറ്റ *വരയിൽ*!",
+   "step": "Mouse path",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "Browser-ന്റെ വിവരങ്ങളും നോക്കും. സംശയം തോന്നിയാൽ ചിത്രങ്ങൾ *കാണിക്കും*.",
+   "step": "Other clues",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പക്ഷേ ശ്രദ്ധിക്കണേ! എന്തെങ്കിലും copy ചെയ്ത് computer-ൽ paste ചെയ്യാൻ പറഞ്ഞാൽ, അത് *തട്ടിപ്പാണ്*!",
+   "step": "Fake CAPTCHA",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "Traffic light ചിത്രത്തിൽ നിങ്ങൾ എത്ര തവണ *തോറ്റു*?",
+   "step": "Your score",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "എപ്പോഴും തോൽക്കുന്ന കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "How CAPTCHAs work",
+   "url": "https://www.cloudflare.com/learning/bots/how-captchas-work/"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "എങ്ങനെയറിയാം?",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "മുമ്പുള്ളതാണ്.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b3",
+   "word": "വരയിൽ!",
+   "kind": "whoosh",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "കാണിക്കും.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b5",
+   "word": "തട്ടിപ്പാണ്!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

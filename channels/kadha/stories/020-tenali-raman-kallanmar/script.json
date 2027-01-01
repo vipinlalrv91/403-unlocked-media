@@ -1,0 +1,128 @@
+{
+ "title": "തെനാലി രാമനും കള്ളന്മാരും",
+ "language": "ml",
+ "label": "തെനാലി രാമനും കള്ളന്മാരും",
+ "style": {
+  "captionY": 1660,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "പണ്ടുപണ്ട്, തെനാലി രാമൻ എന്ന വലിയ ബുദ്ധിമാൻ ഉണ്ടായിരുന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഒരു രാത്രി, തന്റെ തോട്ടത്തിൽ രണ്ട് കള്ളന്മാർ ഒളിച്ചിരിക്കുന്നത് രാമൻ *കണ്ടു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "എടീ! നാട്ടിൽ കള്ളന്മാരുണ്ട്. നമുക്ക് ആഭരണപ്പെട്ടി കിണറ്റിലിടാം!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ബ്ലും! ഒരു പെട്ടി കിണറ്റിൽ വീണു. പക്ഷേ അതിൽ വെറും *കല്ലുകളായിരുന്നു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ഹായ്! വേഗം വെള്ളം കോരി വറ്റിക്കാം. പെട്ടി നമുക്കെടുക്കാം!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "കള്ളന്മാർ രാത്രി മുഴുവൻ വെള്ളം *കോരി*. വെള്ളമെല്ലാം തോട്ടത്തിലേക്ക് ഒഴുകി.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വാടിനിന്ന ചെടികൾക്കെല്ലാം വയറുനിറയെ വെള്ളം *കിട്ടി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "നേരം വെളുത്തു. കള്ളന്മാർ *തളർന്നിരുന്നു*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "നന്ദി കൂട്ടരേ! എന്റെ തോട്ടം മുഴുവൻ നനച്ചു തന്നല്ലോ!",
+   "voice": "Mz4GsCKSPU4BZl2sMASU",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "അയ്യോ! പറ്റിപ്പോയി! ഞങ്ങളോട് ക്ഷമിക്കണം!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "രാമൻ ചിരിച്ചു. അവർക്ക് ചോറും കൊടുത്തു, തോട്ടത്തിൽ *പണിയും* കൊടുത്തു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "ബുദ്ധിയുണ്ടെങ്കിൽ ഏതു പ്രശ്നവും ചിരിച്ചുകൊണ്ട് തീർക്കാം. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Tenali Raman folk tale: the thieves and the well (public domain), retold in our own words",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b2",
+   "word": "കണ്ടു.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "ബ്ലും!",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b6",
+   "word": "കോരി.",
+   "kind": "tick",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "കിട്ടി!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b11",
+   "word": "പണിയും",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}
