@@ -1,0 +1,100 @@
+{
+ "title": "Screen share scam",
+ "language": "ml",
+ "label": "SCAM ALERT",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Screen share ചെയ്താൽ OTP അവർ *കാണും*!",
+   "step": "They see it",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "\"ഞാൻ സഹായിക്കാം, screen ഒന്ന് share ചെയ്യൂ\" എന്ന് ബാങ്കിന്റെ പേരിൽ ഒരു *call*.",
+   "step": "The call",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Share ചെയ്താൽ, നിങ്ങളുടെ ഫോണിൽ വരുന്ന message-ഉം OTP-യും അവർക്ക് *live* ആയി കാണാം.",
+   "step": "Live view",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ചിലർ ഒരു app install ചെയ്യാൻ പറയും. അതുവഴി ഫോൺ നിയന്ത്രിക്കാൻ വരെ *പറ്റും*.",
+   "step": "Remote app",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പേടിക്കേണ്ട കേട്ടോ! Call കട്ട് ചെയ്യൂ. ബാങ്കിന്റെ ശരിയായ നമ്പറിൽ നിങ്ങൾ തന്നെ *വിളിക്കൂ*.",
+   "step": "Cut and call",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങളുടെ അമ്മയോട് ആരെങ്കിലും ഇങ്ങനെ *ചോദിച്ചിട്ടുണ്ടോ*?",
+   "step": "Ask at home",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "വീട്ടിലെ എല്ലാവർക്കും *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "NPCI: do not share your screen on an unknown person's instruction; report on 1930",
+   "url": "https://www.latestly.com/socially/india/news/otp-scam-alert-scammers-posing-as-booking-staff-tricking-people-into-sharing-payment-screenshots-containing-otps-heres-how-to-stay-safe-6659561.html"
+  },
+  {
+   "claim": "RBI BE(A)WARE booklet",
+   "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കാണും!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b2",
+   "word": "call.",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b3",
+   "word": "live",
+   "kind": "thump",
+   "db": -13
+  },
+  {
+   "beat": "b4",
+   "word": "പറ്റും.",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b5",
+   "word": "വിളിക്കൂ.",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

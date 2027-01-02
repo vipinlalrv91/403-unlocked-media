@@ -347,6 +347,26 @@ function makeKit() {
     ctx.restore();
   };
 
+  k.bone = (x, y, s = 1, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); [[-62, -15], [-62, 15], [62, -15], [62, 15]].forEach(([a, b]) => fillE(a, b + 3, 23, 20, '#d9cba8')); ctx.fillStyle = '#d9cba8'; ctx.fillRect(-60, -11, 120, 28); [[-62, -15], [-62, 15], [62, -15], [62, 15]].forEach(([a, b]) => fillE(a, b - 1, 21, 18, '#fbf3de')); ctx.fillStyle = '#fbf3de'; ctx.fillRect(-60, -14, 120, 26); ctx.restore(); };
+  k.dog = (x, y, s, o = {}) => { // (x,y) = ground under the dog, side view facing right. o.bone = size of the bone in the mouth, o.walk, o.bark 0..1, o.nod (head down, radians), o.sit
+    const t = o.t || 0, fur = o.fur || '#d9a05b', light = '#fbeed6', ear = o.ear || '#8a5a34', m = o.mood || 'happy', hop = o.walk ? Math.abs(Math.sin(t * 7)) * 14 : Math.sin(t * 2) * 2;
+    ctx.save(); ctx.translate(x, y - hop * s); ctx.scale(s, s);
+    ctx.save(); ctx.translate(-122, -130); ctx.rotate((m === 'sad' ? 0.9 : -0.5) + Math.sin(t * (m === 'sad' ? 2 : 11)) * (m === 'sad' ? 0.05 : 0.3)); ball(-34, -18, 52, 17, fur); ball(-76, -26, 18, 15, light); ctx.restore();
+    const a0 = o.walk ? Math.sin(t * 7) * 0.45 : 0;
+    [[-84, a0], [-50, -a0], [56, -a0], [90, a0]].forEach(([lx, a], i) => { ctx.save(); ctx.translate(lx, -74); ctx.rotate(a); ball(0, 34, 20, 46, i % 2 ? fur : shade(fur, -0.08)); ball(5, 68, 25, 13, light); ctx.restore(); });
+    ball(0, -116, 134, 66, fur); ball(64, -98, 54, 48, light); ball(-50, -142, 46, 28, ear);
+    ctx.save(); ctx.translate(104, -150); ctx.rotate(o.nod || 0); ctx.translate(-104, 150);
+    ctx.save(); ctx.translate(98, -150); ctx.rotate(0.5); ctx.fillStyle = '#c8453c'; ctx.beginPath(); ctx.roundRect(-48, -9, 96, 20, 10); ctx.fill(); ctx.restore(); fillE(118, -122, 11, 11, '#f2c14e');
+    const hx = 140, hy = -214, bk = o.bark || 0;
+    ball(hx, hy, 80, 72, fur); ball(hx + 26, hy - 20, 30, 34, light);
+    if (bk > 0.08) { fillE(hx + 66, hy + 40, 40, 10 + 26 * bk, '#6b2a22'); fillE(hx + 70, hy + 50 + 12 * bk, 24, 12 * bk, '#e2747a'); }
+    if (o.bone) k.bone(hx + 78, hy + 46, 0.8 * o.bone, 0.06);
+    ball(hx + 64, hy + 16 - bk * 8, 60, 34, light); fillE(hx + 112, hy + 2 - bk * 8, 17, 13, '#3a271c'); fillE(hx + 107, hy - 3 - bk * 8, 5, 4, 'rgba(255,255,255,0.7)');
+    if (!o.bone && bk <= 0.08) mouth(hx + 74, hy + 34, 46, 0, m);
+    const bl = o.blink === undefined ? k.blink(t, x + 3) : o.blink; eye(hx + 30, hy - 20, 17, o.look ?? 0.4, bl, m); if (m !== 'happy' && m !== 'idea') brow(hx + 30, hy - 20, 17, m, -1);
+    ctx.save(); ctx.translate(hx - 34, hy - 44); ctx.rotate(0.25 + Math.sin(t * (o.walk ? 7 : 2)) * 0.1); ball(-10, 42, 27, 54, ear); ctx.restore();
+    ctx.restore(); ctx.restore();
+  };
   k.fox = (x, y, s, o = {}) => { // (x,y) = ground under the fox, side view facing right. o.jump 0..1 (stretch up), o.fall
     const t = o.t || 0, fur = o.fur || '#e07a2e', light = o.light || '#fbe7cf', dark = '#4a2a1e', m = o.mood || 'happy';
     const lift = (o.jump || 0) * 220, str = (o.jump || 0);

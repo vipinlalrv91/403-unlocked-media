@@ -24,7 +24,7 @@ FROM 16 DEC 2026 (owner, 7 Dec): one story a day at 19:30 IST in the inkcel styl
 - [x] 018 Praavukalum Valayum (Doves and the net, Panchatantra/Hitopadesha) | unity is strength
 - [x] 019 Bhaagyamillatha Brahmananum Kalappayum (Day-dreamer and the pot) | don't count chickens
 - [x] 020 Tenali Raman story (public domain folk tale) | cleverness and fairness
-- [ ] 021 Naayayum Nizhalum (The Dog and his Reflection, Aesop) | greed loses what you have
+- [x] 021 Naayayum Nizhalum (The Dog and his Reflection, Aesop) | greed loses what you have
 - [ ] 022 Oru Kettu Vadikal (The Bundle of Sticks, Aesop) | unity is strength at home
 - [ ] 023 Paalkkaari Penkutti (The Milkmaid and her Pail, Aesop) | finish today's work before dreaming
 - [ ] 024 Kurukkanum Kokkum (The Fox and the Stork, Aesop) | treat others as you want to be treated

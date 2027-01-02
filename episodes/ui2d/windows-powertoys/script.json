@@ -1,0 +1,100 @@
+{
+ "title": "PowerToys Text Extractor",
+ "language": "ml",
+ "label": "WINDOWS",
+ "style": {
+  "accent": "#C8F04A"
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Copy ചെയ്യാൻ പറ്റാത്ത text *type* ചെയ്യുകയാണോ?",
+   "step": "Still typing?",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "നിർത്തിക്കോ! Windows-ന് Microsoft തരുന്ന ഒരു *free* സൂത്രമുണ്ട്, PowerToys.",
+   "step": "Free tool",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "Microsoft Store തുറന്ന് PowerToys *install* ചെയ്യൂ.",
+   "step": "Install",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "ഇനി Windows, Shift, T ഒരുമിച്ച് *അമർത്തൂ*.",
+   "step": "Win+Shift+T",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "ചിത്രമോ വീഡിയോയോ എന്തുമാകട്ടെ, അക്ഷരങ്ങൾക്ക് മുകളിലൂടെ ഒന്ന് വരച്ചാൽ മതി. Text *copy* ആയി!",
+   "step": "Draw a box",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "നിങ്ങൾ ഇതുവരെ എത്ര page വെറുതെ type *ചെയ്തു*?",
+   "step": "How many?",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "Office-ലെ കൂട്ടുകാരന് *share* ചെയ്യൂ, 403 UNLOCKED follow ചെയ്യൂ!",
+   "step": "Share",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Text Extractor: Win+Shift+T, drag, text goes to the clipboard",
+   "url": "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor"
+  },
+  {
+   "claim": "Install PowerToys from Microsoft Store or GitHub",
+   "url": "https://learn.microsoft.com/en-us/windows/powertoys/install"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "type",
+   "kind": "tick",
+   "db": -10
+  },
+  {
+   "beat": "b2",
+   "word": "free",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b3",
+   "word": "install",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b4",
+   "word": "അമർത്തൂ.",
+   "kind": "tick",
+   "db": -9
+  },
+  {
+   "beat": "b5",
+   "word": "copy",
+   "kind": "chime",
+   "db": -13
+  },
+  {
+   "beat": "b7",
+   "word": "share",
+   "kind": "pop",
+   "db": -12
+  }
+ ]
+}

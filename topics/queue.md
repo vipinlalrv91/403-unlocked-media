@@ -96,7 +96,7 @@
 - [x] windows-hidden-shortcuts | PC/Hidden: Windows shortcuts most people don't know (Win+V clipboard history, Win+Shift+S screenshot, Win+. emoji, Win+Ctrl+Shift+B fixes a frozen screen) | verify support.microsoft.com keyboard shortcuts page
 - [x] fake-echallan-scam | Vehicle/Safety: fake traffic e-challan SMS/WhatsApp links + APKs; check only on echallan.parivahan.gov.in (Check Challan Status, vehicle/challan number); police don't send payment links | verified 13 Dec: Sanchar Saathi fake-challan advisory PDF, Onmanorama (Kerala MVD warning), Business Today
 - [x] ai-voice-clone-scam | posted 14 Dec | Safety: AI voice-clone "family emergency" scam calls, how to spot + family code word | verify with PIB / Cyber Crime (cybercrime.gov.in, 1930) advisories
-- [ ] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
+- [x] windows-powertoys | Windows: Microsoft PowerToys free tools (Text Extractor copies text from screen, Always on Top, Color Picker) | verify learn.microsoft.com PowerToys
 - [x] linux-terminal-basics | Linux: 5 terminal commands every beginner should know (ls, cd, pwd, sudo apt update, man) + never paste commands you don't understand | verify Ubuntu docs
 - [x] fastag-annual-pass | Vehicle: FASTag Annual Pass, ₹3,075 (from 1 Apr 2026), 200 toll crossings or 1 year, private non-commercial vehicles, NH/NE plazas only (state roads still charge), activate on Rajmargyatra app / NHAI site, no new tag needed | verified 13 Dec: NHAI press release 15 Mar 2026, NHAI FAQ, Business Today; re-check price before posting
 - [ ] suno-ai-song | AI: make a song from a text line (Suno) | verify free credits + language support; no real singers' names
@@ -192,7 +192,7 @@
 - [x] photo-location-hidden | queued 25 Dec 21:00 | Curiosity: one photo can tell where you live (location data); remove it before sharing | verify Android/iPhone help
 - [ ] sell-old-phone-safely | Phone: before selling an old phone, the steps people forget (sign out, factory reset) | verify support.google.com / support.apple.com
 - [x] fake-customer-care-number | Scam: customer-care number from a search result can be fake; get it from the app or card | verify I4C / RBI advisory
-- [ ] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In
+- [x] screen-share-scam | Scam: "share your screen, I will help" lets them watch your OTP | verify RBI/I4C/CERT-In
 - [x] captcha-how-it-knows | Curiosity: how does "I am not a robot" know from one click? | verify official docs of a CAPTCHA provider; counts as Google if reCAPTCHA
 - [x] airplane-mode-why | Curiosity: what if nobody turns on airplane mode? | verify DGCA/FAA/EASA
 - [ ] whatsapp-storage-clean | WhatsApp: phone full? Manage storage shows the biggest files first | verify faq.whatsapp.com

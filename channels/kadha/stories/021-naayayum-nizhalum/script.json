@@ -1,0 +1,128 @@
+{
+ "title": "നായയും നിഴലും",
+ "language": "ml",
+ "label": "നായയും നിഴലും",
+ "style": {
+  "captionY": 1660,
+  "focusY": 1000,
+  "vignette": 0.4
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "say": "ഒരു ദിവസം ചിണ്ടൻ നായയ്ക്ക് വലിയൊരു എല്ല് *കിട്ടി*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b2",
+   "say": "ഹായ്! എന്തൊരു ഭാഗ്യം! വീട്ടിൽ പോയി തിന്നാം!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b3",
+   "say": "എല്ലും കടിച്ചുപിടിച്ച്, അവൻ തുള്ളിച്ചാടി നടന്നു.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b4",
+   "say": "വഴിയിൽ ഒരു പുഴ. അതിനു മുകളിൽ ഒരു കൊച്ചു *പാലം*.",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b5",
+   "say": "പാലത്തിൽ നിന്ന് ചിണ്ടൻ താഴേക്ക് നോക്കി. അതാ, വെള്ളത്തിൽ മറ്റൊരു *നായ*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b6",
+   "say": "അവന്റെ വായിലും ഒരു എല്ല്! അത് എന്റേതിനേക്കാൾ വലുതാണല്ലോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b7",
+   "say": "അതുകൂടി എനിക്കു വേണം! ചിണ്ടൻ ഉറക്കെ കുരച്ചു. *ബൗ!*",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b8",
+   "say": "ബ്ലും! വായ തുറന്നതും, എല്ല് പുഴയിൽ *വീണു*!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b9",
+   "say": "അയ്യോ! അത് എന്റെ നിഴലായിരുന്നോ? എന്റെ എല്ലും പോയല്ലോ!",
+   "voice": "AA6iXlJYcLQWoTQnJw8E",
+   "scene": ""
+  },
+  {
+   "id": "b10",
+   "say": "അപ്പോൾ ആമ മുത്തശ്ശൻ പറഞ്ഞു:",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  },
+  {
+   "id": "b11",
+   "say": "സാരമില്ല മോനേ! കൈയിലുള്ളതിൽ സന്തോഷിക്കാൻ പഠിക്കണം. വാ, നമുക്ക് പഴം പങ്കിട്ടു തിന്നാം!",
+   "voice": "F6apuaOciIF8axVr21FB",
+   "scene": ""
+  },
+  {
+   "id": "b12",
+   "say": "അത്യാഗ്രഹം കാട്ടിയാൽ ഉള്ളതും പോകും. കൂടുതൽ കഥകൾക്ക് കഥപ്പെട്ടി subscribe ചെയ്യൂ!",
+   "voice": "n4fEDQwxuAjplyp0aJy4",
+   "scene": ""
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Aesop: The Dog and his Reflection (public domain), retold in our own words",
+   "url": ""
+  }
+ ],
+ "sfx": [
+  {
+   "beat": "b1",
+   "word": "കിട്ടി!",
+   "kind": "chime",
+   "db": -14
+  },
+  {
+   "beat": "b4",
+   "word": "പാലം.",
+   "kind": "pop",
+   "db": -13
+  },
+  {
+   "beat": "b5",
+   "word": "നായ!",
+   "kind": "pop",
+   "db": -12
+  },
+  {
+   "beat": "b7",
+   "word": "ബൗ!",
+   "kind": "thump",
+   "db": -12
+  },
+  {
+   "beat": "b8",
+   "word": "ബ്ലും!",
+   "kind": "whoosh",
+   "db": -10
+  },
+  {
+   "beat": "b12",
+   "word": "സബ്സ്ക്രൈബ്",
+   "kind": "chime",
+   "db": -14
+  }
+ ]
+}
